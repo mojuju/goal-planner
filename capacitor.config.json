@@ -1,0 +1,10 @@
+{
+  "appId": "com.yourname.goalplanner",
+  "appName": "Goal Planner",
+  "webDir": "docs",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#0e7c86"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "goal-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Goal Planner \u2014 salary, savings goals and budget app (web + iOS + Android)",
+  "scripts": {
+    "serve": "npx serve docs",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "sync": "npx cap sync",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/ios": "latest",
+    "@capacitor/local-notifications": "latest",
+    "@capacitor/filesystem": "latest",
+    "@capacitor/share": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest"
+  }
+}

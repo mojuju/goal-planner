@@ -1,0 +1,13 @@
+name = "goal-planner-ai"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Who may call this server: your GitHub Pages site and the phone apps.
+# Replace YOUR-USERNAME. Android app = https://localhost, iPhone app = capacitor://localhost
+ALLOWED_ORIGINS = "https://mojuju.github.io,https://localhost,capacitor://localhost"
+# Which AI company answers: "gemini" (Google, has a free tier), "openai" (ChatGPT) or "anthropic" (Claude)
+AI_PROVIDER = "gemini"
+# Model name for that company. Leave as is, or check the company's site for the newest cheap model.
+#   gemini: "gemini-2.5-flash"    openai: "gpt-4o-mini"    anthropic: "claude-haiku-5-5"
+MODEL = "gemini-2.5-flash"
