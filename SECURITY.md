@@ -6,7 +6,7 @@ A review of how the app and the AI server protect users, and what is still a kno
 
 | Area | What is in place |
 |---|---|
-| Data storage | Everything stays in the browser's local storage on the user's device. No accounts, no app database, nothing sent anywhere except AI requests the user starts. |
+| Data storage | A working copy stays on the device. When accounts are on, a backup goes to Firebase Firestore under the user's own ID. |
 | Cross-site scripting | Every value from the user, backups, the AI or image search is escaped before it is shown (`esc()` / `textContent`). Tested with a malicious backup containing `<img onerror>` and `<script>` — nothing ran. |
 | Content Security Policy | Scripts only from the app itself and cdnjs; images only from the app, `data:` and `blob:`; network requests only to the app, `*.workers.dev` (your AI server) and the Anthropic API; no plugins, no `<base>` changes, no form posts. |
 | Restored backups | Checked and cleaned on import: photos must be real image data, numbers are forced to numbers, dates and units validated, text lengths capped. |
@@ -21,6 +21,25 @@ A review of how the app and the AI server protect users, and what is still a kno
 - **`'unsafe-inline'`** is allowed for scripts and styles because the app is a single file. Moving the script and styles into separate files would allow a stricter policy later.
 - **SheetJS 0.18.5** has published issues when *reading* untrusted spreadsheets. The app only *writes* spreadsheets, so those issues don't apply.
 - If you put the AI server on your own domain instead of `*.workers.dev`, add that domain to `connect-src` in the Content-Security-Policy meta tag.
+
+## Accounts and cloud backup (Firebase)
+
+| Area | What is in place |
+|---|---|
+| Sign-in | Google, Apple and Facebook through Firebase Authentication. The app never sees passwords. Phone apps use the native sign-in sheets (Capacitor Firebase plugin). |
+| Who reads what | `firestore.rules`: each person can read and write only their own profile and backup. Only the owner's verified email can read the user list. **Nobody, including the owner, can read other people's backups.** Everything else is denied. |
+| Data checks | Profiles accept only known fields with length limits and server timestamps; `createdAt` can't be changed. Backups and photos have size limits; photos must be image data. |
+| Dashboard | `admin.html` is `noindex`, requires Google sign-in with the owner email, and the rules enforce it on the server. The CSV export escapes formula characters (protects against CSV injection when opened in Excel). |
+| Account deletion | Settings → Account → Delete account removes the backup, photos, profile and the sign-in account (asks to sign in again if needed). Required by both app stores. |
+| Sign-out | Pushes a final backup, then clears the plan, PIN and settings from the device. |
+| Firebase config | The web config in `firebase-config.js` is public by design; protection comes from the rules. |
+
+### Recommended in the Firebase console
+
+1. **App Check** (reCAPTCHA Enterprise for web, Play Integrity / App Attest for phones) so only your app can use your Firebase project.
+2. **Authorized domains:** only `mojuju.github.io` (and `localhost` while testing).
+3. **Budget alert** in Google Cloud billing (the free Spark plan has no charges, but alerts help if you upgrade).
+4. Turn on **email enumeration protection** in Authentication settings.
 
 ## AI server (server/worker.js)
 

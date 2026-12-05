@@ -161,7 +161,7 @@ a{color:var(--ac)}
 .keys button.blank{visibility:hidden}
 .shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
 .steps{display:flex;gap:6px}.steps i{flex:1;height:4px;border-radius:2px;background:#ffffff50}.steps i.on{background:#fff}
-#report{display:none}.phgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.phgrid:empty{display:none}.phgrid button{aspect-ratio:1;border:3px solid transparent;padding:0;border-radius:14px;overflow:hidden;background:var(--field);cursor:pointer}.phgrid button.on{border-color:var(--ac)}.phgrid img{width:100%;height:100%;object-fit:cover;display:block}.phedit{position:absolute;inset-inline-end:10px;top:10px;background:#000000a0;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;backdrop-filter:blur(6px)}.models{display:grid;gap:10px}.models:empty{display:none}.mq{font-weight:700;font-size:15px}.model{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px;border-radius:16px;border:2px solid var(--line);background:transparent;color:var(--ink);text-align:start;cursor:pointer;font:inherit;width:100%}.model:hover,.model:focus-visible{border-color:var(--ac)}.model .th{width:64px;height:64px;border-radius:12px;object-fit:cover;background:var(--field);display:block}.model b{display:block;font-size:15px}.model small{display:block;color:var(--mute);font-size:13px}.model .num{font-size:15px}.th.loading{background:linear-gradient(90deg,var(--field),var(--line),var(--field));background-size:200% 100%;animation:sh 1.2s infinite}@keyframes sh{to{background-position:-200% 0}}.swipe{position:relative;border-radius:20px;overflow:hidden}.swbg{position:absolute;inset:0;background:var(--okc);color:#fff;display:flex;align-items:center;gap:10px;padding-inline:20px;font-weight:700;border-radius:20px}.swipe .mrow{position:relative;touch-action:pan-y;transition:transform .25s ease;cursor:pointer;user-select:none;-webkit-user-select:none}.swipe .mrow.drag{transition:none}.mview{font-size:13px;font-weight:600;color:var(--ac);margin-inline-start:8px;white-space:nowrap}.vw{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}.vw[hidden]{display:none}.vwbar{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));border-bottom:1px solid var(--line);background:var(--card)}.vwbar h2{flex:1;font-size:19px}.vwtabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;scrollbar-width:none;flex:none}.vwtabs::-webkit-scrollbar{display:none}.vwtabs button{flex:none}.vwbody{flex:1;overflow:auto;padding:0 16px 16px;display:grid;gap:14px;align-content:start;grid-auto-rows:max-content}.xwrap{overflow-x:auto;border-radius:14px}.xt{border-collapse:collapse;width:100%;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}.xt th{background:color-mix(in srgb,var(--ac) 14%,var(--card));color:var(--ink);text-align:start;font-weight:700;padding:10px 12px;white-space:nowrap}.xt td{padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap}.xt td.n,.xt th.n{text-align:end;font-variant-numeric:tabular-nums}.xt tr.tot td{font-weight:800;background:var(--field)}.xt tr.sec td{font-weight:700;background:var(--field);color:var(--mute)}.xt td.neg{color:var(--warn)}.vwfoot{padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--card)}.verdict{font-weight:800;font-size:17px}.answer p.v-yes{background:color-mix(in srgb,var(--okc) 18%,transparent);color:var(--okc)}.answer p.v-tight{background:var(--amber);color:var(--amberink)}.answer p.v-no{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.verdict small{display:block;font-size:14px;font-weight:500;margin-top:2px}.answer b.bad{color:var(--warn)}.plan .t{cursor:pointer}.plan .pfull{grid-column:1/-1}.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--field);color:var(--mute);margin-inline-start:6px}.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.rec:last-child{border-bottom:0}.rec input,.rec select{min-height:44px;font-size:16px;padding:8px 10px}.rec .nm{grid-column:1/3}.rec .x{grid-row:1;grid-column:3}.rec .am{grid-row:2;grid-column:1}.rec .dy{grid-row:2;grid-column:2/4}.rec .ct{grid-row:3;grid-column:1/4}.rec .info{grid-row:4;grid-column:1/4;font-size:13px;color:var(--mute)}.bar2{position:relative}.bar2 b{position:absolute;inset-block:0;background:var(--ac);opacity:.35;border-radius:4px}.sheetcard{border-inline-start:4px solid var(--okc)}.choice{display:grid;gap:8px}.choice button{text-align:start;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px var(--font);cursor:pointer}.choice button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,transparent);color:var(--ac)}#apiKey{direction:ltr}#lock{z-index:95}
+#report{display:none}#gate{z-index:97}.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;border-radius:14px;border:0;font:700 16px var(--font);cursor:pointer;background:#fff;color:#111}.gbtn svg{width:22px;height:22px;flex:none}.gbtn.apple{background:#000;color:#fff}.gbtn.fb{background:#1877f2;color:#fff}.gbtn:disabled{opacity:.6}.gnote{font-size:13px;opacity:.85;text-align:center}.gnote a{color:#fff}.gmsg{font-size:14px;font-weight:600;text-align:center;min-height:20px}.acc{display:flex;gap:12px;align-items:center}.acc .av{width:48px;height:48px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}.phgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.phgrid:empty{display:none}.phgrid button{aspect-ratio:1;border:3px solid transparent;padding:0;border-radius:14px;overflow:hidden;background:var(--field);cursor:pointer}.phgrid button.on{border-color:var(--ac)}.phgrid img{width:100%;height:100%;object-fit:cover;display:block}.phedit{position:absolute;inset-inline-end:10px;top:10px;background:#000000a0;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;backdrop-filter:blur(6px)}.models{display:grid;gap:10px}.models:empty{display:none}.mq{font-weight:700;font-size:15px}.model{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px;border-radius:16px;border:2px solid var(--line);background:transparent;color:var(--ink);text-align:start;cursor:pointer;font:inherit;width:100%}.model:hover,.model:focus-visible{border-color:var(--ac)}.model .th{width:64px;height:64px;border-radius:12px;object-fit:cover;background:var(--field);display:block}.model b{display:block;font-size:15px}.model small{display:block;color:var(--mute);font-size:13px}.model .num{font-size:15px}.th.loading{background:linear-gradient(90deg,var(--field),var(--line),var(--field));background-size:200% 100%;animation:sh 1.2s infinite}@keyframes sh{to{background-position:-200% 0}}.swipe{position:relative;border-radius:20px;overflow:hidden}.swbg{position:absolute;inset:0;background:var(--okc);color:#fff;display:flex;align-items:center;gap:10px;padding-inline:20px;font-weight:700;border-radius:20px}.swipe .mrow{position:relative;touch-action:pan-y;transition:transform .25s ease;cursor:pointer;user-select:none;-webkit-user-select:none}.swipe .mrow.drag{transition:none}.mview{font-size:13px;font-weight:600;color:var(--ac);margin-inline-start:8px;white-space:nowrap}.vw{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}.vw[hidden]{display:none}.vwbar{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));border-bottom:1px solid var(--line);background:var(--card)}.vwbar h2{flex:1;font-size:19px}.vwtabs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;scrollbar-width:none;flex:none}.vwtabs::-webkit-scrollbar{display:none}.vwtabs button{flex:none}.vwbody{flex:1;overflow:auto;padding:0 16px 16px;display:grid;gap:14px;align-content:start;grid-auto-rows:max-content}.xwrap{overflow-x:auto;border-radius:14px}.xt{border-collapse:collapse;width:100%;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}.xt th{background:color-mix(in srgb,var(--ac) 14%,var(--card));color:var(--ink);text-align:start;font-weight:700;padding:10px 12px;white-space:nowrap}.xt td{padding:9px 12px;border-top:1px solid var(--line);white-space:nowrap}.xt td.n,.xt th.n{text-align:end;font-variant-numeric:tabular-nums}.xt tr.tot td{font-weight:800;background:var(--field)}.xt tr.sec td{font-weight:700;background:var(--field);color:var(--mute)}.xt td.neg{color:var(--warn)}.vwfoot{padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--card)}.verdict{font-weight:800;font-size:17px}.answer p.v-yes{background:color-mix(in srgb,var(--okc) 18%,transparent);color:var(--okc)}.answer p.v-tight{background:var(--amber);color:var(--amberink)}.answer p.v-no{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.verdict small{display:block;font-size:14px;font-weight:500;margin-top:2px}.answer b.bad{color:var(--warn)}.plan .t{cursor:pointer}.plan .pfull{grid-column:1/-1}.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--field);color:var(--mute);margin-inline-start:6px}.rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.rec:last-child{border-bottom:0}.rec input,.rec select{min-height:44px;font-size:16px;padding:8px 10px}.rec .nm{grid-column:1/3}.rec .x{grid-row:1;grid-column:3}.rec .am{grid-row:2;grid-column:1}.rec .dy{grid-row:2;grid-column:2/4}.rec .ct{grid-row:3;grid-column:1/4}.rec .info{grid-row:4;grid-column:1/4;font-size:13px;color:var(--mute)}.bar2{position:relative}.bar2 b{position:absolute;inset-block:0;background:var(--ac);opacity:.35;border-radius:4px}.sheetcard{border-inline-start:4px solid var(--okc)}.choice{display:grid;gap:8px}.choice button{text-align:start;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px var(--font);cursor:pointer}.choice button.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,transparent);color:var(--ac)}#apiKey{direction:ltr}#lock{z-index:95}
 @media(min-width:900px){
   body{padding-inline-start:calc(100px + env(safe-area-inset-left));padding-bottom:24px}
   .appbar{inset-inline-start:100px}
@@ -359,6 +359,11 @@ a{color:var(--ac)}
 
 <!-- SETTINGS -->
 <main class="screen" id="s-more"><div class="grid two">
+  <section class="card stackf span" id="accCard" hidden>
+    <h2 data-i="acc_t"></h2>
+    <div class="acc"><div class="av" id="accAv"></div><div><p style="font-weight:700" id="accName"></p><p class="small mute" id="accEmail"></p><p class="small mute" id="accSync"></p></div></div>
+    <div class="btns"><button class="btn soft" id="signOutBtn" data-i="signout"></button><button class="btn danger" id="delAccBtn" data-i="del_acc"></button></div>
+  </section>
   <section class="card stackf">
     <h2 data-i="lang_t"></h2>
     <div class="seg" id="langSeg"><button data-l="en">English</button><button data-l="ar">العربية</button></div>
@@ -553,6 +558,17 @@ a{color:var(--ac)}
   <div class="btns"><button class="btn soft" id="obBack" style="background:#ffffff26;color:#fff" data-i="back"></button><button class="btn white" id="obNext" data-i="next"></button></div>
 </div></div>
 
+<!-- sign-in gate -->
+<div class="full" id="gate" hidden><div class="box" style="text-align:center">
+  <img src="icons/icon-192.png" alt="" width="84" height="84" style="border-radius:22px;margin:0 auto;box-shadow:0 10px 30px #0004">
+  <h2 data-i="ob_hi"></h2>
+  <p data-i="gate_sub" style="opacity:.9"></p>
+  <div class="stackf" id="gateBtns" style="margin-top:8px"></div>
+  <p class="gmsg" id="gateMsg"></p>
+  <p class="gnote"><span data-i="g_consent"></span> <a href="privacy.html" data-i="privacy"></a></p>
+  <div class="seg" id="gateLang" style="max-width:240px;margin:0 auto"><button data-l="en">English</button><button data-l="ar">العربية</button></div>
+</div></div>
+
 <!-- PIN -->
 <div class="full" id="lock" hidden><div class="box" style="text-align:center">
   <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" style="margin:0 auto"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
@@ -578,7 +594,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 /* ---------- translations ---------- */
 const T = {
-en:{ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
+en:{gate_sub:'Sign in to start. Your plan is backed up safely, so you never lose it when you change phones.',g_google:'Continue with Google',g_apple:'Continue with Apple',g_facebook:'Continue with Facebook',g_consent:'By continuing you agree that we store your name, email and a backup of your plan.',g_wait:'Signing in…',g_loading:'Loading…',g_fail:'Sign-in did not work. Please try again.',g_exists:'This email already uses another sign-in method. Please use that one.',g_offline:'No internet connection. Connect and try again.',acc_t:'Account',acc_sync:'Backed up {t}',acc_never:'Not backed up yet',acc_with:'Signed in with {p}',signout:'Sign out',del_acc:'Delete account',del_acc_c:'Tap again — deletes your account and backup',t_restored_cloud:'Your plan was restored from your backup',t_deleted:'Account deleted',t_big:'Backup is too large — remove some photos',relogin:'Please sign in again to confirm.',ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
 ps_title:'How much did {n} cost?',ps_limit:'Your limit was {a}.',ps_over:'{o} over your limit. Take the extra from:',ps_under:'{u} under your limit. What should happen to it?',ps_ok:'Right on your limit.',src_cat:'The same category ({c})',src_left:'Money left over this month',src_buffer:'Emergency buffer',src_goal:'Goal savings — delays {g} by {n} days',und_keep:'Keep it in {c}',und_keep_save:'Keep it as spending money',und_goal:'Add it to {g} savings',from_cat:'from {c}',from_left:'from money left over',from_buffer:'from emergency buffer',from_goal:'from goal savings',to_keep:'kept',to_goal:'added to savings',t_plan:'Plan saved',t_plan_done:'Plan updated',plan_it:'Plan it',plan_remind:'{s} is in {n} days — {a} put aside.',
 tag_rec:'Monthly',tag_plan:'Plan',tag_fs:'From savings',tag_ps:'From plan savings',spent_of_r:'{a} of {b} · {r} for plans',
 rec_t:'Monthly bills & subscriptions',rec_sub:'Spotify, phone, internet, rent… added to your expenses automatically every month.',add_rec:'+ Add monthly bill',rec_day:'Day {d}',rec_info:'Added automatically on the {o} of every month',rec_info0:'Enter the amount to start',rec_name:'Monthly bill',t_rec:'Added to this month',
@@ -626,7 +642,7 @@ cats:['Rent & housing','Groceries','Transport & fuel','Bills & phone','Coffee & 
 seasons:['Qatar National Day','Ramadan','Eid al-Fitr','Eid al-Adha','Summer travel','Back to school'],
 bills:['Car registration (Istimara)','Car insurance','QID renewal','Phone contract'],
 duesugg:['Rent','Credit card','Loan','Car','Family']},
-ar:{ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
+ar:{gate_sub:'سجّل الدخول للبدء. تُحفظ خطتك بنسخة احتياطية آمنة فلا تضيع عند تغيير هاتفك.',g_google:'المتابعة باستخدام Google',g_apple:'المتابعة باستخدام Apple',g_facebook:'المتابعة باستخدام Facebook',g_consent:'بالمتابعة توافق على أن نحفظ اسمك وبريدك ونسخة احتياطية من خطتك.',g_wait:'جاري تسجيل الدخول…',g_loading:'جاري التحميل…',g_fail:'لم ينجح تسجيل الدخول. حاول مرة أخرى.',g_exists:'هذا البريد مسجل بطريقة دخول أخرى. استخدمها من فضلك.',g_offline:'لا يوجد اتصال بالإنترنت. اتصل وحاول مجدداً.',acc_t:'الحساب',acc_sync:'آخر نسخ احتياطي {t}',acc_never:'لم يتم النسخ الاحتياطي بعد',acc_with:'مسجل عبر {p}',signout:'تسجيل الخروج',del_acc:'حذف الحساب',del_acc_c:'اضغط مجدداً — سيحذف حسابك ونسختك الاحتياطية',t_restored_cloud:'تمت استعادة خطتك من النسخة الاحتياطية',t_deleted:'تم حذف الحساب',t_big:'النسخة الاحتياطية كبيرة جداً — احذف بعض الصور',relogin:'سجّل الدخول مرة أخرى للتأكيد.',ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
 ps_title:'كم كلّف {n}؟',ps_limit:'حدّك كان {a}.',ps_over:'تجاوزت حدّك بـ {o}. خذ الزيادة من:',ps_under:'أقل من حدّك بـ {u}. ماذا تفعل به؟',ps_ok:'على الحد تماماً.',src_cat:'نفس الفئة ({c})',src_left:'المتبقي هذا الشهر',src_buffer:'احتياطي الطوارئ',src_goal:'مدخرات الهدف — يؤخر {g} بمقدار {n} يوم',und_keep:'أبقِه في {c}',und_keep_save:'أبقِه كمال للصرف',und_goal:'أضفه إلى مدخرات {g}',from_cat:'من {c}',from_left:'من المتبقي',from_buffer:'من احتياطي الطوارئ',from_goal:'من مدخرات الهدف',to_keep:'تم الإبقاء عليه',to_goal:'أضيف للمدخرات',t_plan:'تم حفظ الخطة',t_plan_done:'تم تحديث الخطة',plan_it:'خطّط له',plan_remind:'{s} بعد {n} يوم — خُصص {a}.',
 tag_rec:'شهري',tag_plan:'خطة',tag_fs:'من المدخرات',tag_ps:'من مدخرات الخطة',spent_of_r:'{a} من {b} · {r} للخطط',
 rec_t:'الفواتير والاشتراكات الشهرية',rec_sub:'سبوتيفاي، الهاتف، الإنترنت، الإيجار… تُضاف إلى مصروفاتك تلقائياً كل شهر.',add_rec:'+ أضف فاتورة شهرية',rec_day:'يوم {d}',rec_info:'تُضاف تلقائياً يوم {o} من كل شهر',rec_info0:'أدخل المبلغ للبدء',rec_name:'فاتورة شهرية',t_rec:'أضيفت لهذا الشهر',
@@ -739,7 +755,7 @@ function sanitizeState(){
   ['exp','cats','bills','plans','recur','wish'].forEach(k => { if (!Array.isArray(S[k])) S[k] = []; });
   S.exp = S.exp.filter(e => e && typeof e.d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.d)).map(e => Object.assign(e, {amt: num(e.amt), cat: str(e.cat, 40), note: str(e.note, 60)}));
 }
-function save(){ try { localStorage.setItem('gspdemo-draft', JSON.stringify(S)); } catch(e) { toast(t('t_storage')); } }
+function save(){ S.updatedAt = Date.now(); try { localStorage.setItem('gspdemo-draft', JSON.stringify(S)); } catch(e) { toast(t('t_storage')); } if (typeof schedulePush === 'function') schedulePush(); }
 
 /* ---------- calculations ---------- */
 function goalCalc(g){
@@ -1798,11 +1814,126 @@ $('obNext').addEventListener('click', () => {
   S.cats = []; save(); $('ob').hidden = true; fill(); renderAll(); setTab('goal');
 });
 
+/* ---------- accounts & cloud backup (Firebase) ---------- */
+const IS_DEMO = true;
+const APP_VERSION = '1.1';
+const FIREBASE_CONFIG = window.FIREBASE_CONFIG || null;
+const SIGNIN_METHODS = (window.SIGNIN_METHODS || ['google', 'apple', 'facebook']);
+const accountsOn = () => !!FIREBASE_CONFIG && !IS_DEMO;
+let fbAuth = null, fbDb = null, fbUser = null, pushTimer = null, photoSig = {}, cloudReady = false, restoring = false, appStarted = false;
+const ICONS = {
+  google: '<svg viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.8 6C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4 7.1-10 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7A14.5 14.5 0 0 1 9.5 24c0-1.6.3-3.2.8-4.7l-7.8-6A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.7l7.9-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6C6.5 42.6 14.6 48 24 48z"/></svg>',
+  apple: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>',
+  facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>'
+};
+function loadScriptOnce(src){ return new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = src; sc.onload = res; sc.onerror = rej; document.head.appendChild(sc); }); }
+async function loadFirebase(){
+  if (window.firebase && window.firebase.auth && window.firebase.firestore) return;
+  for (const f of ['app', 'auth', 'firestore']) await loadScriptOnce('vendor/firebase/firebase-' + f + '-compat.js');
+}
+function showGate(msg){
+  $('gate').hidden = false; $('gateMsg').textContent = msg || '';
+  [...$('gateLang').children].forEach(b => b.classList.toggle('on', b.dataset.l === L));
+  $('gateBtns').innerHTML = msg === t('g_loading') ? '' : SIGNIN_METHODS.map(m => '<button class="gbtn '+(m === 'apple' ? 'apple' : m === 'facebook' ? 'fb' : '')+'" data-m="'+m+'">'+ICONS[m]+'<span>'+esc(t('g_' + m))+'</span></button>').join('');
+}
+$('gateLang').addEventListener('click', e => { const l = e.target.dataset.l; if (l) { switchLang(l); showGate($('gateMsg').textContent === t('g_loading') ? t('g_loading') : ''); } });
+const provider = m => { const A = firebase.auth; if (m === 'google') return new A.GoogleAuthProvider(); if (m === 'facebook') { const p = new A.FacebookAuthProvider(); p.addScope('email'); return p; } const p = new A.OAuthProvider('apple.com'); p.addScope('email'); p.addScope('name'); return p; };
+async function signIn(m){
+  const btns = $('gateBtns').querySelectorAll('button'); btns.forEach(b => b.disabled = true); $('gateMsg').textContent = t('g_wait');
+  try {
+    if (!navigator.onLine) throw {code: 'offline'};
+    const FA = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.FirebaseAuthentication;
+    if (FA) {
+      // Phone app: native sign-in sheet, then hand the credential to Firebase
+      if (m === 'google') { const r0 = await FA.signInWithGoogle(); await fbAuth.signInWithCredential(firebase.auth.GoogleAuthProvider.credential(r0.credential.idToken)); }
+      else if (m === 'facebook') { const r0 = await FA.signInWithFacebook(); await fbAuth.signInWithCredential(firebase.auth.FacebookAuthProvider.credential(r0.credential.accessToken)); }
+      else { const r0 = await FA.signInWithApple(); await fbAuth.signInWithCredential(new firebase.auth.OAuthProvider('apple.com').credential({idToken: r0.credential.idToken, rawNonce: r0.credential.nonce})); }
+    } else {
+      try { await fbAuth.signInWithPopup(provider(m)); }
+      catch(e) { if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) await fbAuth.signInWithRedirect(provider(m)); else throw e; }
+    }
+  } catch(e) {
+    const c = e && e.code; btns.forEach(b => b.disabled = false);
+    $('gateMsg').textContent = c === 'auth/popup-closed-by-user' || c === 'auth/cancelled-popup-request' ? '' : c === 'auth/account-exists-with-different-credential' ? t('g_exists') : c === 'offline' || c === 'auth/network-request-failed' ? t('g_offline') : t('g_fail');
+  }
+}
+$('gateBtns').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) signIn(b.dataset.m); });
+async function initAccounts(){
+  showGate(t('g_loading'));
+  try { await loadFirebase(); } catch(e) { showGate(t('g_offline')); return; }
+  firebase.initializeApp(FIREBASE_CONFIG); fbAuth = firebase.auth(); fbDb = firebase.firestore();
+  fbAuth.getRedirectResult().catch(e => { if (e && e.code === 'auth/account-exists-with-different-credential') $('gateMsg').textContent = t('g_exists'); });
+  fbAuth.onAuthStateChanged(async user => {
+    if (!user) { fbUser = null; cloudReady = false; showGate(''); return; }
+    fbUser = user; $('gateMsg').textContent = t('g_wait');
+    try { await upsertUser(user); } catch(e) {}
+    try { await pullBackup(); } catch(e) {}
+    cloudReady = true; $('gate').hidden = true; renderAccount(); startApp();
+    if (!firstRun) schedulePush();
+  });
+}
+async function upsertUser(user){
+  const ref = fbDb.collection('users').doc(user.uid), snap = await ref.get(), ts = firebase.firestore.FieldValue.serverTimestamp();
+  const pd = (user.providerData && user.providerData[0]) || {};
+  const base = {name: String(user.displayName || pd.displayName || '').slice(0, 80), email: String(user.email || pd.email || '').slice(0, 120), provider: String(pd.providerId || '').slice(0, 30), lastSeen: ts, lang: L, cur: String(S.cur).slice(0, 5),
+    platform: window.Capacitor && window.Capacitor.getPlatform ? window.Capacitor.getPlatform() : 'web', appVersion: APP_VERSION};
+  if (!snap.exists) await ref.set(Object.assign({createdAt: ts}, base)); else await ref.update(base);
+}
+async function pullBackup(){
+  const ref = fbDb.collection('backups').doc(fbUser.uid), snap = await ref.get();
+  if (!snap.exists) return;
+  const cloud = snap.data();
+  if (!firstRun && !(+cloud.updatedAt > (+S.updatedAt || 0))) return;
+  restoring = true;
+  try {
+    const obj = JSON.parse(cloud.data), ph = await ref.collection('photos').get(), map = {};
+    ph.forEach(d => { map[d.id] = (d.data() || {}).photo || ''; });
+    (obj.goals || []).forEach(g => { if (map[g.id]) g.photo = map[g.id]; });
+    S = Object.assign(fresh(), migrate(obj)); sanitizeState(); S.updatedAt = +cloud.updatedAt || Date.now();
+    photoSig = {}; S.goals.forEach(g => { photoSig[g.id] = g.photo ? g.photo.length + ':' + g.photo.slice(-32) : ''; });
+    try { localStorage.setItem('gspdemo-draft', JSON.stringify(S)); } catch(e) {}
+    L = S.lang || L; firstRun = false; applyLang(); applyAccent(); fill(); renderAll(); setTab(tab); toast(t('t_restored_cloud'));
+  } finally { restoring = false; }
+}
+function schedulePush(){ if (!fbUser || !cloudReady || restoring) return; clearTimeout(pushTimer); pushTimer = setTimeout(pushNow, 4000); }
+async function pushNow(){
+  clearTimeout(pushTimer); pushTimer = null; if (!fbUser || !fbDb) return;
+  const data = JSON.stringify(Object.assign({}, S, {goals: S.goals.map(g => Object.assign({}, g, {photo: ''}))}));
+  if (data.length > 950000) { toast(t('t_big')); return; }
+  const ref = fbDb.collection('backups').doc(fbUser.uid), batch = fbDb.batch(), ids = new Set();
+  batch.set(ref, {data, updatedAt: +S.updatedAt || Date.now(), v: 3});
+  S.goals.forEach(g => { ids.add(g.id); const sig = g.photo ? g.photo.length + ':' + g.photo.slice(-32) : '';
+    if (sig !== (photoSig[g.id] || '')) { const pr = ref.collection('photos').doc(g.id); if (g.photo && g.photo.length < 950000) batch.set(pr, {photo: g.photo}); else batch.delete(pr); photoSig[g.id] = sig; } });
+  Object.keys(photoSig).forEach(id => { if (!ids.has(id)) { batch.delete(ref.collection('photos').doc(id)); delete photoSig[id]; } });
+  try { await batch.commit(); try { localStorage.setItem('gspdemo-lastsync', String(Date.now())); } catch(e) {} renderAccount(); } catch(e) {}
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden && pushTimer) pushNow(); });
+function renderAccount(){
+  $('accCard').hidden = !fbUser; if (!fbUser) return;
+  const pd = (fbUser.providerData && fbUser.providerData[0]) || {}, name = fbUser.displayName || pd.displayName || fbUser.email || '';
+  $('accAv').textContent = (name.trim()[0] || '?').toUpperCase(); $('accName').textContent = name; $('accEmail').textContent = (fbUser.email || pd.email || '') + ' · ' + t('acc_with', {p: ({'google.com':'Google','apple.com':'Apple','facebook.com':'Facebook'})[pd.providerId] || pd.providerId || ''});
+  let ls = 0; try { ls = +localStorage.getItem('gspdemo-lastsync') || 0; } catch(e) {}
+  $('accSync').textContent = ls ? t('acc_sync', {t: new Date(ls).toLocaleString(loc(), {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}) : t('acc_never');
+}
+function clearLocal(){ try { ['gspdemo-draft','gspdemo-tab','gspdemo-snooze','gspdemo-psnooze','gspdemo-shsnooze','gspdemo-pin','gspdemo-lastsync','gspdemo-rem'].forEach(k => localStorage.removeItem(k)); } catch(e) {} }
+$('signOutBtn').addEventListener('click', async () => { try { await pushNow(); } catch(e) {} clearLocal(); try { await fbAuth.signOut(); } catch(e) {} location.reload(); });
+$('delAccBtn').addEventListener('click', () => twoTap($('delAccBtn'), 'delacc', t('del_acc_c'), async () => {
+  const u = fbUser; if (!u) return; clearTimeout(pushTimer);
+  try {
+    const ref = fbDb.collection('backups').doc(u.uid), ph = await ref.collection('photos').get(), batch = fbDb.batch();
+    ph.forEach(d => batch.delete(d.ref)); batch.delete(ref); batch.delete(fbDb.collection('users').doc(u.uid)); await batch.commit();
+    try { await u.delete(); }
+    catch(e) { if (e && e.code === 'auth/requires-recent-login') { toast(t('relogin')); const pid = ((u.providerData[0] || {}).providerId || 'google.com'); await u.reauthenticateWithPopup(provider(pid === 'apple.com' ? 'apple' : pid === 'facebook.com' ? 'facebook' : 'google')); await u.delete(); } else throw e; }
+    clearLocal(); toast(t('t_deleted')); setTimeout(() => location.reload(), 900);
+  } catch(e) { toast(t('g_fail')); }
+}));
+function startApp(){ if (appStarted) return; appStarted = true; if (hasPin()) openLock('unlock'); else afterUnlock(); }
+
 /* ---------- start ---------- */
 function afterUnlock(){ if (firstRun) { loadDemo(); return; } else { setTimeout(autoCheck, 600); setTimeout(autoPlan, 900); } }
 $('apiKey').value = getKey(); if (AI_SERVER_DEFAULT) { $('apiKey').closest('div').hidden = true; } try { $('aiServer').value = localStorage.getItem('gspdemo-server') || ''; } catch(e) {} setupAI(); runRecurring();
 applyLang(); applyAccent(); fill(); renderAll(); setTab(tab);
-if (hasPin()) openLock('unlock'); else afterUnlock();
+if (accountsOn()) initAccounts(); else startApp();
 if (remOn()) scheduleReminders(true);
 try { if (window.claude && window.claude.use) window.claude.use('sample').then(async sm => { if (!sm) return; artSample = sm; try { const lim = await sm.limits(); artImages = !!(lim && lim.images); } catch(e) {} setupAI(); renderAll(); }).catch(() => {}); } catch(e) {}
 if (false) navigator.serviceWorker.register('sw.js').catch(()=>{});

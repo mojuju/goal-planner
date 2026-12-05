@@ -47,6 +47,9 @@ Set a goal (a car, a laptop, a wedding), and the app works out what to save each
 | `docs/` | The app itself (the web version, also used inside the phone apps) |
 | `docs/index.html` | The whole app |
 | `docs/privacy.html` | Privacy policy, needed for the app stores |
+| `docs/admin.html` | Owner dashboard: live list of everyone who signed up, with search and CSV export. Only your email can open it. |
+| `docs/firebase-config.js` | Where you paste your Firebase settings and owner email. |
+| `firestore.rules` | Database security rules — paste into the Firebase console. |
 | `docs/demo.html` | Demo version that opens with a month of sample data in every tab. It stores its data separately, so it never touches the real app's data. Share `…/demo.html` to show people the app. |
 | `docs/manifest.webmanifest`, `docs/sw.js`, `docs/icons/` | Install and offline support, icons |
 | `docs/vendor/xlsx.mini.min.js` | SheetJS library used to create the Excel files (Apache 2.0 licence) |
@@ -103,6 +106,30 @@ After any change to the files in `docs/`, run `npx cap sync` again before buildi
 ## Data and privacy
 
 Everything is stored on the user's own device. There are no accounts and no server. Users move their data between devices with **Settings → Backup**.
+
+## Accounts, cloud backup and the owner dashboard
+
+People must sign in (Google, Apple or Facebook) before using the app. Their plan is backed up to the cloud and restored on a new phone. You see every user — name, email, sign-in method, join date, last active, language, currency, device — live in **`admin.html`** (for example `https://mojuju.github.io/goal-planner/admin.html`). You can search the list and download it as CSV. Users' money details stay private to them.
+
+Until you fill in `docs/firebase-config.js`, the app runs without accounts (handy for testing). The demo page never asks to sign in.
+
+### Set up Firebase (free Spark plan)
+
+1. Go to [console.firebase.google.com](https://console.firebase.google.com) → **Add project** (for example `goal-planner`). Analytics is optional.
+2. **Build → Authentication → Get started → Sign-in method**:
+   - **Google:** enable, choose your support email. Done.
+   - **Facebook:** create an app at [developers.facebook.com](https://developers.facebook.com) (type *Consumer*), add *Facebook Login*, copy its App ID and App secret into Firebase, and paste Firebase's OAuth redirect URI into Facebook's *Valid OAuth Redirect URIs*.
+   - **Apple:** needs the Apple Developer Program. Create a *Services ID* and a *Sign in with Apple* key in your Apple developer account, then enter them in Firebase. Apple requires Sign in with Apple on iPhone if you offer Google or Facebook.
+   - Authentication → **Settings → Authorized domains** → add `mojuju.github.io`.
+3. **Build → Firestore Database → Create database** → *production mode* → choose a location close to Qatar.
+4. Firestore → **Rules** → paste the contents of `firestore.rules`, replace `YOUR_ADMIN_EMAIL` with your Gmail, **Publish**.
+5. **Project settings → General → Your apps → Web (</>)** → register the app → copy the `firebaseConfig` object.
+6. Open `docs/firebase-config.js`: paste the config into `window.FIREBASE_CONFIG`, put your Gmail in `window.ADMIN_EMAIL`, and remove any sign-in method from `SIGNIN_METHODS` you haven't set up yet (for example keep only `'google'` at first).
+7. Commit and push. Open the app → sign in → open `admin.html` and sign in with your Gmail to see the user list.
+
+### Phone apps
+
+The phone apps use the Capacitor Firebase Authentication plugin (already in `package.json` and `capacitor.config.json`). In Firebase, add an **Android** app and an **iOS** app, download `google-services.json` (put it in `android/app/`) and `GoogleService-Info.plist` (add it to the Xcode project), then follow the plugin's setup for Google, Facebook and Apple: [capawesome.io/plugins/firebase/authentication](https://capawesome.io/plugins/firebase/authentication/).
 
 ## AI features and the AI server
 
