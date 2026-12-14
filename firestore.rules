@@ -43,6 +43,46 @@ service cloud.firestore {
       }
     }
 
+    // Shared goals: the 8-letter code is the invitation. Anyone signed in who has the code can open it and join
+    // (up to 6 people). Each person can only change their own line; only the person who shared it can rename,
+    // reprice or delete it. Nobody can list or search shared goals.
+    function validMember(m) {
+      return m is map && m.keys().hasOnly(['n','amt']) && shortStr(m.n, 40)
+        && m.amt is number && m.amt >= 0 && m.amt < 1000000000;
+    }
+    function validShared(d) {
+      return d.keys().hasOnly(['name','price','owner','memberIds','members','createdAt','updatedAt'])
+        && shortStr(d.name, 80) && d.price is number && d.price >= 0 && d.price < 1000000000
+        && d.memberIds is list && d.memberIds.size() <= 6 && d.members is map
+        && d.updatedAt == request.time;
+    }
+    match /shared/{code} {
+      allow get: if signedIn() && code.matches('^[A-HJ-NP-Z2-9]{8}$');
+      allow list: if false;
+      allow create: if signedIn() && code.matches('^[A-HJ-NP-Z2-9]{8}$')
+        && validShared(request.resource.data)
+        && request.resource.data.owner == request.auth.uid
+        && request.resource.data.memberIds == [request.auth.uid]
+        && request.resource.data.members.keys().hasOnly([request.auth.uid])
+        && validMember(request.resource.data.members[request.auth.uid])
+        && request.resource.data.createdAt == request.time;
+      allow update: if signedIn() && validShared(request.resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             resource.data.owner == request.auth.uid
+               ? ['name','price','memberIds','members','updatedAt']
+               : ['memberIds','members','updatedAt'])
+        // you may only add or remove yourself, and only touch your own line
+        && request.resource.data.memberIds.toSet().difference(resource.data.memberIds.toSet()).hasOnly([request.auth.uid])
+        && resource.data.memberIds.toSet().difference(request.resource.data.memberIds.toSet()).hasOnly([request.auth.uid])
+        && request.resource.data.members.diff(resource.data.members).affectedKeys().hasOnly([request.auth.uid])
+        && (request.auth.uid in request.resource.data.memberIds
+              ? validMember(request.resource.data.members[request.auth.uid])
+              : !(request.auth.uid in request.resource.data.members))
+        // the owner can't leave without deleting
+        && (resource.data.owner != request.auth.uid || request.auth.uid in request.resource.data.memberIds);
+      allow delete: if signedIn() && resource.data.owner == request.auth.uid;
+    }
+
     // Everything else is closed.
     match /{document=**} { allow read, write: if false; }
   }

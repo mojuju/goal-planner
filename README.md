@@ -7,6 +7,9 @@ Set a goal (a car, a laptop, a wedding), and the app works out what to save each
 ## Features
 
 **Planning**
+- **Split my salary:** decide where every riyal goes (savings for each goal, money sent home, each spending category), in amounts or percentages, with "left to assign". If you choose a monthly saving amount, the app works out when you reach the goal.
+- **Shared goals:** save for one goal together with up to 6 people (needs accounts). Share an 8-letter code; each person adds their own savings and everyone sees the total and their share.
+- **Goal reached celebration** and an **Achieved** shelf for finished goals
 - Several goals at once, each with its own photo, price and timeframe (weeks, months or years)
 - The goal photo starts in black and white and colours in as you save
 - "Where your salary goes": salary → goals → bills & seasons → family → money to spend
@@ -19,6 +22,7 @@ Set a goal (a car, a laptop, a wedding), and the app works out what to save each
 - Monthly chart, per-month results, ahead/behind plan, finish date at your current pace
 - Tap a month to view its sheet inside the app; swipe it right to download the Excel file
 - Monthly report you can save as a PDF
+- Saving streak and 10 badges (first check-in, 3 and 6 months in a row, under budget, halfway, goal reached and more)
 
 **Budget**
 - Spending categories, with planned vs spent this month
@@ -28,10 +32,12 @@ Set a goal (a car, a laptop, a wedding), and the app works out what to save each
 **Plan ahead**
 - Yearly bills (Istimara, insurance, QID renewal…) split into monthly amounts
 - Plans: dinners, gifts, trips, Ramadan, Eid, Umrah. Each plan has a limit; small ones are put aside from a budget category, big ones are saved for monthly. After the date the app asks what it really cost, and if you went over, where the extra comes from (same category, money left over, emergency buffer, or goal savings).
+- **Debts:** money you owe and money people owe you, with due dates, reminders on the home screen and "mark as paid"
 - Zakat calculator (gold or silver nisab, karat, debts, lunar-year due date with a reminder)
 
 **App**
 - English and Arabic, with full right-to-left layout
+- Hijri dates next to normal dates (can be turned off)
 - 3-step welcome setup
 - PIN lock
 - Reminders (in the phone app version)
