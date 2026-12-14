@@ -14,9 +14,19 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Goal Planner">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/readex-pro-arabic-500-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/readex-pro-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/readex-pro-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'Readex Pro';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/readex-pro-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
+@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1}
 /* VOICE: a calm phone app for money — one big number per screen, everything else in soft cards.
    IDEA: a native iOS/Android app: app bar, tab bar, cards, bottom sheets; the goal photo colours in as you save.
    PICTURE: the goal card with the colour-filling photo; the salary waterfall; the tracker chart.
@@ -184,39 +194,148 @@ a{color:var(--ac)}
   #report table{width:100%;border-collapse:collapse}#report td,#report th{padding:4pt 6pt;border-bottom:.5pt solid #bbb;text-align:start}#report .r{text-align:end;white-space:nowrap}
   #report .meta{color:#555}
 }
+
+/* ===================== v2 "Lulu" — Gulf sea at night, pearls as progress =====================
+   VOICE: calm night sea, one glowing string of pearls that fills as you save (Qatar's pearling past).
+   PALETTE: deep sea #0A2E36, sea glass #0F8577, pearl #F4F7F5, sand gold #D9A441, coral #E8644F; light ground #EEF2F0.
+   TYPE: Readex Pro for headings and big figures (Arabic + Latin), Inter / IBM Plex Sans Arabic for text.
+   LAYOUT: greeting bar + avatar, goal carousel, deep-sea hero with pearl string, icon actions, sub-tabs on every screen, floating tab bar with a centre add button. */
+:root{--bg:light-dark(#EEF2F0,#061C22);--card:light-dark(#FFFFFF,#0C272E);--field:light-dark(#E2EAE7,#13343B);--ink:light-dark(#0A2E36,#E6F0EE);--mute:light-dark(#587074,#8DAEB0);--line:light-dark(#D3DEDA,#1A4048);--low:light-dark(#BFCDC9,#2C5058);
+  --ac:#0F8577;--ac2:#0A2E36;--deep:#0A2E36;--gold:#D9A441;--hi:#D9A441;--coral:#E8644F;--pearl:#F4F7F5;--warn:light-dark(#C2412C,#FF8F7A);--okc:light-dark(#0E7A5A,#5FD3A8);--amber:light-dark(#FBF1DE,#2A2210);--amberink:light-dark(#7A5310,#F0C877);
+  --display:"Readex Pro","IBM Plex Sans Arabic",Inter,system-ui,sans-serif;--bar:66px;--tabh:60px}
+:root[data-accent=sunset]{--ac:#C8531A;--deep:#2B150B;--gold:#F0B44C}
+:root[data-accent=berry]{--ac:#B8235A;--deep:#2C0B1C;--gold:#F2B8CB}
+:root[data-accent=forest]{--ac:#2F8F4A;--deep:#0D2615;--gold:#E3C35A}
+:root[data-accent=royal]{--ac:#3456C9;--deep:#101A44;--gold:#F2BE6B}
+:root[data-accent=night]{--ac:#4A5560;--deep:#0F1316;--gold:#6FE0C4}
+body{background:radial-gradient(1000px 380px at 90% -160px,color-mix(in srgb,var(--ac) 14%,transparent),transparent 70%),var(--bg);padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 44px)}
+h1,h2,.banner p,.hero .big,.cdnum b,.stat .num,.totals .num,.zres .num,.sheet h2,.full h2{font-family:var(--display)}
+h2{font-weight:600;letter-spacing:-.01em}
+/* app bar */
+.appbar{border-bottom:0;background:color-mix(in srgb,var(--bg) 82%,transparent)}
+.hello{display:grid;line-height:1.15}.hello p{margin:0;font-size:13px;color:var(--mute)}.appbar .hello h1{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.barbtns{display:flex;gap:8px;align-items:center}
+.avatar{width:42px;height:42px;border-radius:50%;border:0;padding:0;background:linear-gradient(140deg,var(--ac),var(--deep));color:#fff;font:600 17px var(--display);display:grid;place-items:center;cursor:pointer}
+.avatar svg{width:22px;height:22px}
+/* surfaces */
+.card{border-radius:26px;box-shadow:none;border:1px solid var(--line)}
+.stat{border-radius:22px;box-shadow:none;border:1px solid var(--line)}
+.btn{border-radius:16px}
+input[type=text],input[type=number],input[type=month],input[type=date],input[type=password],select{border-radius:16px}
+.sheet{border-radius:30px 30px 0 0}
+/* goal carousel */
+.gcar{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 6px;scrollbar-width:none}.gcar::-webkit-scrollbar{display:none}
+.gcard{flex:0 0 146px;scroll-snap-align:start;display:grid;gap:6px;align-content:start;text-align:start;padding:8px 8px 10px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:inherit}
+.gcard img,.gcard .gph{width:100%;height:84px;border-radius:15px;object-fit:cover;display:grid;place-items:center;background:color-mix(in srgb,var(--ac) 12%,var(--card));color:var(--ac)}
+.gcard .gph svg{width:30px;height:30px}
+.gcard b{font:600 14px/1.25 var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gcard .mini{display:flex;gap:3px}.gcard .mini i{flex:1;height:6px;border-radius:3px;background:var(--field)}.gcard .mini i.on{background:var(--gold)}
+.gcard small{font-size:12px;color:var(--mute);font-weight:600}
+.gcard.on{border-color:var(--ac);box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 16%,transparent)}
+.gcard.add{place-content:center;justify-items:center;color:var(--ac);border-style:dashed;min-height:146px;background:transparent}.gcard.add svg{width:28px;height:28px}
+/* hero: deep sea + pearl string */
+.hero{background:radial-gradient(130% 100% at 100% 0%,color-mix(in srgb,var(--ac) 48%,transparent),transparent 55%),linear-gradient(165deg,var(--deep),color-mix(in srgb,var(--deep) 72%,#000));border:0;border-radius:30px;padding:14px 14px 18px;box-shadow:0 22px 44px -22px color-mix(in srgb,var(--deep) 80%,transparent)}
+.hero .big{font-weight:600;font-size:clamp(44px,12vw,62px);letter-spacing:-.035em}
+.hero .split div{background:#ffffff14;border-radius:18px}
+.gphoto{height:220px;border:0;background:#ffffff12;border-radius:22px}
+.gphoto:not(.has){display:grid;gap:10px;place-content:center;justify-items:center;color:#ffffffd0;font-weight:600;font-size:14px;max-width:none}
+.gphoto .ph-art{width:118px;height:78px}
+.pearls{display:flex;gap:5px;margin:14px 0 4px}
+.pearls i{flex:1;max-width:15px;aspect-ratio:1;border-radius:50%;background:#ffffff1c;box-shadow:inset 0 -2px 3px #0005}
+.pearls i.on{background:radial-gradient(circle at 34% 30%,#fff 0 15%,#F3EAD6 42%,var(--gold) 100%);box-shadow:0 0 10px color-mix(in srgb,var(--gold) 55%,transparent),inset 0 -2px 3px #0002;animation:pearl .45s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(var(--k) * 45ms)}
+@keyframes pearl{from{transform:scale(.2);opacity:0}}
+.pearl-lbl{font-size:13px;color:#ffffffc0;font-weight:600}
+/* quick actions */
+.qa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.qa button{display:grid;justify-items:center;gap:7px;background:none;border:0;padding:4px 0;color:var(--ink);font:600 13px/1.2 var(--font);cursor:pointer;text-align:center}
+.qa .ic,.fabgrid .ic{width:58px;height:58px;border-radius:20px;display:grid;place-items:center;background:color-mix(in srgb,var(--ac) 13%,var(--card));color:var(--ac);border:1px solid color-mix(in srgb,var(--ac) 18%,transparent)}
+.qa .ic svg,.fabgrid .ic svg{width:26px;height:26px}
+.qa button:nth-child(2) .ic{color:var(--coral);background:color-mix(in srgb,var(--coral) 12%,var(--card));border-color:color-mix(in srgb,var(--coral) 18%,transparent)}
+.qa button:nth-child(3) .ic{color:color-mix(in srgb,var(--gold) 80%,#000);background:color-mix(in srgb,var(--gold) 16%,var(--card));border-color:color-mix(in srgb,var(--gold) 22%,transparent)}
+/* countdown */
+.cdnum{background:var(--deep);color:var(--gold);border-radius:22px;width:74px;height:74px}.cdnum b{font-size:28px;font-weight:600}.cdnum span{color:#ffffffb0}
+/* sub-tabs */
+.subtabs{box-shadow:0 -14px 0 4px var(--bg);display:flex;gap:4px;padding:5px;border-radius:18px;background:color-mix(in srgb,var(--field) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);overflow-x:auto;scrollbar-width:none;position:sticky;top:calc(var(--bar) + env(safe-area-inset-top) + 6px);z-index:6}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{flex:1 0 auto;min-height:40px;padding:0 14px;border-radius:14px;border:0;background:transparent;color:var(--mute);font:600 14px var(--font);cursor:pointer;white-space:nowrap}
+.subtabs button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+.part-off{display:none!important}
+/* tab banners */
+.banner{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:16px 14px 16px 20px;border-radius:28px;color:var(--pearl);background:radial-gradient(120% 140% at 100% 100%,color-mix(in srgb,var(--ac) 50%,transparent),transparent 62%),var(--deep);overflow:hidden}
+.banner p{font-size:18px;line-height:1.3;font-weight:500;margin:0;text-wrap:balance}
+.banner svg{width:132px;height:86px;display:block}
+/* illustration fills */
+.f-deep{fill:var(--deep)}.f-ac{fill:var(--ac)}.f-gold{fill:var(--gold)}.f-pearl{fill:var(--pearl)}.f-coral{fill:var(--coral)}.f-w2{fill:#ffffff2a}.f-card{fill:var(--card)}.f-soft{fill:color-mix(in srgb,var(--ac) 12%,transparent)}
+.s-line{stroke:var(--line);stroke-width:2}.s-ac{stroke:var(--ac)}.s-gold{stroke:var(--gold)}
+/* icon squircles */
+.ico{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;flex:none;color:var(--c,var(--ac));background:color-mix(in srgb,var(--c,var(--ac)) 14%,var(--card))}
+.ico svg{width:21px;height:21px}
+.cat{grid-template-columns:40px minmax(0,1fr) clamp(72px,21vw,112px) 44px}.cat .x{grid-column:4}.cat .meter{grid-column:2/4}
+.li.ic{grid-template-columns:40px minmax(0,1fr) auto 44px}
+.empty{display:grid;justify-items:center;gap:4px;padding:8px 8px 4px;text-align:center;color:var(--mute);font-size:14px}.empty svg{width:150px;height:94px}
+/* floating tab bar with centre add button */
+.tabs{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border-radius:26px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 88%,transparent);box-shadow:0 14px 34px -14px #0007;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tabs button{font-size:12px;min-height:var(--tabh)}
+.tabs button [data-ico] svg{width:24px;height:24px;display:block}
+.tabs button [data-ico]{padding:3px 14px;border-radius:12px;transition:background .2s}
+.tabs button.on [data-ico]{background:color-mix(in srgb,var(--ac) 15%,transparent)}
+.tabs .fab{align-self:center;justify-self:center;width:58px;height:58px;min-height:0;padding:0;border-radius:50%;background:linear-gradient(145deg,var(--ac),var(--deep));color:#fff;box-shadow:0 10px 24px -8px color-mix(in srgb,var(--ac) 75%,transparent);transform:translateY(-14px)}
+.tabs .fab [data-ico]{padding:0;background:none}.tabs .fab svg{width:28px;height:28px}
+.fabgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.fabgrid button{display:grid;justify-items:center;gap:8px;padding:14px 6px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px/1.2 var(--font);cursor:pointer;text-align:center}
+.toast{bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 34px)}
+/* sign-in and onboarding */
+.full{background:radial-gradient(120% 70% at 50% 0%,color-mix(in srgb,var(--ac) 38%,transparent),transparent 60%),var(--deep)}
+.scene{width:100%;max-width:340px;height:auto;display:block;margin:0 auto;border-radius:30px;box-shadow:0 24px 48px -24px #000c}
+@media(min-width:900px){
+  .tabs{top:12px;bottom:12px;left:12px;right:auto;inset-inline-start:12px;width:84px;border-radius:28px;grid-template-columns:1fr;grid-auto-rows:78px;align-content:start;padding:14px 6px}
+  [dir=rtl] .tabs{left:auto;right:12px}
+  .tabs .fab{transform:none;margin:4px auto}
+  body{padding-inline-start:calc(110px + env(safe-area-inset-left));padding-bottom:24px}
+  .appbar{inset-inline-start:110px}
+  .qa{grid-template-columns:repeat(4,minmax(0,140px));justify-content:start;gap:16px}
+  .toast{bottom:24px}
+}
+@media(prefers-reduced-motion:reduce){.pearls i.on{animation:none}}
 </style>
 </head>
 <body>
 
-<header class="appbar"><h1 id="barTitle">Goal Planner</h1><button class="iconbtn" id="barCheck" data-al="checkin"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4"/></svg></button></header>
+<header class="appbar"><div class="hello"><p id="barSub"></p><h1 id="barTitle">Goal Planner</h1></div><div class="barbtns"><button class="iconbtn" id="barCheck" data-al="checkin"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4"/></svg></button><button class="avatar" id="barAv" data-al="tab_more"></button></div></header>
 
 <!-- GOAL -->
 <main class="screen on" id="s-goal"><div class="grid two">
-  <div class="goalchips span" id="goalChips"></div>
-  <section class="card hero span">
+  <nav data-part="overview" class="subtabs span" data-screen="goal"></nav>
+  <div class="gcar span" id="goalChips"></div>
+  <section data-part="overview" class="card hero span">
     <div class="gphoto" id="photo" tabindex="0" role="button"></div>
-    <div><p class="small mute" data-i="save_month_lbl"></p><div class="big num" id="bigSave">0</div><p class="small mute" id="bigSub" style="margin-top:6px"></p></div>
+    <div><p class="small mute" data-i="save_month_lbl"></p><div class="big num" id="bigSave">0</div><div class="pearls" id="pearls" aria-hidden="true"></div><p class="pearl-lbl" id="pearlLbl"></p><p class="small mute" id="bigSub" style="margin-top:6px"></p></div>
     <div class="split">
       <div><p class="small mute" data-i="salary"></p><p class="num" id="sSalary">0</p></div>
-      <div><p class="small mute" data-i="to_spend"></p><p class="num" id="sSpend">0</p></div>
+      <div data-part="overview"><p class="small mute" data-i="to_spend"></p><p class="num" id="sSpend">0</p></div>
     </div>
     <p class="small" id="sDate" style="font-weight:600"></p>
     <p class="warnpill" id="warn"></p>
   </section>
+  <nav class="qa span">
+    <button id="expBtn"><span class="ic" data-ico="receipt"></span><span data-i="qa_exp"></span></button>
+    <button id="wishBtn"><span class="ic" data-ico="heart"></span><span class="lbl"></span></button>
+    <button id="qaPlan"><span class="ic" data-ico="calendar"></span><span data-i="qa_plan"></span></button>
+    <button id="qaCheck"><span class="ic" data-ico="check"></span><span data-i="qa_check"></span></button>
+  </nav>
   <div class="notices span" id="notices"></div>
-  <section class="card sheetcard span" id="sheetCard" hidden>
+  <section data-part="overview" class="card sheetcard span" id="sheetCard" hidden>
     <p style="font-weight:700" id="shTitle"></p><p class="small mute" data-i="sh_sub" style="margin-top:2px"></p>
     <div class="btns" style="margin-top:12px"><button class="btn soft" id="shLater" data-i="later"></button><button class="btn" id="shGo" data-i="dl_xls"></button></div>
   </section>
-  <section class="card">
+  <section data-part="overview" class="card">
     <div class="cd"><div class="cdnum" id="cdNum"></div><div><p style="font-weight:700" id="cdTitle"></p><p class="small mute" id="cdSub"></p></div></div>
-    <div class="btns" style="margin-top:14px"><button class="btn" id="wishBtn"></button><button class="btn line" id="expBtn" data-i="exp_btn"></button></div>
   </section>
-  <section class="card stackf">
+  <section data-part="overview" class="card stackf">
     <h2 data-i="flow_t"></h2>
     <div class="flow" id="flow"></div>
   </section>
-  <section class="card stackf">
+  <section data-part="details" class="card stackf">
     <h2 data-i="goal_card"></h2>
     <input type="file" id="file" accept="image/*" hidden>
     <div><label for="gName" data-i="goal_name"></label><input type="text" id="gName" maxlength="80"></div>
@@ -230,7 +349,7 @@ a{color:var(--ac)}
     <div class="ai" id="aiNote"></div>
     <button class="btn danger" id="delGoal" hidden data-i="del_goal"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="details" class="card stackf">
     <h2 data-i="howlong"></h2>
     <div class="row2" style="grid-template-columns:100px minmax(0,1fr)">
       <div><label for="dur" data-i="number"></label><input type="number" id="dur" min="0.5" step="any" inputmode="decimal"></div>
@@ -238,7 +357,7 @@ a{color:var(--ac)}
     </div>
     <div class="chips" id="chips"></div>
   </section>
-  <section class="card stackf">
+  <section data-part="money" class="card stackf">
     <h2 data-i="money_card"></h2>
     <div><label for="salary" data-i="m_salary"></label><input type="number" id="salary" min="0" step="100" inputmode="decimal"></div>
     <div class="row2" style="grid-template-columns:110px minmax(0,1fr)">
@@ -249,7 +368,7 @@ a{color:var(--ac)}
     <div><label data-i="remit_to"></label><div class="chips" id="whoChips"></div>
       <input type="text" id="remitTo" maxlength="40" style="margin-top:10px" hidden></div>
   </section>
-  <section class="card">
+  <section data-part="overview" class="card">
     <h2 data-i="grow_t"></h2>
     <p class="small mute" id="ladderSub" style="margin:6px 0 14px"></p><div class="glegend"><span><i></i><span data-i="leg_saved"></span></span><span><i class="p"></i><span data-i="leg_plan"></span></span></div>
     <div class="ladder" id="ladder"></div>
@@ -258,35 +377,39 @@ a{color:var(--ac)}
 
 <!-- TRACKER -->
 <main class="screen" id="s-track"><div class="grid">
-  <p class="small mute" id="trackGoal"></p>
-  <div class="btns"><button class="btn" id="checkBtn" data-i="checkin"></button><button class="btn soft" id="reportBtn" data-i="report_btn"></button></div>
-  <div class="stats">
+  <section class="banner"><p data-i="bn_track"></p><span data-art="track"></span></section>
+  <nav class="subtabs" data-screen="track"></nav>
+  <p class="small mute" id="trackGoal" data-part="overview"></p>
+  <div data-part="overview" class="btns"><button class="btn" id="checkBtn" data-i="checkin"></button><button class="btn soft" id="reportBtn" data-i="report_btn"></button></div>
+  <div class="stats" data-part="overview">
     <div class="stat"><p class="small mute" data-i="k_saved"></p><p class="num" id="kSaved">0</p></div>
     <div class="stat"><p class="small mute" data-i="k_pct"></p><p class="num" id="kPct">0%</p></div>
     <div class="stat"><p class="small mute" id="kDiffL"></p><p class="num" id="kDiff">—</p></div>
     <div class="stat"><p class="small mute" data-i="k_eta"></p><p class="num" id="kEta">—</p></div>
   </div>
-  <div class="duebox" id="dueBox"></div>
-  <section class="card coach stackf">
+  <div class="duebox" id="dueBox" data-part="overview"></div>
+  <section data-part="overview" class="card coach stackf">
     <div class="rowline"><h2 data-i="coach_t"></h2><button class="btn sm soft" id="coachBtn" hidden data-i="coach_btn"></button></div>
     <p id="coachText" class="small"></p>
   </section>
-  <section class="card">
+  <section data-part="chart" class="card">
     <div class="seg" id="mode"><button data-m="month" class="on" data-i="each_month"></button><button data-m="total" data-i="total_goal"></button></div>
     <div class="fig" id="fig"><svg id="chart" role="img"></svg></div>
     <div class="legend" id="legend"></div>
   </section>
-  <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
+  <div data-part="months" style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
     <h2 data-i="months_t"></h2>
     <div style="width:180px"><label for="start" data-i="started"></label><input type="month" id="start"></div>
   </div>
-  <p class="small mute" data-i="m_hint" style="margin-top:-6px"></p>
-  <div class="months" id="months"></div>
-  <button class="btn soft" id="moreMonths" hidden data-i="more_months"></button>
+  <p class="small mute" data-i="m_hint" style="margin-top:-6px" data-part="months"></p>
+  <div class="months" id="months" data-part="months"></div>
+  <button class="btn soft" id="moreMonths" hidden data-i="more_months" data-part="months"></button>
 </div></main>
 
 <!-- BUDGET -->
 <main class="screen" id="s-budget"><div class="grid two">
+  <section class="banner span"><p data-i="bn_budget"></p><span data-art="budget"></span></section>
+  <nav class="subtabs span" data-screen="budget"></nav>
   <section class="card span stackf">
     <p class="small mute" id="envSub"></p>
     <div class="totals">
@@ -296,18 +419,18 @@ a{color:var(--ac)}
     </div>
     <div class="btns"><button class="btn" id="addExp" data-i="add_exp"></button><button class="btn line" id="scanBtn" data-i="scan"></button></div>
   </section>
-  <section class="card">
+  <section data-part="cats" class="card">
     <h2 data-i="cats_t"></h2>
     <div id="env" style="margin-top:6px"></div>
     <button class="btn soft" id="addCat" style="margin-top:12px" data-i="add_cat"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="bills" class="card stackf">
     <div><h2 data-i="rec_t"></h2><p class="small mute" data-i="rec_sub" style="margin-top:4px"></p></div>
     <div id="recur"></div>
     <div class="chips" id="recSugg"></div>
     <button class="btn soft" id="addRec" data-i="add_rec"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="exp" class="card stackf">
     <h2 data-i="recent"></h2>
     <div id="expList"></div>
     <div class="ai" id="aiTip"></div>
@@ -317,19 +440,21 @@ a{color:var(--ac)}
 
 <!-- PLAN AHEAD -->
 <main class="screen" id="s-ahead"><div class="grid two">
-  <section class="card stackf">
+  <section class="banner span"><p data-i="bn_ahead"></p><span data-art="ahead"></span></section>
+  <nav class="subtabs span" data-screen="ahead"></nav>
+  <section data-part="bills" class="card stackf">
     <div><h2 data-i="bills_t"></h2><p class="small mute" data-i="bills_sub" style="margin-top:4px"></p></div>
     <div id="bills"></div>
     <div class="chips" id="billSugg"></div>
     <button class="btn soft" id="addBill" data-i="add_bill"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="plans" class="card stackf">
     <div><h2 data-i="plans_t"></h2><p class="small mute" data-i="plans_sub" style="margin-top:4px"></p></div>
     <div id="plans"></div>
     <div class="chips" id="planSugg"></div>
     <button class="btn" id="addPlan" data-i="add_plan"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="zakat" class="card stackf">
     <div><h2 data-i="zakat_t"></h2><p class="small mute" data-i="z_sub" style="margin-top:4px"></p></div>
     <div class="row2">
       <div><label data-i="z_savings"></label><div class="num" id="zApp" style="min-height:50px;display:flex;align-items:center;font-size:18px"></div></div>
@@ -359,54 +484,56 @@ a{color:var(--ac)}
 
 <!-- SETTINGS -->
 <main class="screen" id="s-more"><div class="grid two">
-  <section class="card stackf span" id="accCard" hidden>
+  <section class="banner span"><p data-i="bn_more"></p><span data-art="more"></span></section>
+  <nav class="subtabs span" data-screen="more"></nav>
+  <section class="card stackf span" id="accCard" hidden data-part="general">
     <h2 data-i="acc_t"></h2>
     <div class="acc"><div class="av" id="accAv"></div><div><p style="font-weight:700" id="accName"></p><p class="small mute" id="accEmail"></p><p class="small mute" id="accSync"></p></div></div>
     <div class="btns"><button class="btn soft" id="signOutBtn" data-i="signout"></button><button class="btn danger" id="delAccBtn" data-i="del_acc"></button></div>
   </section>
-  <section class="card stackf">
+  <section data-part="general" class="card stackf">
     <h2 data-i="lang_t"></h2>
     <div class="seg" id="langSeg"><button data-l="en">English</button><button data-l="ar">العربية</button></div>
   </section>
-  <section class="card stackf">
+  <section data-part="general" class="card stackf">
     <h2 data-i="colour"></h2>
     <div class="swatches" id="swatches"></div>
   </section>
-  <section class="card stackf">
+  <section data-part="general" class="card stackf">
     <h2 data-i="hours_t"></h2>
     <input type="number" id="hours" min="1" max="100" inputmode="numeric">
     <p class="hint" data-i="hours_sub"></p>
   </section>
-  <section class="card stackf">
+  <section data-part="security" class="card stackf">
     <h2 data-i="pin_t"></h2>
     <p class="small mute" data-i="pin_sub"></p>
     <button class="btn soft" id="pinBtn"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="security" class="card stackf">
     <h2 data-i="rem_t"></h2>
     <p class="small mute" data-i="rem_sub"></p>
     <button class="btn soft" id="remBtn"></button>
     <p class="hint" id="remHint"></p>
   </section>
-  <section class="card stackf">
+  <section data-part="data" class="card stackf">
     <h2 data-i="ai_t"></h2>
     <div><label for="apiKey" data-i="ai_key"></label><input type="password" id="apiKey" autocomplete="off" spellcheck="false" placeholder="sk-ant-..."><p class="hint" data-i="ai_sub"></p></div>
     <div><label for="aiServer" data-i="ai_server"></label><input type="text" id="aiServer" autocomplete="off" spellcheck="false" inputmode="url" placeholder="https://goal-planner-ai.yourname.workers.dev" style="direction:ltr"><p class="hint" data-i="ai_server_sub"></p></div>
     <button class="btn soft" id="saveKey" data-i="save_key"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="data" class="card stackf">
     <h2 data-i="backup_t"></h2>
     <p class="small mute" data-i="backup_sub"></p>
     <div class="btns"><button class="btn soft" id="exportBtn" data-i="download"></button><button class="btn soft" id="importBtn" data-i="restore"></button></div>
     <input type="file" id="importFile" accept="application/json,.json" hidden>
     <a href="privacy.html" data-i="privacy" style="font-weight:600"></a>
   </section>
-  <section class="card stackf">
+  <section data-part="data" class="card stackf">
     <h2 data-i="demo_t"></h2>
     <p class="small mute" data-i="demo_sub"></p>
     <button class="btn soft" id="demoBtn" data-i="demo_btn"></button>
   </section>
-  <section class="card stackf">
+  <section data-part="data" class="card stackf">
     <h2 data-i="reset_t"></h2>
     <p class="small mute" data-i="reset_sub"></p>
     <button class="btn danger" id="resetBtn" data-i="reset_t"></button>
@@ -414,12 +541,20 @@ a{color:var(--ac)}
 </div></main>
 
 <nav class="tabs" id="tabs">
-  <button data-t="goal" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><span data-i="tab_goal"></span></button>
-  <button data-t="track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-i="tab_track"></span></button>
-  <button data-t="budget"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="14" rx="3"/><path d="M2.5 10h19M16.5 15h2M6 6l9-3 1.5 3"/></svg><span data-i="tab_budget"></span></button>
-  <button data-t="ahead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15h3"/></svg><span data-i="tab_ahead"></span></button>
-  <button data-t="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span data-i="tab_more"></span></button>
+  <button data-t="goal" class="on"><span data-ico="home"></span><span data-i="tab_goal"></span></button>
+  <button data-t="track"><span data-ico="chart"></span><span data-i="tab_track"></span></button>
+  <button class="fab" id="fabBtn" data-al="fab_t"><span data-ico="plus"></span></button>
+  <button data-t="budget"><span data-ico="wallet"></span><span data-i="tab_budget"></span></button>
+  <button data-t="ahead"><span data-ico="calendar"></span><span data-i="tab_ahead"></span></button>
 </nav>
+
+<!-- quick add sheet -->
+<div class="ov" id="fabOv" hidden><div class="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <h2 data-i="fab_t"></h2>
+  <div class="fabgrid" id="fabGrid"></div>
+  <button class="btn soft" id="fabClose" data-i="close" style="margin-top:14px"></button>
+</div></div>
 
 <!-- check-in sheet -->
 <div class="ov" id="ov" hidden><div class="sheet" role="dialog" aria-modal="true">
@@ -539,6 +674,7 @@ a{color:var(--ac)}
 <div class="full" id="ob" hidden><div class="box">
   <div class="steps" id="obSteps"><i class="on"></i><i></i><i></i></div>
   <div id="ob1" class="stackf">
+    <span data-art="scene"></span>
     <h2 data-i="ob_hi"></h2><p data-i="ob_sub" style="opacity:.9"></p>
     <label data-i="ob_lang" style="margin-top:10px"></label>
     <div class="seg" id="obLang"><button data-l="en">English</button><button data-l="ar">العربية</button></div>
@@ -560,7 +696,7 @@ a{color:var(--ac)}
 
 <!-- sign-in gate -->
 <div class="full" id="gate" hidden><div class="box" style="text-align:center">
-  <img src="icons/icon-192.png" alt="" width="84" height="84" style="border-radius:22px;margin:0 auto;box-shadow:0 10px 30px #0004">
+  <span data-art="scene"></span>
   <h2 data-i="ob_hi"></h2>
   <p data-i="gate_sub" style="opacity:.9"></p>
   <div class="stackf" id="gateBtns" style="margin-top:8px"></div>
@@ -594,7 +730,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 /* ---------- translations ---------- */
 const T = {
-en:{gate_sub:'Sign in to start. Your plan is backed up safely, so you never lose it when you change phones.',g_google:'Continue with Google',g_apple:'Continue with Apple',g_facebook:'Continue with Facebook',g_consent:'By continuing you agree that we store your name, email and a backup of your plan.',g_wait:'Signing in…',g_loading:'Loading…',g_fail:'Sign-in did not work. Please try again.',g_exists:'This email already uses another sign-in method. Please use that one.',g_offline:'No internet connection. Connect and try again.',acc_t:'Account',acc_sync:'Backed up {t}',acc_never:'Not backed up yet',acc_with:'Signed in with {p}',signout:'Sign out',del_acc:'Delete account',del_acc_c:'Tap again — deletes your account and backup',t_restored_cloud:'Your plan was restored from your backup',t_deleted:'Account deleted',t_big:'Backup is too large — remove some photos',relogin:'Please sign in again to confirm.',ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
+en:{tab_goal:'Home',tab_ahead:'Plans',sub_goal_overview:'Overview',sub_goal_details:'Goal',sub_goal_money:'Salary',sub_track_overview:'Summary',sub_track_chart:'Chart',sub_track_months:'Months',sub_budget_cats:'Categories',sub_budget_exp:'Expenses',sub_budget_bills:'Monthly bills',sub_ahead_plans:'Plans',sub_ahead_bills:'Yearly bills',sub_ahead_zakat:'Zakat',sub_more_general:'General',sub_more_security:'Security',sub_more_data:'Data & AI',bn_track:'Every month at a glance: what you saved, spent and still owe.',bn_budget:'Every part of your spending money has a job.',bn_ahead:'Dinners, Eid, trips and yearly bills, ready before they arrive.',bn_more:'Language, colours, security and your data.',g_morning:'Good morning',g_afternoon:'Good afternoon',g_evening:'Good evening',qa_exp:'Expenses',qa_plan:'New plan',qa_check:'Check-in',fab_t:'Add',fab_exp:'Expense',fab_scan:'Scan receipt',fab_plan:'Plan',fab_wish:'Wishlist',fab_check:'Check-in',fab_goal:'New goal',pearls_lbl:'{p}% of the way there',pl_empty:'No plans yet. Add a dinner, a trip or Eid, or tap a suggestion below.',wish_empty:'Nothing here yet. Add something you want and decide later.',gate_sub:'Sign in to start. Your plan is backed up safely, so you never lose it when you change phones.',g_google:'Continue with Google',g_apple:'Continue with Apple',g_facebook:'Continue with Facebook',g_consent:'By continuing you agree that we store your name, email and a backup of your plan.',g_wait:'Signing in…',g_loading:'Loading…',g_fail:'Sign-in did not work. Please try again.',g_exists:'This email already uses another sign-in method. Please use that one.',g_offline:'No internet connection. Connect and try again.',acc_t:'Account',acc_sync:'Backed up {t}',acc_never:'Not backed up yet',acc_with:'Signed in with {p}',signout:'Sign out',del_acc:'Delete account',del_acc_c:'Tap again — deletes your account and backup',t_restored_cloud:'Your plan was restored from your backup',t_deleted:'Account deleted',t_big:'Backup is too large — remove some photos',relogin:'Please sign in again to confirm.',ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
 ps_title:'How much did {n} cost?',ps_limit:'Your limit was {a}.',ps_over:'{o} over your limit. Take the extra from:',ps_under:'{u} under your limit. What should happen to it?',ps_ok:'Right on your limit.',src_cat:'The same category ({c})',src_left:'Money left over this month',src_buffer:'Emergency buffer',src_goal:'Goal savings — delays {g} by {n} days',und_keep:'Keep it in {c}',und_keep_save:'Keep it as spending money',und_goal:'Add it to {g} savings',from_cat:'from {c}',from_left:'from money left over',from_buffer:'from emergency buffer',from_goal:'from goal savings',to_keep:'kept',to_goal:'added to savings',t_plan:'Plan saved',t_plan_done:'Plan updated',plan_it:'Plan it',plan_remind:'{s} is in {n} days — {a} put aside.',
 tag_rec:'Monthly',tag_plan:'Plan',tag_fs:'From savings',tag_ps:'From plan savings',spent_of_r:'{a} of {b} · {r} for plans',
 rec_t:'Monthly bills & subscriptions',rec_sub:'Spotify, phone, internet, rent… added to your expenses automatically every month.',add_rec:'+ Add monthly bill',rec_day:'Day {d}',rec_info:'Added automatically on the {o} of every month',rec_info0:'Enter the amount to start',rec_name:'Monthly bill',t_rec:'Added to this month',
@@ -603,7 +739,7 @@ x_summary:'Summary',x_cats:'By category',x_exp:'Expenses',x_plans:'Plans',x_rec:
 v_yes:'Yes, you can afford it',v_tight:'Yes, but it is tight',v_no:'Not this month',v_no_hint:'Wait until salary on {d}, or add it to your wishlist.',v_over:'Your plan already takes more than your whole salary. Give your goal more time on the Goal tab.',af_weeks:' (about {w} weeks of work)',
 psugg:['Dinner out','Birthday gift','Ramadan','Eid al-Fitr','Eid al-Adha','Qatar National Day','Summer travel','Back to school','Umrah'],
 rsugg:['Spotify','Netflix','Phone bill','Internet','Gym','Rent'],
-app:'Goal Planner',tab_goal:'Goal',tab_track:'Tracker',tab_budget:'Budget',tab_ahead:'Plan ahead',tab_more:'Settings',new_goal:'+ New goal',
+app:'Goal Planner',tab_track:'Tracker',tab_budget:'Budget',tab_more:'Settings',new_goal:'+ New goal',
 save_month_lbl:'Save every month',saved_pct:'{p}% saved',add_photo:'Tap to add a photo of your goal — it colours in as you save',salary:'Salary',to_spend:'Yours to spend',by_date:'{g} by {d}',enough:' — you already have enough!',
 per_week:'≈ {w} a week for {d} · {p}% of salary',warn_over:'More than your whole salary. Try at least {d}.',warn_tight:'Saving over 60% is tight. At 40% it takes about {d}.',
 cd_days:'days',cd_t:'{n} days to salary',cd_today:'Salary day is today!',cd_sub:'{l} left to spend · {d} a day',afford_btn:'Can I afford this?',wish_btn:'Wishlist',wish_btn_n:'Wishlist ({n})',exp_btn:'Monthly expenses',mx_t:'Expenses — {m}',mx_sum:'Spent {a} of {b} · {c} left',mx_over:'Spent {a} of {b} · over by {c}',bought:'I bought it',close:'Close',
@@ -642,7 +778,7 @@ cats:['Rent & housing','Groceries','Transport & fuel','Bills & phone','Coffee & 
 seasons:['Qatar National Day','Ramadan','Eid al-Fitr','Eid al-Adha','Summer travel','Back to school'],
 bills:['Car registration (Istimara)','Car insurance','QID renewal','Phone contract'],
 duesugg:['Rent','Credit card','Loan','Car','Family']},
-ar:{gate_sub:'سجّل الدخول للبدء. تُحفظ خطتك بنسخة احتياطية آمنة فلا تضيع عند تغيير هاتفك.',g_google:'المتابعة باستخدام Google',g_apple:'المتابعة باستخدام Apple',g_facebook:'المتابعة باستخدام Facebook',g_consent:'بالمتابعة توافق على أن نحفظ اسمك وبريدك ونسخة احتياطية من خطتك.',g_wait:'جاري تسجيل الدخول…',g_loading:'جاري التحميل…',g_fail:'لم ينجح تسجيل الدخول. حاول مرة أخرى.',g_exists:'هذا البريد مسجل بطريقة دخول أخرى. استخدمها من فضلك.',g_offline:'لا يوجد اتصال بالإنترنت. اتصل وحاول مجدداً.',acc_t:'الحساب',acc_sync:'آخر نسخ احتياطي {t}',acc_never:'لم يتم النسخ الاحتياطي بعد',acc_with:'مسجل عبر {p}',signout:'تسجيل الخروج',del_acc:'حذف الحساب',del_acc_c:'اضغط مجدداً — سيحذف حسابك ونسختك الاحتياطية',t_restored_cloud:'تمت استعادة خطتك من النسخة الاحتياطية',t_deleted:'تم حذف الحساب',t_big:'النسخة الاحتياطية كبيرة جداً — احذف بعض الصور',relogin:'سجّل الدخول مرة أخرى للتأكيد.',ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
+ar:{tab_goal:'الرئيسية',tab_ahead:'الخطط',sub_goal_overview:'نظرة عامة',sub_goal_details:'الهدف',sub_goal_money:'الراتب',sub_track_overview:'الملخص',sub_track_chart:'الرسم',sub_track_months:'الأشهر',sub_budget_cats:'الفئات',sub_budget_exp:'المصروفات',sub_budget_bills:'الفواتير الشهرية',sub_ahead_plans:'الخطط',sub_ahead_bills:'الفواتير السنوية',sub_ahead_zakat:'الزكاة',sub_more_general:'عام',sub_more_security:'الأمان',sub_more_data:'البيانات والذكاء الاصطناعي',bn_track:'كل شهر في لمحة: ما ادّخرته وما صرفته وما عليك.',bn_budget:'لكل جزء من مال الصرف مهمة.',bn_ahead:'العشاء والعيد والسفر والفواتير السنوية، جاهزة قبل موعدها.',bn_more:'اللغة والألوان والأمان وبياناتك.',g_morning:'صباح الخير',g_afternoon:'مساء الخير',g_evening:'مساء الخير',qa_exp:'المصروفات',qa_plan:'خطة جديدة',qa_check:'المراجعة',fab_t:'إضافة',fab_exp:'مصروف',fab_scan:'مسح إيصال',fab_plan:'خطة',fab_wish:'الأمنيات',fab_check:'المراجعة',fab_goal:'هدف جديد',pearls_lbl:'{p}% من الطريق',pl_empty:'لا توجد خطط بعد. أضف عشاءً أو سفراً أو العيد، أو اختر اقتراحاً بالأسفل.',wish_empty:'لا شيء هنا بعد. أضف ما تريده وقرّر لاحقاً.',gate_sub:'سجّل الدخول للبدء. تُحفظ خطتك بنسخة احتياطية آمنة فلا تضيع عند تغيير هاتفك.',g_google:'المتابعة باستخدام Google',g_apple:'المتابعة باستخدام Apple',g_facebook:'المتابعة باستخدام Facebook',g_consent:'بالمتابعة توافق على أن نحفظ اسمك وبريدك ونسخة احتياطية من خطتك.',g_wait:'جاري تسجيل الدخول…',g_loading:'جاري التحميل…',g_fail:'لم ينجح تسجيل الدخول. حاول مرة أخرى.',g_exists:'هذا البريد مسجل بطريقة دخول أخرى. استخدمها من فضلك.',g_offline:'لا يوجد اتصال بالإنترنت. اتصل وحاول مجدداً.',acc_t:'الحساب',acc_sync:'آخر نسخ احتياطي {t}',acc_never:'لم يتم النسخ الاحتياطي بعد',acc_with:'مسجل عبر {p}',signout:'تسجيل الخروج',del_acc:'حذف الحساب',del_acc_c:'اضغط مجدداً — سيحذف حسابك ونسختك الاحتياطية',t_restored_cloud:'تمت استعادة خطتك من النسخة الاحتياطية',t_deleted:'تم حذف الحساب',t_big:'النسخة الاحتياطية كبيرة جداً — احذف بعض الصور',relogin:'سجّل الدخول مرة أخرى للتأكيد.',ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
 ps_title:'كم كلّف {n}؟',ps_limit:'حدّك كان {a}.',ps_over:'تجاوزت حدّك بـ {o}. خذ الزيادة من:',ps_under:'أقل من حدّك بـ {u}. ماذا تفعل به؟',ps_ok:'على الحد تماماً.',src_cat:'نفس الفئة ({c})',src_left:'المتبقي هذا الشهر',src_buffer:'احتياطي الطوارئ',src_goal:'مدخرات الهدف — يؤخر {g} بمقدار {n} يوم',und_keep:'أبقِه في {c}',und_keep_save:'أبقِه كمال للصرف',und_goal:'أضفه إلى مدخرات {g}',from_cat:'من {c}',from_left:'من المتبقي',from_buffer:'من احتياطي الطوارئ',from_goal:'من مدخرات الهدف',to_keep:'تم الإبقاء عليه',to_goal:'أضيف للمدخرات',t_plan:'تم حفظ الخطة',t_plan_done:'تم تحديث الخطة',plan_it:'خطّط له',plan_remind:'{s} بعد {n} يوم — خُصص {a}.',
 tag_rec:'شهري',tag_plan:'خطة',tag_fs:'من المدخرات',tag_ps:'من مدخرات الخطة',spent_of_r:'{a} من {b} · {r} للخطط',
 rec_t:'الفواتير والاشتراكات الشهرية',rec_sub:'سبوتيفاي، الهاتف، الإنترنت، الإيجار… تُضاف إلى مصروفاتك تلقائياً كل شهر.',add_rec:'+ أضف فاتورة شهرية',rec_day:'يوم {d}',rec_info:'تُضاف تلقائياً يوم {o} من كل شهر',rec_info0:'أدخل المبلغ للبدء',rec_name:'فاتورة شهرية',t_rec:'أضيفت لهذا الشهر',
@@ -651,7 +787,7 @@ x_summary:'الملخص',x_cats:'حسب الفئة',x_exp:'المصروفات',x
 v_yes:'نعم، تستطيع شراءه',v_tight:'نعم، لكنه سيضغط ميزانيتك',v_no:'ليس هذا الشهر',v_no_hint:'انتظر حتى الراتب في {d}، أو أضفه للأمنيات.',v_over:'خطتك تأخذ أكثر من راتبك كله. امنح هدفك وقتاً أطول في تبويب الهدف.',af_weeks:' (حوالي {w} أسابيع عمل)',
 psugg:['عشاء خارج المنزل','هدية عيد ميلاد','رمضان','عيد الفطر','عيد الأضحى','اليوم الوطني','سفر الصيف','العودة إلى المدارس','العمرة'],
 rsugg:['سبوتيفاي','نتفليكس','فاتورة الهاتف','الإنترنت','النادي الرياضي','الإيجار'],
-app:'مخطط الأهداف',tab_goal:'الهدف',tab_track:'المتابعة',tab_budget:'الميزانية',tab_ahead:'خطط مسبقاً',tab_more:'الإعدادات',new_goal:'+ هدف جديد',
+app:'مخطط الأهداف',tab_track:'المتابعة',tab_budget:'الميزانية',tab_more:'الإعدادات',new_goal:'+ هدف جديد',
 save_month_lbl:'ادّخر كل شهر',saved_pct:'تم ادخار {p}%',add_photo:'اضغط لإضافة صورة هدفك — تتلوّن كلما ادّخرت',salary:'الراتب',to_spend:'لك لتصرفه',by_date:'{g} بحلول {d}',enough:' — لديك ما يكفي بالفعل!',
 per_week:'≈ {w} أسبوعياً لمدة {d} · {p}% من الراتب',warn_over:'أكثر من راتبك كله. جرّب {d} على الأقل.',warn_tight:'ادخار أكثر من 60% صعب. بنسبة 40% يستغرق حوالي {d}.',
 cd_days:'يوم',cd_t:'{n} يوم على الراتب',cd_today:'اليوم يوم الراتب!',cd_sub:'متبقٍ للصرف {l} · {d} في اليوم',afford_btn:'هل أستطيع شراءه؟',wish_btn:'الأمنيات',wish_btn_n:'الأمنيات ({n})',exp_btn:'المصروفات الشهرية',mx_t:'مصروفات {m}',mx_sum:'صرفت {a} من {b} · متبقٍ {c}',mx_over:'صرفت {a} من {b} · تجاوزت بـ {c}',bought:'اشتريته',close:'إغلاق',
@@ -695,6 +831,57 @@ let L = 'en';
 const t = (k, v) => { let s = (T[L][k] ?? T.en[k] ?? k); if (v) for (const n in v) s = s.split('{'+n+'}').join(v[n]); return s; };
 const loc = () => L === 'ar' ? 'ar-QA-u-nu-latn' : 'en-GB';
 
+/* ---------- icons and illustrations ---------- */
+const ICO = {
+  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>', chart:'<path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/>',
+  wallet:'<rect x="2.5" y="6" width="19" height="14" rx="3"/><path d="M2.5 10h19M16.5 15h2M6 6l9-3 1.5 3"/>', calendar:'<rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15h3"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>', check:'<rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4"/>',
+  receipt:'<path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/>', heart:'<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/>',
+  camera:'<path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="3.5"/>', target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>', cart:'<circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.2h11.6l2-8H6.3"/>',
+  car:'<path d="M4 16l1.6-5.1A2 2 0 0 1 7.5 9.5h9a2 2 0 0 1 1.9 1.4L20 16v3h-2.5M4 16v3h2.5M4 16h16"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/>',
+  bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>', cup:'<path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2.5v2.5M12 2.5v2.5"/>',
+  ticket:'<path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2z"/><path d="M14 7v2M14 11v2M14 15v2"/>', plane:'<path d="M2.5 15.5l19-8-5.5 12-3-5z"/><path d="M13 14.5l8.5-7"/>',
+  bag:'<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>', shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+  dots:'<circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/>', utensils:'<path d="M7 2v20M4 2v6a3 3 0 0 0 6 0V2M17 22V2c-2.5 1-4 4-4 8h4"/>',
+  gift:'<rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8c-2-4-6-4-5-1 .5 1 5 1 5 1s4.5 0 5-1c1-3-3-3-5 1"/>', moon:'<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+  eid:'<path d="M15.5 15A7 7 0 1 1 8.5 5.5a5.5 5.5 0 0 0 7 9.5z"/><path d="M18 3.5l.9 1.8 2 .3-1.4 1.4.3 2-1.8-.9-1.8.9.3-2-1.4-1.4 2-.3z"/>', flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
+  school:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>', mosque:'<path d="M4 21h16M6 21v-7h12v7M12 4c3 2 5 4 5 7H7c0-3 2-5 5-7zM12 2v2M3 21V11M21 21V11"/>'
+};
+const icon = k => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICO[k] || ICO.dots) + '</svg>';
+const CAT_KEYS = ['home','cart','car','bolt','cup','ticket','plane','bag','shield'];
+const CAT_COL = {home:'#0F8577', cart:'#3A86B4', car:'#5B6BC8', bolt:'#C08A2E', cup:'#B0703C', ticket:'#C2547A', plane:'#2A9D8F', bag:'#8A4F7D', shield:'#E0604A', dots:'#6B8287', music:'#2F9E44', tv:'#C2412C', utensils:'#B0703C', gift:'#C2547A', moon:'#3456C9', eid:'#3456C9', flag:'#8A1538', school:'#C08A2E', mosque:'#0F8577', heart:'#E0604A', calendar:'#0F8577'};
+function catKey(n){
+  n = String(n || ''); let i = T.en.cats.indexOf(n); if (i < 0) i = T.ar.cats.indexOf(n); if (i >= 0) return CAT_KEYS[i];
+  const l = n.toLowerCase(), m = [[/rent|house|home|سكن|إيجار|ايجار/, 'home'], [/grocer|lulu|carrefour|monoprix|بقال|سوبر/, 'cart'], [/uber|karwa|fuel|petrol|metro|transport|car|بنزين|مواصلات|سيار/, 'car'], [/bill|phone|electric|water|internet|فاتور|هاتف|كهرب|إنترنت/, 'bolt'], [/coffee|karak|eat|food|lunch|dinner|restaurant|قهوة|كرك|مطعم|غداء|عشاء/, 'cup'], [/fun|cinema|game|bowling|ترفيه|سينما/, 'ticket'], [/travel|vacation|trip|flight|سفر|إجاز/, 'plane'], [/shop|cloth|shoe|تسوق|ملابس/, 'bag'], [/emergenc|health|pharm|طوارئ|صيدلي|صحة/, 'shield']];
+  for (const [re, k] of m) if (re.test(l)) return k; return 'dots';
+}
+const catIco = n => { const k = catKey(n); return '<span class="ico" style="--c:' + (CAT_COL[k] || '#6B8287') + '">' + icon(k) + '</span>'; };
+const keyIco = k => '<span class="ico" style="--c:' + (CAT_COL[k] || '#0F8577') + '">' + icon(k) + '</span>';
+const ART = {
+  scene:'<svg class="scene" viewBox="0 0 320 200" aria-hidden="true"><defs><linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A2E36"/><stop offset=".75" stop-color="#145C63"/></linearGradient><radialGradient id="prlG" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#F3EAD6"/><stop offset="1" stop-color="#D9A441"/></radialGradient><clipPath id="clpG"><rect width="320" height="200" rx="30"/></clipPath></defs><g clip-path="url(#clpG)"><rect width="320" height="200" fill="url(#skyG)"/><g fill="#F3EAD6" opacity=".7"><circle cx="40" cy="30" r="1.6"/><circle cx="78" cy="52" r="1.2"/><circle cx="120" cy="24" r="1.4"/><circle cx="168" cy="44" r="1"/><circle cx="200" cy="18" r="1.5"/><circle cx="296" cy="96" r="1.2"/><circle cx="26" cy="74" r="1"/></g><circle cx="252" cy="54" r="38" fill="#F3EAD6" opacity=".07"/><circle cx="252" cy="54" r="24" fill="url(#prlG)"/><g fill="#0B3940"><rect x="16" y="112" width="16" height="40" rx="2"/><rect x="36" y="98" width="12" height="54" rx="2"/><path d="M54 152V90c0-11 18-11 18 0v62z"/><rect x="76" y="106" width="14" height="46" rx="2"/><path d="M94 152V102l8-13 8 13v50z"/><rect x="114" y="118" width="20" height="34" rx="2"/><rect x="214" y="120" width="40" height="32" rx="2"/><path d="M258 152v-48l10-11 10 11v48z"/><rect x="282" y="112" width="18" height="40" rx="2"/></g><path d="M0 142c40-8 80 8 120 0s80-8 120 0 60 6 80 2v60H0z" fill="#0F8577" opacity=".78"/><path d="M0 162c40-6 80 6 120 0s80-6 120 0 60 4 80 2v40H0z" fill="#3FB8A9" opacity=".32"/><path d="M134 144h60l-9 12h-43z" fill="#F4F7F5"/><path d="M163 144V94" stroke="#F4F7F5" stroke-width="2.5"/><path d="M163 96c18 10 27 30 29 46h-29z" fill="#F4F7F5" opacity=".95"/><path d="M161 102c-10 10-14 24-14 40h14z" fill="#F4F7F5" opacity=".7"/><g fill="url(#prlG)"><circle cx="36" cy="184" r="5"/><circle cx="52" cy="180" r="5.5"/><circle cx="69" cy="178" r="6"/><circle cx="87" cy="179" r="5.5"/><circle cx="103" cy="182" r="5"/></g></g></svg>',
+  photo:'<svg class="ph-art" viewBox="0 0 120 80" aria-hidden="true"><rect x="8" y="10" width="96" height="62" rx="12" fill="none" stroke="currentColor" stroke-width="3" opacity=".75"/><circle cx="36" cy="32" r="7" fill="currentColor" opacity=".75"/><path d="M12 66l26-22 15 13 14-12 33 21" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" opacity=".75"/><circle cx="102" cy="16" r="12" class="f-gold"/><path d="M102 10v12M96 16h12" stroke="#0A2E36" stroke-width="3" stroke-linecap="round"/></svg>',
+  track:'<svg viewBox="0 0 140 90" aria-hidden="true"><rect x="12" y="54" width="14" height="28" rx="5" class="f-w2"/><rect x="32" y="42" width="14" height="40" rx="5" class="f-w2"/><rect x="52" y="30" width="14" height="52" rx="5" class="f-w2"/><rect x="72" y="18" width="14" height="64" rx="5" class="f-ac"/><path d="M92 74q20-34 42-10-20-4-42 10z" class="f-pearl" opacity=".85"/><path d="M90 78q22 16 46 0-23-8-46 0z" class="f-pearl"/><circle cx="113" cy="72" r="8" class="f-gold"/><circle cx="110" cy="69" r="2.6" fill="#fff" opacity=".85"/></svg>',
+  budget:'<svg viewBox="0 0 140 90" aria-hidden="true"><rect x="18" y="22" width="86" height="58" rx="13" class="f-ac"/><rect x="18" y="22" width="86" height="16" rx="8" class="f-deep" opacity=".35"/><rect x="76" y="42" width="36" height="22" rx="9" class="f-pearl"/><circle cx="89" cy="53" r="4" class="f-gold"/><circle cx="120" cy="26" r="11" class="f-gold"/><circle cx="127" cy="46" r="8" class="f-gold" opacity=".8"/><circle cx="111" cy="10" r="6" class="f-gold" opacity=".55"/></svg>',
+  ahead:'<svg viewBox="0 0 140 90" aria-hidden="true"><rect x="16" y="16" width="72" height="66" rx="12" class="f-pearl"/><path d="M16 28a12 12 0 0 1 12-12h48a12 12 0 0 1 12 12v8H16z" class="f-coral"/><circle cx="34" cy="16" r="3.5" class="f-deep"/><circle cx="70" cy="16" r="3.5" class="f-deep"/><g class="f-deep" opacity=".22"><rect x="26" y="46" width="10" height="8" rx="2"/><rect x="42" y="46" width="10" height="8" rx="2"/><rect x="58" y="46" width="10" height="8" rx="2"/><rect x="26" y="60" width="10" height="8" rx="2"/><rect x="42" y="60" width="10" height="8" rx="2"/></g><rect x="58" y="60" width="10" height="8" rx="2" class="f-gold"/><path d="M118 18a22 22 0 1 0 16 38 18 18 0 1 1-16-38z" class="f-gold"/><path d="M104 22l1.6 3.2 3.5.5-2.5 2.5.6 3.5-3.2-1.7-3.2 1.7.6-3.5-2.5-2.5 3.5-.5z" class="f-pearl"/></svg>',
+  more:'<svg viewBox="0 0 140 90" aria-hidden="true"><rect x="18" y="18" width="60" height="24" rx="12" class="f-ac"/><circle cx="66" cy="30" r="9" class="f-pearl"/><rect x="18" y="50" width="60" height="24" rx="12" class="f-w2"/><circle cx="30" cy="62" r="9" class="f-pearl" opacity=".8"/><path d="M108 16l18 7v14c0 12-8 20-18 23-10-3-18-11-18-23V23z" class="f-gold"/><path d="M100 38l6 6 10-11" stroke="#0A2E36" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  receipt:'<svg viewBox="0 0 160 100" aria-hidden="true"><ellipse cx="80" cy="58" rx="64" ry="38" class="f-soft"/><path d="M58 14h44v70l-7-5-7 5-7-5-7 5-7-5-9 5z" class="f-card s-line"/><path d="M67 32h26M67 44h26M67 56h16" class="s-ac" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="72" r="13" class="f-gold"/><circle cx="106" cy="68" r="3.5" fill="#fff" opacity=".8"/></svg>',
+  plans:'<svg viewBox="0 0 160 100" aria-hidden="true"><ellipse cx="80" cy="58" rx="64" ry="38" class="f-soft"/><rect x="50" y="18" width="60" height="62" rx="12" class="f-card s-line"/><path d="M50 30a12 12 0 0 1 12-12h36a12 12 0 0 1 12 12v6H50z" class="f-ac"/><g class="f-ac" opacity=".25"><rect x="60" y="46" width="10" height="8" rx="2"/><rect x="75" y="46" width="10" height="8" rx="2"/><rect x="60" y="60" width="10" height="8" rx="2"/></g><rect x="90" y="46" width="10" height="8" rx="2" class="f-gold"/><path d="M122 20l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z" class="f-gold"/></svg>',
+  gift:'<svg viewBox="0 0 160 100" aria-hidden="true"><ellipse cx="80" cy="58" rx="64" ry="38" class="f-soft"/><rect x="54" y="44" width="52" height="40" rx="7" class="f-ac"/><rect x="50" y="34" width="60" height="14" rx="5" class="f-deep" opacity=".85"/><rect x="76" y="34" width="8" height="50" class="f-gold"/><path d="M80 34c-6-14-22-12-16-2 3 4 16 2 16 2s13 2 16-2c6-10-10-12-16 2" class="s-gold" fill="none" stroke-width="4" stroke-linejoin="round"/></svg>'
+};
+function paintArt(){ document.querySelectorAll('[data-art]').forEach(el => { el.innerHTML = ART[el.dataset.art] || ''; }); document.querySelectorAll('[data-ico]').forEach(el => { el.innerHTML = icon(el.dataset.ico); }); }
+
+/* ---------- sub-tabs ---------- */
+const SUBS = {goal:['overview','details','money'], track:['overview','chart','months'], budget:['cats','exp','bills'], ahead:['plans','bills','zakat'], more:['general','security','data']};
+let subSel = {}; try { subSel = JSON.parse(localStorage.getItem('gspdemo-sub') || '{}') || {}; } catch(e) { subSel = {}; }
+function renderSubtabs(){
+  document.querySelectorAll('.subtabs').forEach(nav => { const sc = nav.dataset.screen, cur = subSel[sc] || SUBS[sc][0];
+    nav.innerHTML = SUBS[sc].map(k => '<button data-sub="'+k+'" class="'+(k === cur ? 'on' : '')+'">'+esc(t('sub_' + sc + '_' + k))+'</button>').join('');
+    document.querySelectorAll('#s-' + sc + ' [data-part]').forEach(el => el.classList.toggle('part-off', el.dataset.part !== cur)); });
+}
+function showPart(sc, k){ subSel[sc] = k; try { localStorage.setItem('gspdemo-sub', JSON.stringify(subSel)); } catch(e) {} renderSubtabs(); if (sc === 'track' && k === 'chart') requestAnimationFrame(draw); }
+document.addEventListener('click', e => { const b = e.target.closest('.subtabs [data-sub]'); if (!b) return; showPart(b.parentElement.dataset.screen, b.dataset.sub); window.scrollTo({top: 0}); });
+
 /* ---------- dates & helpers ---------- */
 const pad2 = n => String(n).padStart(2,'0');
 const ym = d => d.getFullYear() + '-' + pad2(d.getMonth()+1);
@@ -715,7 +902,7 @@ let tt; const toast = m => { const e = $('toast'); e.textContent = m; e.classLis
 const armed = {}; function twoTap(btn, key, confirmTxt, fn){ if (armed[key]) { armed[key] = 0; fn(); return; } armed[key] = 1; const old = btn.textContent; btn.textContent = confirmTxt; setTimeout(() => { if (armed[key]) { armed[key] = 0; btn.textContent = old; } }, 3000); }
 
 /* ---------- state ---------- */
-const ACCENTS = [['ocean','#0e7c86'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
+const ACCENTS = [['ocean','#0F8577'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
 const SPLIT = [30,15,10,8,7,8,8,6,8];
 const SEASON_DEF = [['2026-12-18',500],['2027-02-08',1500],['2027-03-10',1500],['2027-05-16',1500],['2027-07-01',4000],['2027-08-25',1000]];
 const PRESETS = [[12,'weeks'],[6,'months'],[1,'years'],[2,'years'],[3,'years'],[5,'years']];
@@ -815,6 +1002,7 @@ function applyLang(){
   const h = document.documentElement; h.lang = L; h.dir = L === 'ar' ? 'rtl' : 'ltr'; document.title = t('app');
   document.querySelectorAll('[data-i]').forEach(e => e.textContent = t(e.dataset.i));
   document.querySelectorAll('[data-al]').forEach(e => e.setAttribute('aria-label', t(e.dataset.al)));
+  if (typeof renderSubtabs === 'function') renderSubtabs();
   $('wishName').placeholder = t('wish_name'); $('wishPrice').placeholder = t('price');
   [...$('langSeg').children, ...$('obLang').children].forEach(b => b.classList.toggle('on', b.dataset.l === L));
   paydayOptions(); renderWho();
@@ -835,11 +1023,18 @@ function applyAccent(){
   $('swatches').innerHTML = ACCENTS.map(([k,c]) => '<button class="sw'+(k===S.accent?' on':'')+'" data-a="'+k+'" style="background:'+c+'" aria-label="'+k+'"></button>').join('');
 }
 const TITLES = {goal:'tab_goal', track:'tab_track', budget:'tab_budget', ahead:'tab_ahead', more:'tab_more'};
+function updateBar(){
+  let name = ''; try { if (fbUser) name = String(fbUser.displayName || '').split(' ')[0]; } catch(e) {}
+  const home = tab === 'goal', h = new Date().getHours(), gk = h < 12 ? 'g_morning' : h < 17 ? 'g_afternoon' : 'g_evening';
+  $('barTitle').textContent = home ? (name ? t(gk) + ', ' + name : t(gk)) : t(TITLES[tab]);
+  $('barSub').textContent = home ? new Date().toLocaleDateString(loc(), {weekday: 'long', day: 'numeric', month: 'long'}) : '';
+  $('barAv').innerHTML = name ? esc(name[0].toUpperCase()) : icon('user');
+}
 function setTab(x){
   if (!TITLES[x]) x = 'goal'; tab = x;
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === 's-' + x));
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === x));
-  $('barTitle').textContent = x === 'goal' ? t('app') : t(TITLES[x]); window.scrollTo(0,0);
+  updateBar(); window.scrollTo(0,0);
   try { localStorage.setItem('gspdemo-tab', x); } catch(e) {}
   if (x === 'track') requestAnimationFrame(draw);
 }
@@ -854,7 +1049,11 @@ function fill(){
 }
 function renderGoal(){
   const g = G(), c = goalCalc(g), P = plan();
-  $('goalChips').innerHTML = S.goals.map((x,i) => '<button data-g="'+i+'" class="'+(x===g?'on':'')+'">'+esc(x.name || t('goal_new'))+'</button>').join('') + '<button class="add" id="addGoal">'+esc(t('new_goal'))+'</button>';
+  $('goalChips').innerHTML = S.goals.map((x,i) => { const cc = goalCalc(x), on10 = Math.round(cc.pct/10);
+    return '<button class="gcard'+(x===g?' on':'')+'" data-g="'+i+'">'+(x.photo ? '<img alt="" src="'+esc(x.photo)+'">' : '<span class="gph">'+icon('target')+'</span>')+'<b>'+esc(x.name || t('goal_new'))+'</b><span class="mini">'+Array.from({length:10}, (_,k) => '<i class="'+(k < on10 ? 'on' : '')+'"></i>').join('')+'</span><small>'+Math.round(cc.pct)+'%</small></button>'; }).join('') +
+    '<button class="gcard add" id="addGoal">'+icon('plus')+'<b>'+esc(t('fab_goal'))+'</b></button>';
+  const onP = Math.round(c.pct / 5); $('pearls').innerHTML = Array.from({length:20}, (_,k) => '<i style="--k:'+k+'" class="'+(k < onP ? 'on' : '')+'"></i>').join('');
+  $('pearlLbl').textContent = t('pearls_lbl', {p: Math.round(c.pct)});
   $('goalChips').hidden = false;
   $('bigSave').innerHTML = esc(fmt(c.save)) + '<span class="cur">' + esc(S.cur) + '</span>';
   $('bigSub').textContent = t('per_week', {w: money(c.week), d: durTxt(+g.dur, g.unit), p: S.salary ? Math.round(c.save/S.salary*100) : 0});
@@ -868,7 +1067,7 @@ function renderGoal(){
   // photo colour fill
   const ph = $('photo'), pct = c.pct;
   if (g.photo) { ph.classList.add('has'); ph.innerHTML = '<img class="gray" alt="" src="'+esc(g.photo)+'"><img class="color" alt="'+esc(g.name)+'" src="'+esc(g.photo)+'" style="clip-path:inset('+(100-pct).toFixed(1)+'% 0 0 0)"><div class="line" style="bottom:calc('+pct.toFixed(1)+'% - 1px)'+(pct<=0||pct>=100?';display:none':'')+'"></div><span class="badge">'+esc(t('saved_pct',{p:Math.round(pct)}))+'</span><span class="phedit">✎ '+esc(t('ph_edit'))+'</span>'; }
-  else { ph.classList.remove('has'); ph.textContent = t('add_photo'); }
+  else { ph.classList.remove('has'); ph.innerHTML = ART.photo + '<span>' + esc(t('add_photo')) + '</span>'; }
   ph.setAttribute('aria-label', t('add_photo'));
   $('aiPhoto').hidden = !(sample && imgBlob); $('findModel').hidden = !sample; $('delGoal').hidden = S.goals.length < 2;
   [...$('unitSeg').children].forEach(b => b.classList.toggle('on', b.dataset.u === g.unit));
@@ -988,14 +1187,14 @@ function renderBudget(){
   $('envSub').textContent = t('b_sub', {a: money(P.spend)});
   const exAll = expMonth(ym(new Date())), ex = spendExp(exAll);
   $('env').innerHTML = S.cats.map((k,i) => { const sp = sum(ex.filter(e => e.cat === k.name), e => e.amt), p = k.amt ? sp/k.amt*100 : (sp ? 100 : 0), rv = reserved(k.name), rp = k.amt ? Math.min(100 - Math.min(100,p), rv/k.amt*100) : 0;
-    return '<div class="cat"><input type="text" aria-label="'+esc(t('exp_cat'))+'" data-ci="'+i+'" data-f="name" value="'+esc(k.name)+'">'+
+    return '<div class="cat">'+catIco(k.name)+'<input type="text" aria-label="'+esc(t('exp_cat'))+'" data-ci="'+i+'" data-f="name" value="'+esc(k.name)+'">'+
       '<input type="number" aria-label="'+esc(t('planned'))+'" min="0" step="10" inputmode="decimal" data-ci="'+i+'" data-f="amt" value="'+esc(k.amt)+'">'+
       '<button class="x" data-del="'+i+'" aria-label="✕">✕</button>'+
       '<div class="meter"><div class="bar2"><i class="'+(sp > k.amt ? 'over' : '')+'" style="width:'+Math.min(100,p).toFixed(1)+'%"></i>'+(rv ? '<b style="inset-inline-start:'+Math.min(100,p).toFixed(1)+'%;width:'+rp.toFixed(1)+'%"></b>' : '')+'</div><span class="pct">'+esc(rv ? t('spent_of_r',{a:fmt(sp), b:fmt(k.amt), r:fmt(rv)}) : t('spent_of',{a:fmt(sp), b:fmt(k.amt)}))+'</span></div></div>'; }).join('');
   budgetTotals(P.spend);
   const list = exAll.slice().sort((a,b) => b.d.localeCompare(a.d));
   const tag = e => e.rid ? t('tag_rec') : e.fs ? t('tag_fs') : e.ps ? t('tag_ps') : e.plan ? t('tag_plan') : '';
-  const html = list.length ? list.map(e => '<div class="li"><div><p class="t">'+esc(e.note || e.cat)+'</p><p class="s">'+esc(e.cat + ' · ' + dLong(parseD(e.d)))+(tag(e) ? '<span class="tag">'+esc(tag(e))+'</span>' : '')+'</p></div><span class="num">'+esc(money(e.amt))+'</span><button class="x" data-dex="'+esc(e.id)+'" aria-label="✕">✕</button></div>').join('') : '<p class="small mute">'+esc(t('no_exp'))+'</p>';
+  const html = list.length ? list.map(e => '<div class="li ic">'+catIco(e.cat)+'<div><p class="t">'+esc(e.note || e.cat)+'</p><p class="s">'+esc(e.cat + ' · ' + dLong(parseD(e.d)))+(tag(e) ? '<span class="tag">'+esc(tag(e))+'</span>' : '')+'</p></div><span class="num">'+esc(money(e.amt))+'</span><button class="x" data-dex="'+esc(e.id)+'" aria-label="✕">✕</button></div>').join('') : '<div class="empty">'+ART.receipt+'<p>'+esc(t('no_exp'))+'</p></div>';
   $('expList').innerHTML = html; $('expList2').innerHTML = html;
   const tot = sum(ex, e => e.amt), left = P.spend - tot - reserved();
   $('mxTitle').textContent = t('mx_t', {m: mLong(ym(new Date()))});
@@ -1030,11 +1229,12 @@ const addWish = (name, price) => S.wish.push({id:uid(), name, price, added: ds(t
 function renderWish(){
   renderWaits();
   $('wish').innerHTML = S.wish.map(w => { const u = w.until ? parseD(w.until) : new Date(parseD(w.added).getTime() + 7*864e5), left = daysTo(u);
-    return '<div class="li"><div><p class="t">'+esc(w.name)+'</p><p class="s'+(left > 0 ? '' : ' ok')+'">'+esc(left > 0 ? t('decide_on',{d: dLong(u), n: left}) : t('ready'))+'</p></div><span class="num">'+esc(money(w.price))+'</span>'+
+    return '<div class="li ic">'+keyIco('heart')+'<div><p class="t">'+esc(w.name)+'</p><p class="s'+(left > 0 ? '' : ' ok')+'">'+esc(left > 0 ? t('decide_on',{d: dLong(u), n: left}) : t('ready'))+'</p></div><span class="num">'+esc(money(w.price))+'</span>'+
       '<button class="x" data-wdel="'+esc(w.id)+'" aria-label="✕">✕</button>' +
       '<div class="btns" style="grid-column:1/-1;grid-template-columns:1fr 1fr 1fr"><button class="btn sm soft" data-wskip="'+esc(w.id)+'">'+esc(t('skip'))+'</button><button class="btn sm soft" data-wplan="'+esc(w.id)+'">'+esc(t('plan_it'))+'</button><button class="btn sm'+(left > 0 ? ' line' : '')+'" data-wbuy="'+esc(w.id)+'">'+esc(t('buy'))+'</button></div></div>'; }).join('');
+  if (!S.wish.length) $('wish').innerHTML = '<div class="empty">' + ART.gift + '<p>' + esc(t('wish_empty')) + '</p></div>';
   $('skipped').textContent = S.skipped ? t('skipped_t', {a: money(S.skipped)}) : '';
-  $('wishBtn').textContent = S.wish.length ? t('wish_btn_n', {n: S.wish.length}) : t('wish_btn');
+  $('wishBtn').querySelector('.lbl').textContent = S.wish.length ? t('wish_btn_n', {n: S.wish.length}) : t('wish_btn');
 }
 function renderZakat(){
   const z = zakatCalc();
@@ -1075,11 +1275,23 @@ $('hours').addEventListener('input', e => { S.hours = Math.max(1, +e.target.valu
 $('unitSeg').addEventListener('click', e => { const u = e.target.dataset.u; if (u) { G().unit = u; save(); refreshMoney(); renderTrack(true); } });
 $('chips').addEventListener('click', e => { const i = e.target.dataset.p; if (i != null) { [G().dur, G().unit] = PRESETS[i]; fill(); save(); refreshMoney(); renderTrack(true); } });
 $('goalChips').addEventListener('click', e => {
-  if (e.target.id === 'addGoal') { S.goals.push(newGoal(t('goal_new'))); S.gi = S.goals.length-1; imgBlob = null; $('aiNote').textContent = ''; save(); fill(); renderAll(); toast(t('t_goal')); $('gName').select(); return; }
-  const i = e.target.dataset.g; if (i != null) { S.gi = +i; imgBlob = null; $('aiNote').textContent = ''; showAll = false; save(); fill(); renderAll(); }
+  if (e.target.closest('#addGoal')) { S.goals.push(newGoal(t('goal_new'))); S.gi = S.goals.length-1; imgBlob = null; $('aiNote').textContent = ''; save(); fill(); renderAll(); toast(t('t_goal')); showPart('goal', 'details'); $('gName').select(); return; }
+  const gb = e.target.closest('[data-g]'), i = gb ? gb.dataset.g : null; if (i != null) { S.gi = +i; imgBlob = null; $('aiNote').textContent = ''; showAll = false; save(); fill(); renderAll(); }
 });
 $('delGoal').addEventListener('click', () => twoTap($('delGoal'), 'del', t('del_confirm'), () => { S.goals.splice(S.gi, 1); S.gi = 0; save(); fill(); renderAll(); toast(t('t_del')); $('delGoal').textContent = t('del_goal'); }));
-$('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setTab(b.dataset.t); });
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.t) setTab(b.dataset.t); });
+$('barAv').addEventListener('click', () => setTab('more'));
+$('fabBtn').addEventListener('click', () => {
+  const items = [['exp','receipt','fab_exp'], ['scan','camera','fab_scan'], ['plan','calendar','fab_plan'], ['wish','heart','fab_wish'], ['check','check','fab_check'], ['goal','target','fab_goal']].filter(x => x[0] !== 'scan' || sample);
+  $('fabGrid').innerHTML = items.map(([k, ic, lb]) => '<button data-fa="'+k+'"><span class="ic">'+icon(ic)+'</span><span>'+esc(t(lb))+'</span></button>').join('');
+  $('fabOv').hidden = false;
+});
+$('fabClose').addEventListener('click', () => $('fabOv').hidden = true);
+$('fabGrid').addEventListener('click', e => { const b = e.target.closest('[data-fa]'); if (!b) return; $('fabOv').hidden = true; const k = b.dataset.fa;
+  if (k === 'exp') openExp(); else if (k === 'scan') openExp({scan: true}); else if (k === 'plan') openPlan(); else if (k === 'wish') $('wishBtn').click(); else if (k === 'check') openCheck();
+  else if (k === 'goal') { setTab('goal'); $('addGoal').click(); } });
+$('qaPlan').addEventListener('click', () => openPlan());
+$('qaCheck').addEventListener('click', () => openCheck());
 
 /* ---------- photo ---------- */
 function shrink(file, max, cb){
@@ -1341,11 +1553,14 @@ function planStatus(x){
   if (n < 0 || (n === 0 && new Date().getHours() >= 21)) return ['due', t('pl_s_due')];
   return x.mode === 'save' ? ['', t('pl_s_save', {a: money(x.amt / monthsUntil(d)), n})] : ['', t('pl_s_cat', {c: x.cat || t('other'), m: d.toLocaleDateString(loc(), {month:'long'})})];
 }
+const PS_KEYS = ['utensils','gift','moon','eid','eid','flag','plane','school','mosque'];
+function planIco(x){ let i = T.en.psugg.indexOf(x.name); if (i < 0) i = T.ar.psugg.indexOf(x.name); return i >= 0 ? keyIco(PS_KEYS[i]) : (x.cat ? catIco(x.cat) : keyIco('calendar')); }
 function renderPlans(){
   const open = S.plans.filter(x => !x.done).sort((a,b) => a.date.localeCompare(b.date)), done = S.plans.filter(x => x.done).sort((a,b) => b.date.localeCompare(a.date)).slice(0, 8);
   $('plans').innerHTML = open.concat(done).map(x => { const [cl, st] = planStatus(x);
-    return '<div class="li plan"><div><p class="t" data-pedit="'+esc(x.id)+'">'+esc(x.name)+'</p><p class="s '+(cl === 'due' ? '' : cl)+'">'+esc(dLong(parseD(x.date)) + ' · ' + st)+'</p></div><span class="num">'+esc(money(x.amt))+'</span><button class="x" data-pdel="'+esc(x.id)+'" aria-label="✕">✕</button>'+
+    return '<div class="li ic plan">'+planIco(x)+'<div><p class="t" data-pedit="'+esc(x.id)+'">'+esc(x.name)+'</p><p class="s '+(cl === 'due' ? '' : cl)+'">'+esc(dLong(parseD(x.date)) + ' · ' + st)+'</p></div><span class="num">'+esc(money(x.amt))+'</span><button class="x" data-pdel="'+esc(x.id)+'" aria-label="✕">✕</button>'+
       (cl === 'due' ? '<button class="btn sm pfull" data-pset="'+esc(x.id)+'">'+esc(t('pl_cost'))+'</button>' : '')+'</div>'; }).join('');
+  if (!S.plans.length) $('plans').innerHTML = '<div class="empty">' + ART.plans + '<p>' + esc(t('pl_empty')) + '</p></div>';
   const have = S.plans.filter(x => !x.done).map(x => x.name);
   $('planSugg').innerHTML = T[L].psugg.map((n,i) => have.includes(n) ? '' : '<button data-ps="'+i+'">+ '+esc(n)+'</button>').join('');
 }
@@ -1788,8 +2003,8 @@ $('pinBtn').addEventListener('click', () => { if (hasPin()) { try { localStorage
 document.addEventListener('visibilitychange', () => { if (document.hidden) hiddenAt = Date.now(); else if (hasPin() && hiddenAt && Date.now() - hiddenAt > 60000 && $('lock').hidden) openLock('unlock'); });
 
 /* ---------- sheets: close on backdrop / Escape ---------- */
-['ov','wlOv','mxOv','exOv','rpOv','plOv','psOv','paOv'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) { if (id === 'ov') $('dLater').click(); else $(id).hidden = true; } }));
-document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('ov').hidden) $('dLater').click(); if (!$('exOv').hidden) { $('exOv').hidden = true; return; } ['wlOv','mxOv','rpOv','plOv','psOv','paOv'].forEach(id => $(id).hidden = true); });
+['ov','wlOv','mxOv','exOv','rpOv','plOv','psOv','paOv','fabOv'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) { if (id === 'ov') $('dLater').click(); else $(id).hidden = true; } }));
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('ov').hidden) $('dLater').click(); if (!$('exOv').hidden) { $('exOv').hidden = true; return; } ['wlOv','mxOv','rpOv','plOv','psOv','paOv','fabOv'].forEach(id => $(id).hidden = true); });
 
 /* ---------- onboarding ---------- */
 let obStep = 1, obUnitV = 'years';
@@ -1909,6 +2124,7 @@ async function pushNow(){
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden && pushTimer) pushNow(); });
 function renderAccount(){
+  updateBar();
   $('accCard').hidden = !fbUser; if (!fbUser) return;
   const pd = (fbUser.providerData && fbUser.providerData[0]) || {}, name = fbUser.displayName || pd.displayName || fbUser.email || '';
   $('accAv').textContent = (name.trim()[0] || '?').toUpperCase(); $('accName').textContent = name; $('accEmail').textContent = (fbUser.email || pd.email || '') + ' · ' + t('acc_with', {p: ({'google.com':'Google','apple.com':'Apple','facebook.com':'Facebook'})[pd.providerId] || pd.providerId || ''});
@@ -1932,7 +2148,7 @@ function startApp(){ if (appStarted) return; appStarted = true; if (hasPin()) op
 /* ---------- start ---------- */
 function afterUnlock(){ if (firstRun) { loadDemo(); return; } else { setTimeout(autoCheck, 600); setTimeout(autoPlan, 900); } }
 $('apiKey').value = getKey(); if (AI_SERVER_DEFAULT) { $('apiKey').closest('div').hidden = true; } try { $('aiServer').value = localStorage.getItem('gspdemo-server') || ''; } catch(e) {} setupAI(); runRecurring();
-applyLang(); applyAccent(); fill(); renderAll(); setTab(tab);
+paintArt(); applyLang(); applyAccent(); fill(); renderAll(); setTab(tab);
 if (accountsOn()) initAccounts(); else startApp();
 if (remOn()) scheduleReminders(true);
 try { if (window.claude && window.claude.use) window.claude.use('sample').then(async sm => { if (!sm) return; artSample = sm; try { const lim = await sm.limits(); artImages = !!(lim && lim.images); } catch(e) {} setupAI(); renderAll(); }).catch(() => {}); } catch(e) {}
