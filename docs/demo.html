@@ -298,42 +298,6 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
 }
 @media(prefers-reduced-motion:reduce){.pearls i.on{animation:none}}
 
-/* ---- v3 "Pop": colourful default theme — every tab and every goal has its own colours ---- */
-:root[data-accent=pop]{--ac:#7C3AED;--ac2:#4C1D95;--deep:#2E1065;--gold:#FBBF24;--hi:#FBBF24;--coral:#F43F5E;
-  --bg:light-dark(#F7F5FF,#0E0A1F);--card:light-dark(#FFFFFF,#1A1433);--field:light-dark(#EFEBFF,#251D45);--line:light-dark(#E7E1FB,#2F2752);--low:light-dark(#CFC6F3,#4A3F7A);
-  --ink:light-dark(#1E1442,#EEEAFB);--mute:light-dark(#6B6290,#A69FC8);--pop:linear-gradient(135deg,#7C3AED 0%,#DB2777 55%,#F97316 100%)}
-:root[data-accent=pop] body{background:radial-gradient(520px 340px at 0% -60px,light-dark(#FFD6EC,#3B0F35),transparent 70%),radial-gradient(560px 380px at 100% -40px,light-dark(#D3E8FF,#0F2A4A),transparent 70%),radial-gradient(600px 420px at 50% 380px,light-dark(#FFF1C9,#2A1E07),transparent 70%),var(--bg);background-attachment:fixed}
-:root[data-accent=pop] #s-goal{--s1:#7C3AED;--s2:#DB2777}:root[data-accent=pop] #s-track{--s1:#2563EB;--s2:#06B6D4}:root[data-accent=pop] #s-budget{--s1:#F97316;--s2:#F59E0B}:root[data-accent=pop] #s-ahead{--s1:#DB2777;--s2:#F43F5E}:root[data-accent=pop] #s-more{--s1:#4F46E5;--s2:#8B5CF6}
-:root[data-accent=pop] .card,:root[data-accent=pop] .stat{box-shadow:0 14px 30px -22px rgba(76,29,149,.45)}
-:root[data-accent=pop] .hero{background:radial-gradient(70% 60% at 100% 0%,#FBBF2455,transparent 60%),radial-gradient(60% 50% at 0% 100%,#06B6D455,transparent 60%),var(--pop);box-shadow:0 24px 44px -20px #DB277788}
-:root[data-accent=pop] .hero .split div{background:#ffffff26}:root[data-accent=pop] .gphoto{background:#ffffff1f}
-:root[data-accent=pop] .banner{background:radial-gradient(80% 120% at 100% 100%,#ffffff33,transparent 60%),linear-gradient(135deg,var(--s1),var(--s2));color:#fff}
-:root[data-accent=pop] .banner .f-ac{fill:#ffffffe6}:root[data-accent=pop] .banner .f-w2{fill:#ffffff45}:root[data-accent=pop] .banner .f-deep{fill:var(--s1)}:root[data-accent=pop] .banner .f-pearl{fill:#fff}
-:root[data-accent=pop] .subtabs button.on{background:linear-gradient(135deg,var(--s1),var(--s2));color:#fff;box-shadow:0 6px 14px -8px var(--s1)}
-:root[data-accent=pop] .gcar .gcard:nth-child(5n+1){--gc:#EC4899}:root[data-accent=pop] .gcar .gcard:nth-child(5n+2){--gc:#0EA5E9}:root[data-accent=pop] .gcar .gcard:nth-child(5n+3){--gc:#F59E0B}:root[data-accent=pop] .gcar .gcard:nth-child(5n+4){--gc:#10B981}:root[data-accent=pop] .gcar .gcard:nth-child(5n+5){--gc:#8B5CF6}
-:root[data-accent=pop] .gcar .gcard:not(.add),:root[data-accent=pop] .shelf .gcard{background:color-mix(in srgb,var(--gc,#F59E0B) 14%,var(--card));border-color:color-mix(in srgb,var(--gc,#F59E0B) 30%,transparent)}
-:root[data-accent=pop] .gcard .gph{background:color-mix(in srgb,var(--gc,#F59E0B) 22%,var(--card));color:var(--gc,#F59E0B)}
-:root[data-accent=pop] .gcard .mini i.on{background:var(--gc,#F59E0B)}:root[data-accent=pop] .gcard small{color:color-mix(in srgb,var(--gc,#7C3AED) 75%,var(--ink))}
-:root[data-accent=pop] .gcar .gcard.on{border-color:var(--gc);box-shadow:0 0 0 3px color-mix(in srgb,var(--gc) 28%,transparent)}
-:root[data-accent=pop] .gcard.add{color:#DB2777;border-color:#F9A8D4}
-:root[data-accent=pop] .qa button .ic,:root[data-accent=pop] .fabgrid button .ic{color:#fff;border:0;box-shadow:0 10px 18px -10px var(--q1)}
-:root[data-accent=pop] .qa button:nth-child(4n+1) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+1) .ic{--q1:#F97316;background:linear-gradient(135deg,#F97316,#FBBF24)}
-:root[data-accent=pop] .qa button:nth-child(4n+2) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+2) .ic{--q1:#DB2777;background:linear-gradient(135deg,#DB2777,#F472B6)}
-:root[data-accent=pop] .qa button:nth-child(4n+3) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+3) .ic{--q1:#7C3AED;background:linear-gradient(135deg,#7C3AED,#A78BFA)}
-:root[data-accent=pop] .qa button:nth-child(4n+4) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+4) .ic{--q1:#0EA5E9;background:linear-gradient(135deg,#0284C7,#22D3EE)}
-:root[data-accent=pop] .tabs .fab{background:linear-gradient(135deg,#DB2777,#F97316);box-shadow:0 12px 26px -8px #DB2777aa}
-:root[data-accent=pop] .tabs button[data-t=goal].on{color:#7C3AED}:root[data-accent=pop] .tabs button[data-t=track].on{color:#2563EB}:root[data-accent=pop] .tabs button[data-t=budget].on{color:#EA580C}:root[data-accent=pop] .tabs button[data-t=ahead].on{color:#DB2777}
-:root[data-accent=pop] .tabs button.on [data-ico]{background:color-mix(in srgb,currentColor 14%,transparent)}
-:root[data-accent=pop] .avatar{background:linear-gradient(135deg,#DB2777,#F97316)}
-:root[data-accent=pop] .btn:not(.soft):not(.line):not(.danger){background:linear-gradient(135deg,#7C3AED,#DB2777)}
-:root[data-accent=pop] .cdnum{background:linear-gradient(135deg,#2563EB,#7C3AED);color:#fff}:root[data-accent=pop] .cdnum span{color:#ffffffc8}
-:root[data-accent=pop] .streak .sn{background:linear-gradient(135deg,#F97316,#DB2777);color:#fff}
-:root[data-accent=pop] .bdg:not(.off){background:color-mix(in srgb,#FBBF24 10%,var(--card));border-color:color-mix(in srgb,#FBBF24 35%,transparent)}
-:root[data-accent=pop] .yay{background:radial-gradient(80% 60% at 50% 20%,#FBBF2455,transparent 70%),var(--pop)}
-:root[data-accent=pop] .full{background:radial-gradient(120% 70% at 50% 0%,#DB277766,transparent 60%),#2E1065}
-:root[data-accent=pop] .codebox{background:linear-gradient(135deg,#EDE9FE,#FCE7F3);color:#4C1D95}
-:root[data-accent=pop] .spleft.todo{background:light-dark(#FFF4D6,#2E2408)}
-
 /* ---- v2.1: celebration, achieved shelf, badges, split, shared goals, debts ---- */
 .yay{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:24px;overflow:hidden;text-align:center;color:var(--pearl);background:radial-gradient(90% 60% at 50% 30%,color-mix(in srgb,var(--ac) 45%,transparent),transparent 70%),var(--deep)}
 .yayin{position:relative;max-width:420px;display:grid;gap:14px;justify-items:center}
@@ -375,6 +339,63 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
 .dsum .owe .num{color:var(--warn)}.dsum .owed .num{color:var(--okc)}
 .monnote{padding:12px 14px;border-radius:16px;background:color-mix(in srgb,var(--ac) 10%,var(--card));font-size:14px;font-weight:600}
 
+
+/* ---- v4: premium glass finish (teal "Gulf night" colours) ----
+   Frosted cards over a soft mint/periwinkle wash, a light glass balance card, round glass buttons, quiet shadows. */
+:root{--glass:light-dark(rgba(255,255,255,.72),rgba(14,44,51,.62));--glass-b:light-dark(rgba(255,255,255,.85),rgba(255,255,255,.07));
+  --shadow:0 1px 0 light-dark(rgba(255,255,255,.9),transparent) inset,0 18px 36px -22px light-dark(rgba(10,46,54,.32),rgba(0,0,0,.6))}
+body{background:radial-gradient(560px 420px at -10% -80px,light-dark(#CDEDE6,#0E3B40),transparent 70%),radial-gradient(620px 460px at 110% -60px,light-dark(#DCE2F8,#16244A),transparent 70%),radial-gradient(700px 520px at 50% 110%,light-dark(#E2F1EE,#082A30),transparent 70%),var(--bg);background-attachment:fixed}
+.card,.stat{background:var(--glass);border:1px solid var(--glass-b);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%)}
+.card{border-radius:28px}
+.appbar{background:color-mix(in srgb,var(--bg) 55%,transparent);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%)}
+.appbar .hello h1{font-size:22px}
+.iconbtn{width:44px;height:44px;border-radius:50%;background:var(--glass);border:1px solid var(--glass-b);box-shadow:var(--shadow)}
+.avatar{box-shadow:0 0 0 3px light-dark(#fff,#0C272E),0 10px 22px -10px rgba(10,46,54,.6)}
+/* the balance card: light glass gradient, dark text */
+.hero{color:var(--ink);border:1px solid var(--glass-b);border-radius:32px;padding:16px 16px 20px;
+  background:radial-gradient(90% 70% at 100% 0%,light-dark(rgba(255,255,255,.95),rgba(255,255,255,.07)),transparent 60%),linear-gradient(140deg,light-dark(#DDF2EE,#113A41) 0%,light-dark(#D9E4F8,#17284A) 100%);
+  box-shadow:0 1px 0 light-dark(#fff,transparent) inset,0 28px 50px -28px light-dark(rgba(15,133,119,.55),rgba(0,0,0,.7))}
+.hero .mute,.hero .pearl-lbl,.hero .teamline{color:var(--mute)}
+.hero .big{color:var(--ink)}
+.hero .split div{background:light-dark(rgba(255,255,255,.6),rgba(255,255,255,.06));border:1px solid var(--glass-b)}
+.gphoto{background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.06));border:1px solid var(--glass-b)}
+.gphoto:not(.has){color:var(--mute)}
+.pearls i{background:light-dark(rgba(10,46,54,.1),rgba(255,255,255,.12));box-shadow:inset 0 -2px 3px light-dark(rgba(10,46,54,.12),#0005)}
+.htop{display:flex;align-items:center;gap:8px}.htop p{margin:0}
+.hico{margin-inline-start:auto;width:52px;height:52px;border-radius:17px;display:grid;place-items:center;color:#fff;background:linear-gradient(140deg,var(--ac),var(--deep));box-shadow:0 12px 22px -12px var(--ac)}
+.hico svg{width:24px;height:24px}
+.eye{width:30px;height:30px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;background:transparent;color:var(--mute);cursor:pointer}.eye svg{width:18px;height:18px}
+.privacy .num,.privacy .big,.privacy .big2,.privacy .acc b,.privacy #pearlLbl{filter:blur(9px)}
+/* quick actions: round glass buttons with coloured icons */
+.qa .ic{border-radius:50%;background:var(--glass);border:1px solid var(--glass-b);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.qa button:nth-child(2) .ic{background:var(--glass);border-color:var(--glass-b)}.qa button:nth-child(3) .ic{background:var(--glass);border-color:var(--glass-b)}
+.qa button:nth-child(4) .ic{color:#3A86B4}
+.subtabs{background:var(--glass);border:1px solid var(--glass-b);box-shadow:var(--shadow);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%)}
+.subtabs button.on{background:light-dark(#fff,#1C4A52);box-shadow:0 6px 14px -8px rgba(10,46,54,.45)}
+.tabs{background:var(--glass);border:1px solid var(--glass-b);-webkit-backdrop-filter:blur(24px) saturate(170%);backdrop-filter:blur(24px) saturate(170%)}
+.btn:not(.soft):not(.line):not(.danger){box-shadow:0 12px 22px -14px var(--ac)}
+.btn.soft{background:light-dark(rgba(10,46,54,.06),rgba(255,255,255,.07))}
+input[type=text],input[type=number],input[type=month],input[type=date],input[type=password],select{background:light-dark(rgba(10,46,54,.05),rgba(255,255,255,.06));border:1px solid light-dark(rgba(10,46,54,.06),rgba(255,255,255,.06))}
+.sheet{background:light-dark(rgba(255,255,255,.9),rgba(12,39,46,.92));-webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);border-top:1px solid var(--glass-b)}
+.banner{box-shadow:0 22px 40px -26px rgba(10,46,54,.8)}
+/* accounts */
+.acctot{display:flex;align-items:center;gap:12px}
+.big2{font:600 34px/1.1 var(--display);letter-spacing:-.03em;margin:4px 0}
+.trend{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;color:var(--okc);margin:0}.trend.dn{color:var(--warn)}
+.link{border:0;background:none;color:var(--ac);font:600 14px var(--font);cursor:pointer;padding:6px 0}
+.accs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px}.accs::-webkit-scrollbar{display:none}
+.acc{flex:0 0 172px;display:grid;gap:6px;text-align:start;padding:14px;border-radius:22px;border:1px solid var(--glass-b);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.05));color:var(--ink);font:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.acc .top{display:flex;align-items:center;gap:8px}.acc .top .ico{width:34px;height:34px;border-radius:11px}.acc .top .ico svg{width:18px;height:18px}
+.acc .l4{margin-inline-start:auto;font-size:12.5px;color:var(--mute);font-weight:600;direction:ltr}
+.acc span.n{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.acc b{font:600 18px var(--display)}
+.acc.add{place-content:center;justify-items:center;color:var(--ac);border-style:dashed;background:transparent;box-shadow:none}.acc.add svg{width:24px;height:24px}
+.pick{display:grid;gap:8px}
+.pick button{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:start;padding:10px 12px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.pick button.on{border-color:var(--ac);box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 16%,transparent)}
+.pick button small{display:block;color:var(--mute);font-size:12.5px}.pick button b{font-weight:700;white-space:nowrap}
+.amtbig{display:flex;align-items:baseline;justify-content:center;gap:8px;padding:10px 0}
+.amtbig input{width:100%;max-width:240px;text-align:center;font:600 42px var(--display);letter-spacing:-.03em;background:transparent!important;border:0!important;color:var(--ink);padding:0}
+.amtbig span{font:600 18px var(--display);color:var(--mute)}
 </style>
 </head>
 <body>
@@ -387,7 +408,8 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
   <div class="gcar span" id="goalChips"></div>
   <section data-part="overview" class="card hero span">
     <div class="gphoto" id="photo" tabindex="0" role="button"></div>
-    <div><p class="small mute" data-i="save_month_lbl"></p><div class="big num" id="bigSave">0</div><div class="pearls" id="pearls" aria-hidden="true"></div><p class="pearl-lbl" id="pearlLbl"></p><p class="teamline" id="teamLine" hidden></p><p class="small mute" id="bigSub" style="margin-top:6px"></p></div>
+    <div class="htop"><p class="small mute" data-i="save_month_lbl"></p><button class="eye" id="eyeBtn" data-al="hide_amt"></button><span class="hico" data-ico="target"></span></div>
+    <div><div class="big num" id="bigSave">0</div><div class="pearls" id="pearls" aria-hidden="true"></div><p class="pearl-lbl" id="pearlLbl"></p><p class="teamline" id="teamLine" hidden></p><p class="small mute" id="bigSub" style="margin-top:6px"></p></div>
     <div class="split">
       <div><p class="small mute" data-i="salary"></p><p class="num" id="sSalary">0</p></div>
       <div><p class="small mute" data-i="to_spend"></p><p class="num" id="sSpend">0</p></div>
@@ -401,6 +423,12 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
     <button id="qaPlan"><span class="ic" data-ico="calendar"></span><span data-i="qa_plan"></span></button>
     <button id="qaCheck"><span class="ic" data-ico="check"></span><span data-i="qa_check"></span></button>
   </nav>
+  <section data-part="overview" class="card span stackf" id="accCard2">
+    <div class="rowline" style="display:flex;align-items:center;justify-content:space-between"><h2 data-i="accs_t"></h2><button class="link" id="accAll" data-i="see_all"></button></div>
+    <div class="acctot"><div><p class="small mute" style="display:flex;align-items:center;gap:6px;margin:0"><span data-i="tot_bal"></span><button class="eye" id="eyeBtn2" data-al="hide_amt"></button></p><p class="big2 num" id="totBal">0</p><p class="trend" id="totTrend"></p></div><span class="hico" data-ico="wallet"></span></div>
+    <div class="accs" id="accList"></div>
+    <button class="btn" id="moveBtn" data-i="move_t"></button>
+  </section>
   <div class="notices span" id="notices" data-part="overview"></div>
   <section data-part="overview" class="card sheetcard span" id="sheetCard" hidden>
     <p style="font-weight:700" id="shTitle"></p><p class="small mute" data-i="sh_sub" style="margin-top:2px"></p>
@@ -663,6 +691,36 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
   <button data-t="ahead"><span data-ico="calendar"></span><span data-i="tab_ahead"></span></button>
 </nav>
 
+<!-- accounts sheet -->
+<div class="ov" id="acOv" hidden><div class="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <h2 data-i="accs_t"></h2>
+  <div id="acManage" style="margin-top:10px"></div>
+  <div class="stackf" style="margin-top:14px">
+    <h2 id="acFormT" style="font-size:17px"></h2>
+    <div class="seg" id="acKind"><button data-k="bank" data-i="acc_kind_bank"></button><button data-k="savings" data-i="acc_kind_savings"></button><button data-k="card" data-i="acc_kind_card"></button><button data-k="cash" data-i="acc_kind_cash"></button></div>
+    <div class="row2" style="grid-template-columns:minmax(0,1fr) 120px"><div><label for="acName" data-i="acc_name"></label><input type="text" id="acName" maxlength="30"></div><div><label for="acL4" data-i="acc_last4"></label><input type="text" id="acL4" maxlength="4" inputmode="numeric" pattern="[0-9]*"></div></div>
+    <div><label for="acBal" data-i="acc_bal"></label><input type="number" id="acBal" step="any" inputmode="decimal"></div>
+    <button class="btn" id="acSave" data-i="acc_save"></button>
+    <div id="acMoves"></div>
+    <div class="btns"><button class="btn danger" id="acDel" data-i="db_del" hidden></button><button class="btn soft" id="acClose" data-i="close"></button></div>
+  </div>
+</div></div>
+
+<!-- move money sheet -->
+<div class="ov" id="mvOv" hidden><div class="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <h2 data-i="move_t"></h2>
+  <div class="stackf" style="margin-top:12px">
+    <div><p class="small mute" data-i="move_from" style="margin:0 0 6px"></p><div class="pick" id="mvFrom"></div></div>
+    <div><p class="small mute" data-i="move_to" style="margin:0 0 6px"></p><div class="pick" id="mvTo"></div></div>
+    <div><p class="small mute" data-i="move_amt" style="margin:0"></p><div class="amtbig"><input type="number" id="mvAmt" min="0" step="any" inputmode="decimal" placeholder="0" aria-label="amount"><span id="mvCur"></span></div></div>
+    <div><label for="mvNote" data-i="move_note"></label><input type="text" id="mvNote" maxlength="60"></div>
+    <button class="btn" id="mvGo"></button>
+    <button class="btn soft" id="mvClose" data-i="close"></button>
+  </div>
+</div></div>
+
 <!-- debt sheet -->
 <div class="ov" id="dbOv" hidden><div class="sheet" role="dialog" aria-modal="true">
   <div class="grab"></div>
@@ -794,6 +852,7 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
     <div class="row2"><div><label for="exAmt" data-i="exp_amt"></label><input type="number" id="exAmt" min="0" step="any" inputmode="decimal"></div><div><label for="exDate" data-i="exp_date"></label><input type="date" id="exDate"></div></div>
     <div><label for="exCat" data-i="exp_cat"></label><select id="exCat"></select></div>
     <div><label for="exMemo" data-i="exp_note_opt"></label><input type="text" id="exMemo" maxlength="60"></div>
+    <div id="exAccRow" hidden><label for="exAcc" data-i="paid_from"></label><select id="exAcc"></select></div>
     <div class="btns"><button type="button" class="btn soft" id="exCancel" data-i="cancel"></button><button type="button" class="btn" id="exSave" data-i="save"></button></div>
   </form>
 </div></div>
@@ -870,7 +929,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 /* ---------- translations ---------- */
 const T = {
-en:{sub_budget_split:'Split',sub_ahead_debts:'Debts',shelf_t:'Achieved',shelf_on:'Reached {d}',yay_t:'You reached your goal!',yay_sub:'{g}: {a} saved in {d}.',yay_new:'Start a new goal',yay_keep:'Close',badges_t:'Badges',streak_n:'{n}-month streak',streak_0:'No streak yet',streak_sub:'Months in a row you hit your saving target for {g}. Best: {b}.',streak_sub0:'Hit your saving target in your month-end check-in to start one.',b_first:'First check-in',b_first_d:'Finished a month-end check-in',b_s3:'3 in a row',b_s3_d:'Saving target hit 3 months running',b_s6:'6 in a row',b_s6_d:'Saving target hit 6 months running',b_under:'Under budget',b_under_d:'A month without overspending',b_half:'Halfway',b_half_d:'A goal at 50% or more',b_goal:'Goal reached',b_goal_d:'Finished a whole goal',b_wish:'Smart skip',b_wish_d:'Skipped something on the wishlist',b_plan:'Plan kept',b_plan_d:'A plan that stayed in its limit',b_debt:'Debt cleared',b_debt_d:'Paid back, or got paid back',b_zakat:'Zakat ready',b_zakat_d:'Set your zakat year',t_badge:'New badge: {b}',hij_t:'Hijri dates',hij_sub:'Show the Hijri date next to dates, for Ramadan, Eid and zakat.',on:'On',off:'Off',debts_t:'Debts',debts_sub:'Money you owe and money people owe you. You get a reminder on the home screen before it is due.',i_owe:'I owe',owed_me:'Owed to me',add_debt:'Add a debt',db_t:'Debt',db_owe:'I owe someone',db_owed:'Someone owes me',db_who:'Person or place',db_due:'Due date (optional)',db_note:'Note (optional)',db_save:'Save debt',db_del:'Delete',db_s_owe:'You owe',db_s_owed:'Owes you',db_in:'due {d} · in {n} days',db_today:'due today',db_late:'{n} days late',db_nodue:'no due date',db_paid_on:'Paid {d}',mark_paid:'Mark as paid',db_empty:'No debts. Add one when you borrow or lend money.',db_rem_owe:'You owe {w} {a}, {s}.',db_rem_owed:'{w} owes you {a}, {s}.',t_db_need:'Add a name and an amount',t_db_paid:'Marked as paid',fab_debt:'Debt',sh_t:'Shared goal',shr_sub:'Save for this goal with family or a friend. Each person adds their own savings, and everyone sees the total.',sh_signin:'Sign in to share a goal. Only people with the 8-letter code can see it.',sh_make:'Share this goal',sh_code_l:'Got a code from someone?',sh_join:'Join',sh_code_ph:'8-letter code',sh_copy:'Copy code',sh_send:'Send code',sh_leave:'Leave shared goal',sh_end:'Stop sharing',sh_you:'You',sh_owner_note:'Only the person who shared it can change the name and price.',sh_share:'Your share is {a} a month, split between {n} people.',team_line:'Saving with {w} · together {a}',t_sh_made:'Goal shared. Send the code to the people saving with you.',t_sh_joined:'You joined “{g}”',t_sh_have:'You are already in this goal',t_sh_bad:'No shared goal with that code',t_sh_full:'This goal already has 6 people',t_sh_err:'Could not reach the server. Try again.',t_sh_left:'You left the shared goal',t_sh_gone:'The shared goal was stopped. Your savings stay in your own goal.',t_copied:'Code copied',sh_msg:'Join my goal “{g}” in Goal Planner. Code: {c}',sh_conf_leave:'Tap again to leave',sh_conf_end:'Tap again to stop sharing',sp_t:'Split my salary',sp_sub:'Decide where every riyal goes: savings, sending home and each kind of spending. Type an amount or a percentage.',sp_amt:'Amount',sp_g_save:'Savings',sp_g_fixed:'Set aside',sp_g_spend:'Spending',sp_save_for:'Save for {g}',sp_by:'reach it by {d}',sp_done:'already reached',sp_aside:'Yearly bills and plans',sp_aside_h:'worked out for you from the Plans tab',sp_of:'{p}% of salary',sp_left:'Left to assign',sp_over:'Assigned too much, over by',sp_ok:'Every riyal has a job',sp_rest_save:'Put the rest into savings',sp_take_save:'Take it from savings',sp_fill:'Fit spending to what is left',mon_note:'You chose to save {a} a month in Split my salary, so you reach it in about {d}.',mon_clear:'Pick a time instead',t_sp_rest:'Added {a} a month to {g}',tab_goal:'Home',tab_ahead:'Plans',sub_goal_overview:'Overview',sub_goal_details:'Goal',sub_goal_money:'Salary',sub_track_overview:'Summary',sub_track_chart:'Chart',sub_track_months:'Months',sub_budget_cats:'Categories',sub_budget_exp:'Expenses',sub_budget_bills:'Monthly bills',sub_ahead_plans:'Plans',sub_ahead_bills:'Yearly bills',sub_ahead_zakat:'Zakat',sub_more_general:'General',sub_more_security:'Security',sub_more_data:'Data & AI',bn_track:'Every month at a glance: what you saved, spent and still owe.',bn_budget:'Every part of your spending money has a job.',bn_ahead:'Dinners, Eid, trips and yearly bills, ready before they arrive.',bn_more:'Language, colours, security and your data.',g_morning:'Good morning',g_afternoon:'Good afternoon',g_evening:'Good evening',qa_exp:'Expenses',qa_plan:'New plan',qa_check:'Check-in',fab_t:'Add',fab_exp:'Expense',fab_scan:'Scan receipt',fab_plan:'Plan',fab_wish:'Wishlist',fab_check:'Check-in',fab_goal:'New goal',pearls_lbl:'{p}% of the way there',pl_empty:'No plans yet. Add a dinner, a trip or Eid, or tap a suggestion below.',wish_empty:'Nothing here yet. Add something you want and decide later.',gate_sub:'Sign in to start. Your plan is backed up safely, so you never lose it when you change phones.',g_google:'Continue with Google',g_apple:'Continue with Apple',g_facebook:'Continue with Facebook',g_consent:'By continuing you agree that we store your name, email and a backup of your plan.',g_wait:'Signing in…',g_loading:'Loading…',g_fail:'Sign-in did not work. Please try again.',g_exists:'This email already uses another sign-in method. Please use that one.',g_offline:'No internet connection. Connect and try again.',acc_t:'Account',acc_sync:'Backed up {t}',acc_never:'Not backed up yet',acc_with:'Signed in with {p}',signout:'Sign out',del_acc:'Delete account',del_acc_c:'Tap again — deletes your account and backup',t_restored_cloud:'Your plan was restored from your backup',t_deleted:'Account deleted',t_big:'Backup is too large — remove some photos',relogin:'Please sign in again to confirm.',ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
+en:{t_saved:'Saved',accs_t:'Accounts',see_all:'See all',tot_bal:'Total balance',trend_up:'↑ {p}% from last month',trend_dn:'↓ {p}% from last month',acc_empty:'Add your bank accounts, cards and cash to see your total balance in one place.',add_acc:'Add account',move_t:'Move money',move_from:'From account',move_to:'To',move_amt:'Amount',move_note:'Note (optional)',move_go:'Move {a}',t_moved:'Moved {a} to {t}',t_move_need:'Pick where the money goes and an amount',t_move_low:'That is more than the balance of {a}',acc_kind_bank:'Bank',acc_kind_savings:'Savings',acc_kind_card:'Card',acc_kind_cash:'Cash',acc_name:'Name',acc_last4:'Last 4 digits',acc_bal:'Balance now',acc_save:'Save account',acc_new:'New account',acc_edit:'Edit account',acc_moves:'Recent moves',paid_from:'Paid from (optional)',not_linked:'Not linked to an account',hide_amt:'Hide amounts',t_acc_need:'Add a name for the account',mv_goal:'Save for {g}',acc_need_two:'Add an account first, then you can move money to your goals or between accounts.',fab_move:'Move money',sub_budget_split:'Split',sub_ahead_debts:'Debts',shelf_t:'Achieved',shelf_on:'Reached {d}',yay_t:'You reached your goal!',yay_sub:'{g}: {a} saved in {d}.',yay_new:'Start a new goal',yay_keep:'Close',badges_t:'Badges',streak_n:'{n}-month streak',streak_0:'No streak yet',streak_sub:'Months in a row you hit your saving target for {g}. Best: {b}.',streak_sub0:'Hit your saving target in your month-end check-in to start one.',b_first:'First check-in',b_first_d:'Finished a month-end check-in',b_s3:'3 in a row',b_s3_d:'Saving target hit 3 months running',b_s6:'6 in a row',b_s6_d:'Saving target hit 6 months running',b_under:'Under budget',b_under_d:'A month without overspending',b_half:'Halfway',b_half_d:'A goal at 50% or more',b_goal:'Goal reached',b_goal_d:'Finished a whole goal',b_wish:'Smart skip',b_wish_d:'Skipped something on the wishlist',b_plan:'Plan kept',b_plan_d:'A plan that stayed in its limit',b_debt:'Debt cleared',b_debt_d:'Paid back, or got paid back',b_zakat:'Zakat ready',b_zakat_d:'Set your zakat year',t_badge:'New badge: {b}',hij_t:'Hijri dates',hij_sub:'Show the Hijri date next to dates, for Ramadan, Eid and zakat.',on:'On',off:'Off',debts_t:'Debts',debts_sub:'Money you owe and money people owe you. You get a reminder on the home screen before it is due.',i_owe:'I owe',owed_me:'Owed to me',add_debt:'Add a debt',db_t:'Debt',db_owe:'I owe someone',db_owed:'Someone owes me',db_who:'Person or place',db_due:'Due date (optional)',db_note:'Note (optional)',db_save:'Save debt',db_del:'Delete',db_s_owe:'You owe',db_s_owed:'Owes you',db_in:'due {d} · in {n} days',db_today:'due today',db_late:'{n} days late',db_nodue:'no due date',db_paid_on:'Paid {d}',mark_paid:'Mark as paid',db_empty:'No debts. Add one when you borrow or lend money.',db_rem_owe:'You owe {w} {a}, {s}.',db_rem_owed:'{w} owes you {a}, {s}.',t_db_need:'Add a name and an amount',t_db_paid:'Marked as paid',fab_debt:'Debt',sh_t:'Shared goal',shr_sub:'Save for this goal with family or a friend. Each person adds their own savings, and everyone sees the total.',sh_signin:'Sign in to share a goal. Only people with the 8-letter code can see it.',sh_make:'Share this goal',sh_code_l:'Got a code from someone?',sh_join:'Join',sh_code_ph:'8-letter code',sh_copy:'Copy code',sh_send:'Send code',sh_leave:'Leave shared goal',sh_end:'Stop sharing',sh_you:'You',sh_owner_note:'Only the person who shared it can change the name and price.',sh_share:'Your share is {a} a month, split between {n} people.',team_line:'Saving with {w} · together {a}',t_sh_made:'Goal shared. Send the code to the people saving with you.',t_sh_joined:'You joined “{g}”',t_sh_have:'You are already in this goal',t_sh_bad:'No shared goal with that code',t_sh_full:'This goal already has 6 people',t_sh_err:'Could not reach the server. Try again.',t_sh_left:'You left the shared goal',t_sh_gone:'The shared goal was stopped. Your savings stay in your own goal.',t_copied:'Code copied',sh_msg:'Join my goal “{g}” in Goal Planner. Code: {c}',sh_conf_leave:'Tap again to leave',sh_conf_end:'Tap again to stop sharing',sp_t:'Split my salary',sp_sub:'Decide where every riyal goes: savings, sending home and each kind of spending. Type an amount or a percentage.',sp_amt:'Amount',sp_g_save:'Savings',sp_g_fixed:'Set aside',sp_g_spend:'Spending',sp_save_for:'Save for {g}',sp_by:'reach it by {d}',sp_done:'already reached',sp_aside:'Yearly bills and plans',sp_aside_h:'worked out for you from the Plans tab',sp_of:'{p}% of salary',sp_left:'Left to assign',sp_over:'Assigned too much, over by',sp_ok:'Every riyal has a job',sp_rest_save:'Put the rest into savings',sp_take_save:'Take it from savings',sp_fill:'Fit spending to what is left',mon_note:'You chose to save {a} a month in Split my salary, so you reach it in about {d}.',mon_clear:'Pick a time instead',t_sp_rest:'Added {a} a month to {g}',tab_goal:'Home',tab_ahead:'Plans',sub_goal_overview:'Overview',sub_goal_details:'Goal',sub_goal_money:'Salary',sub_track_overview:'Summary',sub_track_chart:'Chart',sub_track_months:'Months',sub_budget_cats:'Categories',sub_budget_exp:'Expenses',sub_budget_bills:'Monthly bills',sub_ahead_plans:'Plans',sub_ahead_bills:'Yearly bills',sub_ahead_zakat:'Zakat',sub_more_general:'General',sub_more_security:'Security',sub_more_data:'Data & AI',bn_track:'Every month at a glance: what you saved, spent and still owe.',bn_budget:'Every part of your spending money has a job.',bn_ahead:'Dinners, Eid, trips and yearly bills, ready before they arrive.',bn_more:'Language, colours, security and your data.',g_morning:'Good morning',g_afternoon:'Good afternoon',g_evening:'Good evening',qa_exp:'Expenses',qa_plan:'New plan',qa_check:'Check-in',fab_t:'Add',fab_exp:'Expense',fab_scan:'Scan receipt',fab_plan:'Plan',fab_wish:'Wishlist',fab_check:'Check-in',fab_goal:'New goal',pearls_lbl:'{p}% of the way there',pl_empty:'No plans yet. Add a dinner, a trip or Eid, or tap a suggestion below.',wish_empty:'Nothing here yet. Add something you want and decide later.',gate_sub:'Sign in to start. Your plan is backed up safely, so you never lose it when you change phones.',g_google:'Continue with Google',g_apple:'Continue with Apple',g_facebook:'Continue with Facebook',g_consent:'By continuing you agree that we store your name, email and a backup of your plan.',g_wait:'Signing in…',g_loading:'Loading…',g_fail:'Sign-in did not work. Please try again.',g_exists:'This email already uses another sign-in method. Please use that one.',g_offline:'No internet connection. Connect and try again.',acc_t:'Account',acc_sync:'Backed up {t}',acc_never:'Not backed up yet',acc_with:'Signed in with {p}',signout:'Sign out',del_acc:'Delete account',del_acc_c:'Tap again — deletes your account and backup',t_restored_cloud:'Your plan was restored from your backup',t_deleted:'Account deleted',t_big:'Backup is too large — remove some photos',relogin:'Please sign in again to confirm.',ph_title:'Goal photo',ph_pick:'Pick the photo you like',ph_change:'Find photos of this goal',ph_upload:'Upload from your phone',ph_remove:'Remove photo',ph_loading:'Finding photos…',ph_empty:'No photos found — upload your own.',ph_edit:'Change',ph_tip:'Not the right photo? Tap the photo to change it.',find_model:'Find the exact model and photo',models_wait:'Looking for models…',model_q:'Which one do you mean?',model_set:'Set to {n}. The price is an estimate — change it if you know the real one.',need_name:'Type what you want to buy first.',ai_server:'AI server address',ai_server_sub:'Your Cloudflare Worker address (see README). With it, every user gets AI and photo search without needing their own key.',model_nophoto:'No photo found — tap the photo area to add your own.',m_hint:'Tap a month to see its sheet · swipe right to download Excel',view_t:'{m} sheet',view_btn:'View sheet',sw_dl:'Download Excel',view_sheet:'View sheet',demo_t:'Sample data',demo_sub:'Fill the app with a month of example data to try every feature. This replaces your current data — download a backup first if you need it.',demo_btn:'Load sample data',demo_confirm:'Tap again — this replaces your data',demo_try:'Try with sample data',t_demo:'Sample data loaded',plans_t:'Plans',plans_sub:'Dinners, trips, Eid, gifts — set a limit and the money is put aside. After the date, the app asks what it really cost.',add_plan:'+ Add plan',plan_t:'Plan',pl_name:'What is it?',pl_date:'When?',pl_amt:'Limit',pl_mode:'Pay from',pl_m_cat:"This month's budget",pl_m_save:'Save monthly',pl_cat:'Category',pl_h_cat:'Put aside from {c} in {m}.',pl_h_save:'Saves {a} a month until {d}.',pl_s_cat:'From {c} · {m}',pl_s_save:'Saving {a} a month · in {n} days',pl_s_due:'Waiting for the real cost',pl_cost:'How much did it cost?',pl_done_ok:'Spent {a} · within the limit',pl_done_over:'Spent {a} · {o} over, {s}',pl_done_under:'Spent {a} · {u} under, {s}',
 ps_title:'How much did {n} cost?',ps_limit:'Your limit was {a}.',ps_over:'{o} over your limit. Take the extra from:',ps_under:'{u} under your limit. What should happen to it?',ps_ok:'Right on your limit.',src_cat:'The same category ({c})',src_left:'Money left over this month',src_buffer:'Emergency buffer',src_goal:'Goal savings — delays {g} by {n} days',und_keep:'Keep it in {c}',und_keep_save:'Keep it as spending money',und_goal:'Add it to {g} savings',from_cat:'from {c}',from_left:'from money left over',from_buffer:'from emergency buffer',from_goal:'from goal savings',to_keep:'kept',to_goal:'added to savings',t_plan:'Plan saved',t_plan_done:'Plan updated',plan_it:'Plan it',plan_remind:'{s} is in {n} days — {a} put aside.',
 tag_rec:'Monthly',tag_plan:'Plan',tag_fs:'From savings',tag_ps:'From plan savings',spent_of_r:'{a} of {b} · {r} for plans',
 rec_t:'Monthly bills & subscriptions',rec_sub:'Spotify, phone, internet, rent… added to your expenses automatically every month.',add_rec:'+ Add monthly bill',rec_day:'Day {d}',rec_info:'Added automatically on the {o} of every month',rec_info0:'Enter the amount to start',rec_name:'Monthly bill',t_rec:'Added to this month',
@@ -918,7 +977,7 @@ cats:['Rent & housing','Groceries','Transport & fuel','Bills & phone','Coffee & 
 seasons:['Qatar National Day','Ramadan','Eid al-Fitr','Eid al-Adha','Summer travel','Back to school'],
 bills:['Car registration (Istimara)','Car insurance','QID renewal','Phone contract'],
 duesugg:['Rent','Credit card','Loan','Car','Family']},
-ar:{sub_budget_split:'التقسيم',sub_ahead_debts:'الديون',shelf_t:'أهداف تحققت',shelf_on:'تحقق {d}',yay_t:'حققت هدفك!',yay_sub:'{g}: ادّخرت {a} خلال {d}.',yay_new:'ابدأ هدفاً جديداً',yay_keep:'إغلاق',badges_t:'الأوسمة',streak_n:'{n} أشهر متتالية',streak_0:'لا توجد سلسلة بعد',streak_sub:'أشهر متتالية حققت فيها هدف الادخار لـ {g}. الأفضل: {b}.',streak_sub0:'حقق هدف الادخار في مراجعة نهاية الشهر لتبدأ سلسلة.',b_first:'أول مراجعة',b_first_d:'أنهيت مراجعة نهاية شهر',b_s3:'3 متتالية',b_s3_d:'حققت الادخار 3 أشهر متتالية',b_s6:'6 متتالية',b_s6_d:'حققت الادخار 6 أشهر متتالية',b_under:'ضمن الميزانية',b_under_d:'شهر بدون تجاوز',b_half:'نصف الطريق',b_half_d:'هدف وصل 50% أو أكثر',b_goal:'هدف تحقق',b_goal_d:'أكملت هدفاً كاملاً',b_wish:'تخطٍّ ذكي',b_wish_d:'تخطيت شيئاً من الأمنيات',b_plan:'خطة ملتزمة',b_plan_d:'خطة بقيت ضمن حدها',b_debt:'دين مسدد',b_debt_d:'سددت ديناً أو استرجعته',b_zakat:'الزكاة جاهزة',b_zakat_d:'حددت حول الزكاة',t_badge:'وسام جديد: {b}',hij_t:'التاريخ الهجري',hij_sub:'اعرض التاريخ الهجري بجانب التواريخ، لرمضان والعيد والزكاة.',on:'تشغيل',off:'إيقاف',debts_t:'الديون',debts_sub:'المال الذي عليك والمال الذي لك عند الآخرين. يظهر لك تذكير في الرئيسية قبل موعده.',i_owe:'عليّ',owed_me:'لي',add_debt:'أضف ديناً',db_t:'دين',db_owe:'أنا مدين لشخص',db_owed:'شخص مدين لي',db_who:'الشخص أو الجهة',db_due:'تاريخ السداد (اختياري)',db_note:'ملاحظة (اختياري)',db_save:'احفظ الدين',db_del:'حذف',db_s_owe:'عليك',db_s_owed:'عليه لك',db_in:'موعده {d} · بعد {n} يوم',db_today:'موعده اليوم',db_late:'متأخر {n} يوم',db_nodue:'بدون موعد',db_paid_on:'سُدد {d}',mark_paid:'تم السداد',db_empty:'لا توجد ديون. أضف ديناً عندما تقترض أو تُقرض.',db_rem_owe:'عليك لـ {w} مبلغ {a}، {s}.',db_rem_owed:'لك عند {w} مبلغ {a}، {s}.',t_db_need:'أضف اسماً ومبلغاً',t_db_paid:'تم تسجيل السداد',fab_debt:'دين',sh_t:'هدف مشترك',shr_sub:'ادّخر لهذا الهدف مع العائلة أو صديق. كل شخص يضيف مدخراته، والجميع يرى المجموع.',sh_signin:'سجّل الدخول لمشاركة هدف. لا يراه إلا من لديه الرمز المكوّن من 8 أحرف.',sh_make:'شارك هذا الهدف',sh_code_l:'وصلك رمز من أحد؟',sh_join:'انضم',sh_code_ph:'رمز من 8 أحرف',sh_copy:'انسخ الرمز',sh_send:'أرسل الرمز',sh_leave:'غادر الهدف المشترك',sh_end:'أوقف المشاركة',sh_you:'أنت',sh_owner_note:'فقط من شارك الهدف يستطيع تغيير الاسم والسعر.',sh_share:'حصتك {a} شهرياً، مقسومة على {n} أشخاص.',team_line:'تدّخر مع {w} · معاً {a}',t_sh_made:'تمت مشاركة الهدف. أرسل الرمز لمن يدّخر معك.',t_sh_joined:'انضممت إلى «{g}»',t_sh_have:'أنت مشترك في هذا الهدف',t_sh_bad:'لا يوجد هدف مشترك بهذا الرمز',t_sh_full:'هذا الهدف فيه 6 أشخاص',t_sh_err:'تعذّر الوصول إلى الخادم. حاول مرة أخرى.',t_sh_left:'غادرت الهدف المشترك',t_sh_gone:'توقفت مشاركة الهدف. مدخراتك باقية في هدفك.',t_copied:'تم نسخ الرمز',sh_msg:'انضم إلى هدفي «{g}» في مخطط الأهداف. الرمز: {c}',sh_conf_leave:'اضغط مرة أخرى للمغادرة',sh_conf_end:'اضغط مرة أخرى لإيقاف المشاركة',sp_t:'قسّم راتبي',sp_sub:'حدّد أين يذهب كل ريال: الادخار، والتحويل للأهل، وكل نوع من المصاريف. اكتب مبلغاً أو نسبة.',sp_amt:'مبلغ',sp_g_save:'الادخار',sp_g_fixed:'مبالغ مجنّبة',sp_g_spend:'المصاريف',sp_save_for:'ادخار لـ {g}',sp_by:'تحققه بحلول {d}',sp_done:'تحقق',sp_aside:'الفواتير السنوية والخطط',sp_aside_h:'تُحسب تلقائياً من تبويب الخطط',sp_of:'{p}% من الراتب',sp_left:'المتبقي للتوزيع',sp_over:'وزّعت أكثر من الراتب بـ',sp_ok:'كل ريال له مهمة',sp_rest_save:'ضع الباقي في الادخار',sp_take_save:'خذه من الادخار',sp_fill:'وزّع المصاريف على الباقي',mon_note:'اخترت ادخار {a} شهرياً في «قسّم راتبي»، فتحقق الهدف خلال {d} تقريباً.',mon_clear:'اختر مدة بدلاً من ذلك',t_sp_rest:'أضفت {a} شهرياً إلى {g}',tab_goal:'الرئيسية',tab_ahead:'الخطط',sub_goal_overview:'نظرة عامة',sub_goal_details:'الهدف',sub_goal_money:'الراتب',sub_track_overview:'الملخص',sub_track_chart:'الرسم',sub_track_months:'الأشهر',sub_budget_cats:'الفئات',sub_budget_exp:'المصروفات',sub_budget_bills:'الفواتير الشهرية',sub_ahead_plans:'الخطط',sub_ahead_bills:'الفواتير السنوية',sub_ahead_zakat:'الزكاة',sub_more_general:'عام',sub_more_security:'الأمان',sub_more_data:'البيانات والذكاء الاصطناعي',bn_track:'كل شهر في لمحة: ما ادّخرته وما صرفته وما عليك.',bn_budget:'لكل جزء من مال الصرف مهمة.',bn_ahead:'العشاء والعيد والسفر والفواتير السنوية، جاهزة قبل موعدها.',bn_more:'اللغة والألوان والأمان وبياناتك.',g_morning:'صباح الخير',g_afternoon:'مساء الخير',g_evening:'مساء الخير',qa_exp:'المصروفات',qa_plan:'خطة جديدة',qa_check:'المراجعة',fab_t:'إضافة',fab_exp:'مصروف',fab_scan:'مسح إيصال',fab_plan:'خطة',fab_wish:'الأمنيات',fab_check:'المراجعة',fab_goal:'هدف جديد',pearls_lbl:'{p}% من الطريق',pl_empty:'لا توجد خطط بعد. أضف عشاءً أو سفراً أو العيد، أو اختر اقتراحاً بالأسفل.',wish_empty:'لا شيء هنا بعد. أضف ما تريده وقرّر لاحقاً.',gate_sub:'سجّل الدخول للبدء. تُحفظ خطتك بنسخة احتياطية آمنة فلا تضيع عند تغيير هاتفك.',g_google:'المتابعة باستخدام Google',g_apple:'المتابعة باستخدام Apple',g_facebook:'المتابعة باستخدام Facebook',g_consent:'بالمتابعة توافق على أن نحفظ اسمك وبريدك ونسخة احتياطية من خطتك.',g_wait:'جاري تسجيل الدخول…',g_loading:'جاري التحميل…',g_fail:'لم ينجح تسجيل الدخول. حاول مرة أخرى.',g_exists:'هذا البريد مسجل بطريقة دخول أخرى. استخدمها من فضلك.',g_offline:'لا يوجد اتصال بالإنترنت. اتصل وحاول مجدداً.',acc_t:'الحساب',acc_sync:'آخر نسخ احتياطي {t}',acc_never:'لم يتم النسخ الاحتياطي بعد',acc_with:'مسجل عبر {p}',signout:'تسجيل الخروج',del_acc:'حذف الحساب',del_acc_c:'اضغط مجدداً — سيحذف حسابك ونسختك الاحتياطية',t_restored_cloud:'تمت استعادة خطتك من النسخة الاحتياطية',t_deleted:'تم حذف الحساب',t_big:'النسخة الاحتياطية كبيرة جداً — احذف بعض الصور',relogin:'سجّل الدخول مرة أخرى للتأكيد.',ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
+ar:{t_saved:'تم الحفظ',accs_t:'الحسابات',see_all:'عرض الكل',tot_bal:'إجمالي الرصيد',trend_up:'↑ {p}% عن الشهر الماضي',trend_dn:'↓ {p}% عن الشهر الماضي',acc_empty:'أضف حساباتك البنكية وبطاقاتك والنقد لترى رصيدك الإجمالي في مكان واحد.',add_acc:'أضف حساباً',move_t:'تحويل المال',move_from:'من حساب',move_to:'إلى',move_amt:'المبلغ',move_note:'ملاحظة (اختياري)',move_go:'حوّل {a}',t_moved:'تم تحويل {a} إلى {t}',t_move_need:'اختر وجهة المال والمبلغ',t_move_low:'المبلغ أكبر من رصيد {a}',acc_kind_bank:'بنك',acc_kind_savings:'توفير',acc_kind_card:'بطاقة',acc_kind_cash:'نقد',acc_name:'الاسم',acc_last4:'آخر 4 أرقام',acc_bal:'الرصيد الحالي',acc_save:'احفظ الحساب',acc_new:'حساب جديد',acc_edit:'تعديل الحساب',acc_moves:'آخر التحويلات',paid_from:'دُفع من (اختياري)',not_linked:'غير مرتبط بحساب',hide_amt:'إخفاء المبالغ',t_acc_need:'أضف اسماً للحساب',mv_goal:'ادخار لـ {g}',acc_need_two:'أضف حساباً أولاً، ثم يمكنك تحويل المال إلى أهدافك أو بين حساباتك.',fab_move:'تحويل المال',sub_budget_split:'التقسيم',sub_ahead_debts:'الديون',shelf_t:'أهداف تحققت',shelf_on:'تحقق {d}',yay_t:'حققت هدفك!',yay_sub:'{g}: ادّخرت {a} خلال {d}.',yay_new:'ابدأ هدفاً جديداً',yay_keep:'إغلاق',badges_t:'الأوسمة',streak_n:'{n} أشهر متتالية',streak_0:'لا توجد سلسلة بعد',streak_sub:'أشهر متتالية حققت فيها هدف الادخار لـ {g}. الأفضل: {b}.',streak_sub0:'حقق هدف الادخار في مراجعة نهاية الشهر لتبدأ سلسلة.',b_first:'أول مراجعة',b_first_d:'أنهيت مراجعة نهاية شهر',b_s3:'3 متتالية',b_s3_d:'حققت الادخار 3 أشهر متتالية',b_s6:'6 متتالية',b_s6_d:'حققت الادخار 6 أشهر متتالية',b_under:'ضمن الميزانية',b_under_d:'شهر بدون تجاوز',b_half:'نصف الطريق',b_half_d:'هدف وصل 50% أو أكثر',b_goal:'هدف تحقق',b_goal_d:'أكملت هدفاً كاملاً',b_wish:'تخطٍّ ذكي',b_wish_d:'تخطيت شيئاً من الأمنيات',b_plan:'خطة ملتزمة',b_plan_d:'خطة بقيت ضمن حدها',b_debt:'دين مسدد',b_debt_d:'سددت ديناً أو استرجعته',b_zakat:'الزكاة جاهزة',b_zakat_d:'حددت حول الزكاة',t_badge:'وسام جديد: {b}',hij_t:'التاريخ الهجري',hij_sub:'اعرض التاريخ الهجري بجانب التواريخ، لرمضان والعيد والزكاة.',on:'تشغيل',off:'إيقاف',debts_t:'الديون',debts_sub:'المال الذي عليك والمال الذي لك عند الآخرين. يظهر لك تذكير في الرئيسية قبل موعده.',i_owe:'عليّ',owed_me:'لي',add_debt:'أضف ديناً',db_t:'دين',db_owe:'أنا مدين لشخص',db_owed:'شخص مدين لي',db_who:'الشخص أو الجهة',db_due:'تاريخ السداد (اختياري)',db_note:'ملاحظة (اختياري)',db_save:'احفظ الدين',db_del:'حذف',db_s_owe:'عليك',db_s_owed:'عليه لك',db_in:'موعده {d} · بعد {n} يوم',db_today:'موعده اليوم',db_late:'متأخر {n} يوم',db_nodue:'بدون موعد',db_paid_on:'سُدد {d}',mark_paid:'تم السداد',db_empty:'لا توجد ديون. أضف ديناً عندما تقترض أو تُقرض.',db_rem_owe:'عليك لـ {w} مبلغ {a}، {s}.',db_rem_owed:'لك عند {w} مبلغ {a}، {s}.',t_db_need:'أضف اسماً ومبلغاً',t_db_paid:'تم تسجيل السداد',fab_debt:'دين',sh_t:'هدف مشترك',shr_sub:'ادّخر لهذا الهدف مع العائلة أو صديق. كل شخص يضيف مدخراته، والجميع يرى المجموع.',sh_signin:'سجّل الدخول لمشاركة هدف. لا يراه إلا من لديه الرمز المكوّن من 8 أحرف.',sh_make:'شارك هذا الهدف',sh_code_l:'وصلك رمز من أحد؟',sh_join:'انضم',sh_code_ph:'رمز من 8 أحرف',sh_copy:'انسخ الرمز',sh_send:'أرسل الرمز',sh_leave:'غادر الهدف المشترك',sh_end:'أوقف المشاركة',sh_you:'أنت',sh_owner_note:'فقط من شارك الهدف يستطيع تغيير الاسم والسعر.',sh_share:'حصتك {a} شهرياً، مقسومة على {n} أشخاص.',team_line:'تدّخر مع {w} · معاً {a}',t_sh_made:'تمت مشاركة الهدف. أرسل الرمز لمن يدّخر معك.',t_sh_joined:'انضممت إلى «{g}»',t_sh_have:'أنت مشترك في هذا الهدف',t_sh_bad:'لا يوجد هدف مشترك بهذا الرمز',t_sh_full:'هذا الهدف فيه 6 أشخاص',t_sh_err:'تعذّر الوصول إلى الخادم. حاول مرة أخرى.',t_sh_left:'غادرت الهدف المشترك',t_sh_gone:'توقفت مشاركة الهدف. مدخراتك باقية في هدفك.',t_copied:'تم نسخ الرمز',sh_msg:'انضم إلى هدفي «{g}» في مخطط الأهداف. الرمز: {c}',sh_conf_leave:'اضغط مرة أخرى للمغادرة',sh_conf_end:'اضغط مرة أخرى لإيقاف المشاركة',sp_t:'قسّم راتبي',sp_sub:'حدّد أين يذهب كل ريال: الادخار، والتحويل للأهل، وكل نوع من المصاريف. اكتب مبلغاً أو نسبة.',sp_amt:'مبلغ',sp_g_save:'الادخار',sp_g_fixed:'مبالغ مجنّبة',sp_g_spend:'المصاريف',sp_save_for:'ادخار لـ {g}',sp_by:'تحققه بحلول {d}',sp_done:'تحقق',sp_aside:'الفواتير السنوية والخطط',sp_aside_h:'تُحسب تلقائياً من تبويب الخطط',sp_of:'{p}% من الراتب',sp_left:'المتبقي للتوزيع',sp_over:'وزّعت أكثر من الراتب بـ',sp_ok:'كل ريال له مهمة',sp_rest_save:'ضع الباقي في الادخار',sp_take_save:'خذه من الادخار',sp_fill:'وزّع المصاريف على الباقي',mon_note:'اخترت ادخار {a} شهرياً في «قسّم راتبي»، فتحقق الهدف خلال {d} تقريباً.',mon_clear:'اختر مدة بدلاً من ذلك',t_sp_rest:'أضفت {a} شهرياً إلى {g}',tab_goal:'الرئيسية',tab_ahead:'الخطط',sub_goal_overview:'نظرة عامة',sub_goal_details:'الهدف',sub_goal_money:'الراتب',sub_track_overview:'الملخص',sub_track_chart:'الرسم',sub_track_months:'الأشهر',sub_budget_cats:'الفئات',sub_budget_exp:'المصروفات',sub_budget_bills:'الفواتير الشهرية',sub_ahead_plans:'الخطط',sub_ahead_bills:'الفواتير السنوية',sub_ahead_zakat:'الزكاة',sub_more_general:'عام',sub_more_security:'الأمان',sub_more_data:'البيانات والذكاء الاصطناعي',bn_track:'كل شهر في لمحة: ما ادّخرته وما صرفته وما عليك.',bn_budget:'لكل جزء من مال الصرف مهمة.',bn_ahead:'العشاء والعيد والسفر والفواتير السنوية، جاهزة قبل موعدها.',bn_more:'اللغة والألوان والأمان وبياناتك.',g_morning:'صباح الخير',g_afternoon:'مساء الخير',g_evening:'مساء الخير',qa_exp:'المصروفات',qa_plan:'خطة جديدة',qa_check:'المراجعة',fab_t:'إضافة',fab_exp:'مصروف',fab_scan:'مسح إيصال',fab_plan:'خطة',fab_wish:'الأمنيات',fab_check:'المراجعة',fab_goal:'هدف جديد',pearls_lbl:'{p}% من الطريق',pl_empty:'لا توجد خطط بعد. أضف عشاءً أو سفراً أو العيد، أو اختر اقتراحاً بالأسفل.',wish_empty:'لا شيء هنا بعد. أضف ما تريده وقرّر لاحقاً.',gate_sub:'سجّل الدخول للبدء. تُحفظ خطتك بنسخة احتياطية آمنة فلا تضيع عند تغيير هاتفك.',g_google:'المتابعة باستخدام Google',g_apple:'المتابعة باستخدام Apple',g_facebook:'المتابعة باستخدام Facebook',g_consent:'بالمتابعة توافق على أن نحفظ اسمك وبريدك ونسخة احتياطية من خطتك.',g_wait:'جاري تسجيل الدخول…',g_loading:'جاري التحميل…',g_fail:'لم ينجح تسجيل الدخول. حاول مرة أخرى.',g_exists:'هذا البريد مسجل بطريقة دخول أخرى. استخدمها من فضلك.',g_offline:'لا يوجد اتصال بالإنترنت. اتصل وحاول مجدداً.',acc_t:'الحساب',acc_sync:'آخر نسخ احتياطي {t}',acc_never:'لم يتم النسخ الاحتياطي بعد',acc_with:'مسجل عبر {p}',signout:'تسجيل الخروج',del_acc:'حذف الحساب',del_acc_c:'اضغط مجدداً — سيحذف حسابك ونسختك الاحتياطية',t_restored_cloud:'تمت استعادة خطتك من النسخة الاحتياطية',t_deleted:'تم حذف الحساب',t_big:'النسخة الاحتياطية كبيرة جداً — احذف بعض الصور',relogin:'سجّل الدخول مرة أخرى للتأكيد.',ph_title:'صورة الهدف',ph_pick:'اختر الصورة التي تعجبك',ph_change:'ابحث عن صور لهذا الهدف',ph_upload:'رفع من هاتفك',ph_remove:'إزالة الصورة',ph_loading:'جاري البحث عن صور…',ph_empty:'لم يتم العثور على صور — ارفع صورتك.',ph_edit:'تغيير',ph_tip:'ليست الصورة المناسبة؟ اضغط على الصورة لتغييرها.',find_model:'ابحث عن الموديل والصورة',models_wait:'جاري البحث عن الموديلات…',model_q:'أي واحد تقصد؟',model_set:'تم اختيار {n}. السعر تقديري — عدّله إن كنت تعرفه.',need_name:'اكتب ما تريد شراءه أولاً.',ai_server:'عنوان خادم الذكاء الاصطناعي',ai_server_sub:'عنوان Cloudflare Worker الخاص بك (راجع README). معه يحصل كل المستخدمين على الذكاء الاصطناعي والبحث عن الصور دون مفتاح خاص.',model_nophoto:'لم يتم العثور على صورة — اضغط على مساحة الصورة لإضافة صورتك.',m_hint:'اضغط على الشهر لعرض جدوله · اسحب لليسار لتنزيل Excel',view_t:'جدول {m}',view_btn:'عرض الجدول',sw_dl:'تنزيل Excel',view_sheet:'عرض الجدول',demo_t:'بيانات تجريبية',demo_sub:'املأ التطبيق ببيانات شهر كمثال لتجربة كل الميزات. سيستبدل هذا بياناتك الحالية — نزّل نسخة احتياطية أولاً إن احتجت.',demo_btn:'تحميل بيانات تجريبية',demo_confirm:'اضغط مجدداً — سيستبدل هذا بياناتك',demo_try:'جرّب ببيانات تجريبية',t_demo:'تم تحميل البيانات التجريبية',plans_t:'الخطط',plans_sub:'عشاء، سفر، عيد، هدايا — حدّد مبلغاً ويُخصص المال له. بعد الموعد يسألك التطبيق كم كلّف فعلاً.',add_plan:'+ أضف خطة',plan_t:'خطة',pl_name:'ما هي؟',pl_date:'متى؟',pl_amt:'الحد',pl_mode:'الدفع من',pl_m_cat:'ميزانية هذا الشهر',pl_m_save:'ادخار شهري',pl_cat:'الفئة',pl_h_cat:'يُخصص من {c} في {m}.',pl_h_save:'يدّخر {a} شهرياً حتى {d}.',pl_s_cat:'من {c} · {m}',pl_s_save:'ادخار {a} شهرياً · بعد {n} يوم',pl_s_due:'بانتظار التكلفة الفعلية',pl_cost:'كم كلّف؟',pl_done_ok:'صرفت {a} · ضمن الحد',pl_done_over:'صرفت {a} · تجاوز {o}، {s}',pl_done_under:'صرفت {a} · أقل بـ {u}، {s}',
 ps_title:'كم كلّف {n}؟',ps_limit:'حدّك كان {a}.',ps_over:'تجاوزت حدّك بـ {o}. خذ الزيادة من:',ps_under:'أقل من حدّك بـ {u}. ماذا تفعل به؟',ps_ok:'على الحد تماماً.',src_cat:'نفس الفئة ({c})',src_left:'المتبقي هذا الشهر',src_buffer:'احتياطي الطوارئ',src_goal:'مدخرات الهدف — يؤخر {g} بمقدار {n} يوم',und_keep:'أبقِه في {c}',und_keep_save:'أبقِه كمال للصرف',und_goal:'أضفه إلى مدخرات {g}',from_cat:'من {c}',from_left:'من المتبقي',from_buffer:'من احتياطي الطوارئ',from_goal:'من مدخرات الهدف',to_keep:'تم الإبقاء عليه',to_goal:'أضيف للمدخرات',t_plan:'تم حفظ الخطة',t_plan_done:'تم تحديث الخطة',plan_it:'خطّط له',plan_remind:'{s} بعد {n} يوم — خُصص {a}.',
 tag_rec:'شهري',tag_plan:'خطة',tag_fs:'من المدخرات',tag_ps:'من مدخرات الخطة',spent_of_r:'{a} من {b} · {r} للخطط',
 rec_t:'الفواتير والاشتراكات الشهرية',rec_sub:'سبوتيفاي، الهاتف، الإنترنت، الإيجار… تُضاف إلى مصروفاتك تلقائياً كل شهر.',add_rec:'+ أضف فاتورة شهرية',rec_day:'يوم {d}',rec_info:'تُضاف تلقائياً يوم {o} من كل شهر',rec_info0:'أدخل المبلغ للبدء',rec_name:'فاتورة شهرية',t_rec:'أضيفت لهذا الشهر',
@@ -989,11 +1048,14 @@ const ICO = {
   trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5v1A3.5 3.5 0 0 0 8 10.5M16 6h3.5v1A3.5 3.5 0 0 1 16 10.5M12 13v4M8.5 20h7M10 17h4v3h-4z"/>', star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
   flame:'<path d="M12 21c-4 0-6.5-2.6-6.5-6 0-4.5 4.5-6.5 4.5-11 3 2 7 5.5 7 10.5 0 1-.2 2-.6 2.8M12 21c-1.8 0-3-1.2-3-3 0-2.3 3-3.5 3-6 1.5 1.3 3 3.1 3 5.2 0 2.2-1.3 3.8-3 3.8z"/>', users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.6M18 14.8c1.8.8 3.1 2.5 3.5 5.2"/>',
   up:'<path d="M12 19V5M6 11l6-6 6 6"/>', down:'<path d="M12 5v14M6 13l6 6 6-6"/>', copy:'<rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>', send:'<path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/>',
+  bank:'<path d="M3 9.5L12 4l9 5.5M4.5 10v8M9.5 10v8M14.5 10v8M19.5 10v8M3 20h18"/>', card:'<rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/>',
+  cash:'<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/>', piggy:'<path d="M5 11a6.5 5.5 0 0 1 12.2-2.6L20 8l-.6 3.4c.6.7 1 1.5 1 2.4V15h-2l-1.4 2.6V20h-2.5v-1.6h-4V20H8v-2.6C6.2 16.4 5 14.6 5 12.5zM3 10.5c.5 1 1.3 1.5 2 1.5"/><circle cx="15.5" cy="11" r=".9"/>',
+  eye:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', eyeoff:'<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6C3.9 8.3 2 12 2 12s3.6 7 10 7c1.8 0 3.3-.5 4.7-1.2M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
   school:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>', mosque:'<path d="M4 21h16M6 21v-7h12v7M12 4c3 2 5 4 5 7H7c0-3 2-5 5-7zM12 2v2M3 21V11M21 21V11"/>'
 };
 const icon = k => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICO[k] || ICO.dots) + '</svg>';
 const CAT_KEYS = ['home','cart','car','bolt','cup','ticket','plane','bag','shield'];
-const CAT_COL = {home:'var(--ac)', cart:'#0EA5E9', car:'#6366F1', bolt:'#F59E0B', cup:'#EA580C', ticket:'#EC4899', plane:'#14B8A6', bag:'#A855F7', shield:'#F43F5E', dots:'#64748B', music:'#22C55E', tv:'#EF4444', utensils:'#EA580C', gift:'#EC4899', moon:'#6366F1', eid:'#8B5CF6', flag:'#8A1538', school:'#C08A2E', mosque:'#0F8577', heart:'#E0604A', calendar:'var(--ac)', trophy:'#C08A2E', star:'#C08A2E', flame:'#E0604A', users:'#3456C9', up:'#E0604A', down:'#0E7A5A', target:'var(--ac)', check:'var(--ac)', wallet:'#3A86B4', receipt:'#5B6BC8'};
+const CAT_COL = {home:'var(--ac)', cart:'#3A86B4', car:'#5B6BC8', bolt:'#C08A2E', cup:'#B0703C', ticket:'#C2547A', plane:'#2A9D8F', bag:'#8A4F7D', shield:'#E0604A', dots:'#6B8287', music:'#2F9E44', tv:'#C2412C', utensils:'#B0703C', gift:'#C2547A', moon:'#3456C9', eid:'#3456C9', flag:'#8A1538', school:'#C08A2E', mosque:'#0F8577', heart:'#E0604A', calendar:'var(--ac)', trophy:'#C08A2E', star:'#C08A2E', flame:'#E0604A', users:'#3456C9', up:'#E0604A', down:'#0E7A5A', target:'var(--ac)', check:'var(--ac)', wallet:'#3A86B4', receipt:'#5B6BC8', bank:'#3A86B4', piggy:'var(--ac)', card:'#5B6BC8', cash:'#2F9E44', send:'var(--ac)'};
 function catKey(n){
   n = String(n || ''); let i = T.en.cats.indexOf(n); if (i < 0) i = T.ar.cats.indexOf(n); if (i >= 0) return CAT_KEYS[i];
   const l = n.toLowerCase(), m = [[/rent|house|home|سكن|إيجار|ايجار/, 'home'], [/grocer|lulu|carrefour|monoprix|بقال|سوبر/, 'cart'], [/uber|karwa|fuel|petrol|metro|transport|car|بنزين|مواصلات|سيار/, 'car'], [/bill|phone|electric|water|internet|فاتور|هاتف|كهرب|إنترنت/, 'bolt'], [/coffee|karak|eat|food|lunch|dinner|restaurant|قهوة|كرك|مطعم|غداء|عشاء/, 'cup'], [/fun|cinema|game|bowling|ترفيه|سينما/, 'ticket'], [/travel|vacation|trip|flight|سفر|إجاز/, 'plane'], [/shop|cloth|shoe|تسوق|ملابس/, 'bag'], [/emergenc|health|pharm|طوارئ|صيدلي|صحة/, 'shield']];
@@ -1047,13 +1109,13 @@ let tt; const toast = m => { const e = $('toast'); e.textContent = m; e.classLis
 const armed = {}; function twoTap(btn, key, confirmTxt, fn){ if (armed[key]) { armed[key] = 0; fn(); return; } armed[key] = 1; const old = btn.textContent; btn.textContent = confirmTxt; setTimeout(() => { if (armed[key]) { armed[key] = 0; btn.textContent = old; } }, 3000); }
 
 /* ---------- state ---------- */
-const ACCENTS = [['pop','linear-gradient(135deg,#7C3AED,#DB2777,#F97316)'],['ocean','#0F8577'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
+const ACCENTS = [['ocean','#0F8577'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
 const SPLIT = [30,15,10,8,7,8,8,6,8];
 const SEASON_DEF = [['2026-12-18',500],['2027-02-08',1500],['2027-03-10',1500],['2027-05-16',1500],['2027-07-01',4000],['2027-08-25',1000]];
 const PRESETS = [[12,'weeks'],[6,'months'],[1,'years'],[2,'years'],[3,'years'],[5,'years']];
 const newGoal = (name, price=10000) => ({id:uid(), name, price, saved:0, photo:'', dur:1, unit:'years', start:ym(new Date()), log:{}});
 function fresh(){
-  return {v:3, v4col:1, lang:L, accent:'pop', cur:'QAR', salary:6000, payday:28, hours:48, gi:0,
+  return {v:3, v5:1, lang:L, accent:'ocean', cur:'QAR', salary:6000, payday:28, hours:48, gi:0,
     goals:[Object.assign(newGoal(t('def_goal'), 35000), {saved:2000, dur:2})],
     cats:[], remit:{amt:0, to:''}, bills:[], seasons:[], plans:[], recur:[], sheets:{},
     months:{}, exp:[], wish:[], skipped:0, zakat:{other:0, gold:0, karat:24, gp:0, sp:0, basis:'gold', debts:0, start:''}, coach:{}};
@@ -1072,7 +1134,7 @@ try { const raw = JSON.parse(localStorage.getItem('gspdemo-draft')); if (raw && 
 if (!S) { firstRun = true; try { L = (navigator.language || '').startsWith('ar') ? 'ar' : 'en'; } catch(e) {} S = fresh(); }
 L = S.lang || 'en';
 if (S.remit && S.remit.to && !S.remit.who) S.remit.who = 'other';
-['plans','recur','seasons','debts','badgesSeen'].forEach(k => { if (!Array.isArray(S[k])) S[k] = []; }); if (!S.sheets || typeof S.sheets !== 'object') S.sheets = {};
+['plans','recur','seasons','debts','badgesSeen','accounts','moves'].forEach(k => { if (!Array.isArray(S[k])) S[k] = []; }); if (!S.balHist || typeof S.balHist !== 'object') S.balHist = {}; if (!S.sheets || typeof S.sheets !== 'object') S.sheets = {};
 S.seasons.filter(x => x.on).forEach(x => S.plans.push({id:uid(), name:x.name, date:x.date, amt:+x.amt||0, mode:'save', cat:'', done:false})); S.seasons = [];
 let tab = 'goal', mode = 'month', showAll = false, sample = null, imgBlob = null;
 try { tab = localStorage.getItem('gspdemo-tab') || 'goal'; } catch(e) {}
@@ -1083,14 +1145,20 @@ function sanitizeState(){
   if (!Array.isArray(S.goals) || !S.goals.length) S.goals = fresh().goals;
   S.goals.forEach(g => { g.photo = okPhoto(g.photo); g.name = str(g.name, 80); g.price = num(g.price); g.saved = num(g.saved); g.dur = num(g.dur) || 1; if (!['weeks','months','years'].includes(g.unit)) g.unit = 'years'; if (!/^\d{4}-\d{2}$/.test(g.start)) g.start = ym(new Date()); if (!g.log || typeof g.log !== 'object') g.log = {}; });
   ['salary','payday','hours','skipped'].forEach(k => S[k] = num(S[k])); S.payday = Math.min(31, Math.max(1, S.payday || 28)); S.hours = S.hours || 48;
-  if (!S.v4col) { if (!S.accent || S.accent === 'ocean') S.accent = 'pop'; S.v4col = 1; } if (!ACCENTS.some(a => a[0] === S.accent)) S.accent = 'pop'; if (!['en','ar'].includes(S.lang)) S.lang = 'en';
+  if (!S.v5) { if (!S.accent || S.accent === 'pop') S.accent = 'ocean'; S.v5 = 1; } if (!ACCENTS.some(a => a[0] === S.accent)) S.accent = 'ocean'; if (!['en','ar'].includes(S.lang)) S.lang = 'en';
   ['exp','cats','bills','plans','recur','wish','debts','badgesSeen'].forEach(k => { if (!Array.isArray(S[k])) S[k] = []; });
   const okD = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : '';
   S.goals.forEach(g => { g.mon = Math.max(0, num(g.mon)); g.doneAt = okD(g.doneAt); g.shared = typeof g.shared === 'string' && /^[A-HJ-NP-Z2-9]{8}$/.test(g.shared) ? g.shared : ''; g.owner = !!g.owner;
     g.team = g.shared && Array.isArray(g.team) ? g.team.slice(0, 6).filter(m => m && typeof m === 'object').map(m => ({n: str(m.n, 40), amt: Math.max(0, num(m.amt)), me: !!m.me})) : []; });
   S.debts = S.debts.slice(0, 300).filter(d => d && typeof d === 'object').map(d => ({id: str(d.id || uid(), 12), who: str(d.who, 40), amt: Math.max(0, num(d.amt)), dir: d.dir === 'owed' ? 'owed' : 'owe', due: okD(d.due), note: str(d.note, 60), paid: !!d.paid, paidOn: okD(d.paidOn)}));
-  S.badgesSeen = S.badgesSeen.filter(x => typeof x === 'string').slice(0, 30); S.hijri = S.hijri !== false;
-  S.exp = S.exp.filter(e => e && typeof e.d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.d)).map(e => Object.assign(e, {amt: num(e.amt), cat: str(e.cat, 40), note: str(e.note, 60)}));
+  S.badgesSeen = S.badgesSeen.filter(x => typeof x === 'string').slice(0, 30);
+  if (!Array.isArray(S.accounts)) S.accounts = []; if (!Array.isArray(S.moves)) S.moves = [];
+  S.accounts = S.accounts.slice(0, 20).filter(a => a && typeof a === 'object').map(a => ({id: str(a.id || uid(), 12), name: str(a.name, 30), kind: ['bank','savings','card','cash'].includes(a.kind) ? a.kind : 'bank', last4: /^\d{4}$/.test(String(a.last4 || '')) ? String(a.last4) : '', bal: num(a.bal)}));
+  S.moves = S.moves.slice(-200).filter(m => m && typeof m === 'object').map(m => ({id: str(m.id || uid(), 12), d: okD(m.d) || ds(today()), from: str(m.from, 12), to: str(m.to, 16), amt: Math.max(0, num(m.amt)), note: str(m.note, 60)}));
+  if (!S.balHist || typeof S.balHist !== 'object' || Array.isArray(S.balHist)) S.balHist = {};
+  Object.keys(S.balHist).forEach(k => { if (!/^\d{4}-\d{2}$/.test(k)) delete S.balHist[k]; else S.balHist[k] = num(S.balHist[k]); });
+  S.exp.forEach(e => { if (e.acc != null) e.acc = str(e.acc, 12); }); S.hijri = S.hijri !== false;
+  S.exp = S.exp.filter(e => e && typeof e.d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(e.d)).map(e => Object.assign(e, {amt: num(e.amt), cat: str(e.cat, 40), note: str(e.note, 60)}, e.acc != null ? {acc: str(e.acc, 12)} : {}));
 }
 function save(){ S.updatedAt = Date.now(); try { localStorage.setItem('gspdemo-draft', JSON.stringify(S)); } catch(e) { toast(t('t_storage')); } if (typeof schedulePush === 'function') schedulePush(); if (typeof shSchedule === 'function') shSchedule(); }
 
@@ -1180,7 +1248,7 @@ const TITLES = {goal:'tab_goal', track:'tab_track', budget:'tab_budget', ahead:'
 function updateBar(){
   let name = ''; try { if (fbUser) name = String(fbUser.displayName || '').split(' ')[0]; } catch(e) {}
   const home = tab === 'goal', h = new Date().getHours(), gk = h < 12 ? 'g_morning' : h < 17 ? 'g_afternoon' : 'g_evening';
-  $('barTitle').textContent = home ? (name ? t(gk) + ', ' + name : t(gk)) : t(TITLES[tab]);
+  $('barTitle').textContent = home ? (name ? t(gk) + ', ' + name : t(gk)) + ' 👋' : t(TITLES[tab]);
   const hj = hijri(new Date(), true); $('barSub').textContent = home ? new Date().toLocaleDateString(loc(), {weekday: 'long', day: 'numeric', month: 'long'}) + (hj ? ' · ' + hj : '') : '';
   $('barAv').innerHTML = name ? esc(name[0].toUpperCase()) : icon('user');
 }
@@ -1213,7 +1281,7 @@ function renderGoal(){
   const done = S.goals.filter(x => x.doneAt); $('shelfCard').hidden = !done.length;
   $('shelf').innerHTML = done.map(x => '<button class="gcard done" data-g="'+S.goals.indexOf(x)+'">'+(x.photo ? '<img alt="" src="'+esc(x.photo)+'">' : '<span class="gph">'+icon('trophy')+'</span>')+'<span class="tro">'+icon('trophy')+'</span><b>'+esc(x.name || t('goal_new'))+'</b><small>'+esc(t('shelf_on', {d: dPlain(parseD(x.doneAt))}))+'</small><small>'+esc(money(x.price))+'</small></button>').join('');
   const mn = $('monNote'); mn.hidden = !(+g.mon > 0); $('monClear').hidden = mn.hidden; if (+g.mon > 0) mn.textContent = t('mon_note', {a: money(g.mon), d: niceDur(c.months)});
-  renderShare(); setTimeout(checkDone, 0);
+  renderShare(); renderAccounts(); applyPrivacy(); setTimeout(checkDone, 0);
   $('goalChips').hidden = false;
   $('bigSave').innerHTML = esc(fmt(c.save)) + '<span class="cur">' + esc(S.cur) + '</span>';
   $('bigSub').textContent = t('per_week', {w: money(c.week), d: +g.mon > 0 ? niceDur(c.months) : durTxt(+g.dur, g.unit), p: S.salary ? Math.round(c.save/S.salary*100) : 0});
@@ -1446,13 +1514,13 @@ $('delGoal').addEventListener('click', () => twoTap($('delGoal'), 'del', t('del_
 $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.t) setTab(b.dataset.t); });
 $('barAv').addEventListener('click', () => setTab('more'));
 $('fabBtn').addEventListener('click', () => {
-  const items = [['exp','receipt','fab_exp'], ['scan','camera','fab_scan'], ['plan','calendar','fab_plan'], ['wish','heart','fab_wish'], ['check','check','fab_check'], ['debt','up','fab_debt'], ['goal','target','fab_goal']].filter(x => x[0] !== 'scan' || sample);
+  const items = [['exp','receipt','fab_exp'], ['scan','camera','fab_scan'], ['plan','calendar','fab_plan'], ['wish','heart','fab_wish'], ['check','check','fab_check'], ['debt','up','fab_debt'], ['move','send','fab_move'], ['goal','target','fab_goal']].filter(x => x[0] !== 'scan' || sample);
   $('fabGrid').innerHTML = items.map(([k, ic, lb]) => '<button data-fa="'+k+'"><span class="ic">'+icon(ic)+'</span><span>'+esc(t(lb))+'</span></button>').join('');
   $('fabOv').hidden = false;
 });
 $('fabClose').addEventListener('click', () => $('fabOv').hidden = true);
 $('fabGrid').addEventListener('click', e => { const b = e.target.closest('[data-fa]'); if (!b) return; $('fabOv').hidden = true; const k = b.dataset.fa;
-  if (k === 'exp') openExp(); else if (k === 'scan') openExp({scan: true}); else if (k === 'plan') openPlan(); else if (k === 'wish') $('wishBtn').click(); else if (k === 'check') openCheck(); else if (k === 'debt') { setTab('ahead'); showPart('ahead', 'debts'); openDebt(); }
+  if (k === 'exp') openExp(); else if (k === 'scan') openExp({scan: true}); else if (k === 'plan') openPlan(); else if (k === 'wish') $('wishBtn').click(); else if (k === 'check') openCheck(); else if (k === 'move') openMove(); else if (k === 'debt') { setTab('ahead'); showPart('ahead', 'debts'); openDebt(); }
   else if (k === 'goal') { setTab('goal'); $('addGoal').click(); } });
 $('qaPlan').addEventListener('click', () => openPlan());
 $('qaCheck').addEventListener('click', () => openCheck());
@@ -1594,12 +1662,15 @@ $('env').addEventListener('input', e => {
 $('env').addEventListener('click', e => { const d = e.target.dataset.del; if (d != null) { S.cats.splice(+d,1); save(); renderBudget(); } });
 $('addCat').addEventListener('click', () => { S.cats.push({name:t('new_cat'), amt:0}); save(); renderBudget(); const ins = $('env').querySelectorAll('input[data-f=name]'); ins[ins.length-1].select(); });
 $('autoSplit').addEventListener('click', () => { splitCats(plan().spend); $('aiTip').textContent = ''; save(); renderBudget(); toast(t('t_split')); });
-['expList','expList2'].forEach(el => $(el).addEventListener('click', e => { const id = e.target.dataset.dex; if (id) { const ex = S.exp.find(x => x.id === id); if (ex && ex.rid) { const r0 = S.recur.find(x => x.id === ex.rid); if (r0) { r0.skip = r0.skip || []; r0.skip.push(ex.d.slice(0,7)); } } S.exp = S.exp.filter(x => x.id !== id); save(); renderBudget(); renderGoal(); } }));
+['expList','expList2'].forEach(el => $(el).addEventListener('click', e => { const id = e.target.dataset.dex; if (id) { const ex = S.exp.find(x => x.id === id); if (ex && ex.rid) { const r0 = S.recur.find(x => x.id === ex.rid); if (r0) { r0.skip = r0.skip || []; r0.skip.push(ex.d.slice(0,7)); } } if (ex && ex.acc) { const a = S.accounts.find(x => x.id === ex.acc); if (a) a.bal = Math.round((a.bal + ex.amt) * 100) / 100; } S.exp = S.exp.filter(x => x.id !== id); save(); renderBudget(); renderGoal(); } }));
 
 /* ---------- expense sheet ---------- */
 function openExp(pre = {}){
   $('exCat').innerHTML = [...S.cats.map(c => c.name), t('other')].filter((v,i,a) => a.indexOf(v) === i).map(n => '<option>'+esc(n)+'</option>').join('');
   $('exAmt').value = pre.amt || ''; $('exDate').value = pre.d || ds(today()); $('exMemo').value = pre.note || ''; $('exCat').value = pre.cat || S.lastCat || t('other'); if (!$('exCat').value) $('exCat').selectedIndex = $('exCat').options.length - 1;
+  $('exAccRow').hidden = !S.accounts.length;
+  $('exAcc').innerHTML = '<option value="">'+esc(t('not_linked'))+'</option>' + S.accounts.map(a => '<option value="'+esc(a.id)+'">'+esc(a.name + (a.last4 ? ' ••' + a.last4 : ''))+'</option>').join('');
+  $('exAcc').value = S.accounts.some(a => a.id === S.lastAcc) ? S.lastAcc : '';
   $('exNote').textContent = ''; $('exScan').hidden = !sample; $('exOv').hidden = false; if (pre.scan) $('rcFile').click(); else setTimeout(() => $('exAmt').focus(), 50);
 }
 $('addExp').addEventListener('click', () => openExp());
@@ -1622,7 +1693,9 @@ $('rcFile').addEventListener('change', e => {
 function saveExp(){
   const amt = +$('exAmt').value;
   if (!(amt > 0)) { $('exNote').textContent = t('need_amt'); $('exAmt').focus(); return; }
-  S.lastCat = $('exCat').value; S.exp.push({id:uid(), d:$('exDate').value || ds(today()), amt, cat:$('exCat').value, note:$('exMemo').value.trim().slice(0,60)});
+  S.lastCat = $('exCat').value; const accId = $('exAcc').value, acc = S.accounts.find(a => a.id === accId);
+  S.exp.push(Object.assign({id:uid(), d:$('exDate').value || ds(today()), amt, cat:$('exCat').value, note:$('exMemo').value.trim().slice(0,60)}, acc ? {acc: acc.id} : {}));
+  if (acc) { acc.bal = Math.round((acc.bal - amt) * 100) / 100; S.lastAcc = acc.id; } renderAccounts();
   save(); $('exOv').hidden = true; renderBudget(); renderGoal(); renderTrack(true); toast(t('t_exp'));
 }
 $('exSave').addEventListener('click', saveExp);
@@ -1927,6 +2000,12 @@ function loadDemo(){
     {id: uid(), name: w('iPhone 15', 'آيفون 15'), price: 3200, saved: 3200, photo: '', dur: 6, unit: 'months', start: K(-8), log: {}, doneAt: D(-2, 20)}
   ];
   S.goals[0].log[prev] = 1400;
+  S.accounts = [
+    {id: uid(), name: w('QNB Current', 'QNB الجاري'), kind: 'bank', last4: '4821', bal: 6240},
+    {id: uid(), name: w('Savings', 'حساب التوفير'), kind: 'savings', last4: '9310', bal: 4300},
+    {id: uid(), name: w('Visa card', 'بطاقة فيزا'), kind: 'card', last4: '7731', bal: 1850},
+    {id: uid(), name: w('Cash', 'نقد'), kind: 'cash', last4: '', bal: 350}];
+  S.balHist = {[prev]: 11300}; S.moves = [{id: uid(), d: D(0, 1), from: S.accounts[0].id, to: S.accounts[1].id, amt: 1000, note: w('Monthly saving', 'ادخار الشهر')}];
   S.debts = [
     {id: uid(), who: w('Ahmed', 'أحمد'), amt: 500, dir: 'owed', due: shift(2), note: w('Concert tickets', 'تذاكر الحفل'), paid: false, paidOn: ''},
     {id: uid(), who: w('Credit card', 'البطاقة الائتمانية'), amt: 1200, dir: 'owe', due: shift(12), note: '', paid: false, paidOn: ''},
@@ -2123,6 +2202,87 @@ $('debts').addEventListener('click', e => { const t0 = e.target.closest('[data-d
   if (ds0.dbedit) openDebt(ds0.dbedit);
   else if (ds0.dbdel) { S.debts = S.debts.filter(x => x.id !== ds0.dbdel); save(); renderDebts(); renderGoal(); }
   else if (ds0.dbpaid) { const d = S.debts.find(x => x.id === ds0.dbpaid); if (d) { d.paid = true; d.paidOn = ds(today()); save(); renderDebts(); renderGoal(); renderBadges(); toast(t('t_db_paid')); } } });
+
+
+/* ---------- accounts, total balance, move money ---------- */
+const ACC_ICO = {bank: 'bank', savings: 'piggy', card: 'card', cash: 'cash'};
+const accTotal = () => sum(S.accounts, a => a.bal);
+const accIco = a => keyIco(ACC_ICO[a.kind] || 'bank');
+let privacy = false; try { privacy = localStorage.getItem('gspdemo-privacy') === '1'; } catch(e) {}
+function applyPrivacy(){
+  document.body.classList.toggle('privacy', privacy);
+  ['eyeBtn', 'eyeBtn2'].forEach(id => { const b = $(id); if (b) { b.innerHTML = icon(privacy ? 'eyeoff' : 'eye'); b.setAttribute('aria-pressed', privacy ? 'true' : 'false'); } });
+}
+['eyeBtn', 'eyeBtn2'].forEach(id => $(id).addEventListener('click', e => { e.stopPropagation(); privacy = !privacy; try { localStorage.setItem('gspdemo-privacy', privacy ? '1' : '0'); } catch(err) {} applyPrivacy(); }));
+function renderAccounts(){
+  if (!Array.isArray(S.accounts)) S.accounts = []; if (!Array.isArray(S.moves)) S.moves = []; if (!S.balHist || typeof S.balHist !== 'object') S.balHist = {};
+  const tot = accTotal(), k = ym(new Date()), has = S.accounts.length > 0;
+  if (has && S.balHist[k] !== Math.round(tot)) { S.balHist[k] = Math.round(tot); try { localStorage.setItem('gspdemo-draft', JSON.stringify(S)); } catch(e) {} }
+  $('totBal').textContent = money(tot);
+  const prevK = Object.keys(S.balHist).filter(x => x < k).sort().pop(), pv = prevK ? S.balHist[prevK] : null, tr = $('totTrend');
+  if (has && pv) { const pc = (tot - pv) / Math.abs(pv) * 100; tr.hidden = false; tr.className = 'trend' + (pc < 0 ? ' dn' : ''); tr.textContent = t(pc < 0 ? 'trend_dn' : 'trend_up', {p: Math.abs(pc).toFixed(1)}); }
+  else tr.hidden = true;
+  $('accList').innerHTML = S.accounts.map(a => '<button class="acc" data-acc="'+esc(a.id)+'"><span class="top">'+accIco(a)+(a.last4 ? '<span class="l4">•••• '+esc(a.last4)+'</span>' : '')+'</span><span class="n">'+esc(a.name)+'</span><b>'+esc(money(a.bal))+'</b></button>').join('') +
+    '<button class="acc add" id="accAdd">'+icon('plus')+'<span class="n">'+esc(t('add_acc'))+'</span></button>';
+  $('moveBtn').hidden = !has; $('accAll').hidden = !has;
+  $('accCard2').querySelector('.acctot').hidden = !has;
+  let em = $('accEmpty'); if (!has && !em) { em = document.createElement('p'); em.id = 'accEmpty'; em.className = 'small mute'; $('accList').before(em); } if (em) { em.hidden = has; em.textContent = t('acc_empty'); }
+}
+let acEdit = null, acKindV = 'bank';
+function acForm(a){
+  acEdit = a ? a.id : null; acKindV = a ? a.kind : 'bank';
+  $('acFormT').textContent = t(a ? 'acc_edit' : 'acc_new'); $('acName').value = a ? a.name : ''; $('acL4').value = a ? a.last4 : ''; $('acBal').value = a ? a.bal : '';
+  [...$('acKind').children].forEach(b => b.classList.toggle('on', b.dataset.k === acKindV)); $('acDel').hidden = !a;
+}
+function renderAcManage(){
+  $('acManage').innerHTML = S.accounts.map(a => '<div class="li ic">'+accIco(a)+'<div><p class="t" data-acedit="'+esc(a.id)+'" style="cursor:pointer">'+esc(a.name)+'</p><p class="s">'+esc(t('acc_kind_' + a.kind) + (a.last4 ? ' · •••• ' + a.last4 : ''))+'</p></div><span class="num">'+esc(money(a.bal))+'</span><button class="x" data-acedit="'+esc(a.id)+'" aria-label="edit">✎</button></div>').join('');
+  const mv = S.moves.slice(-5).reverse();
+  $('acMoves').innerHTML = mv.length ? '<p class="sph">'+esc(t('acc_moves'))+'</p>' + mv.map(m => { const f = S.accounts.find(a => a.id === m.from), tn = moveTarget(m.to);
+    return '<div class="li ic">'+keyIco('send')+'<div><p class="t">'+esc((f ? f.name : '?') + ' → ' + tn)+'</p><p class="s">'+esc(dPlain(parseD(m.d)) + (m.note ? ' · ' + m.note : ''))+'</p></div><span class="num">'+esc(money(m.amt))+'</span></div>'; }).join('') : '';
+}
+function moveTarget(to){ if (to.startsWith('g:')) { const g = S.goals.find(x => x.id === to.slice(2)); return g ? t('mv_goal', {g: g.name}) : '?'; } const a = S.accounts.find(x => x.id === to); return a ? a.name : '?'; }
+function openAccounts(id){ renderAcManage(); acForm(S.accounts.find(a => a.id === id)); $('acOv').hidden = false; }
+$('accAll').addEventListener('click', () => openAccounts());
+$('accList').addEventListener('click', e => { const b = e.target.closest('[data-acc],#accAdd'); if (!b) return; if (b.id === 'accAdd') { openAccounts(); setTimeout(() => $('acName').focus(), 60); } else openAccounts(b.dataset.acc); });
+$('acKind').addEventListener('click', e => { const k = e.target.dataset.k; if (!k) return; acKindV = k; [...$('acKind').children].forEach(b => b.classList.toggle('on', b.dataset.k === k)); });
+$('acManage').addEventListener('click', e => { const b = e.target.closest('[data-acedit]'); if (b) acForm(S.accounts.find(a => a.id === b.dataset.acedit)); });
+$('acSave').addEventListener('click', () => {
+  const name = $('acName').value.trim().slice(0, 30); if (!name) { toast(t('t_acc_need')); $('acName').focus(); return; }
+  const l4 = $('acL4').value.replace(/\D/g, '').slice(-4), v = {name, kind: acKindV, last4: l4.length === 4 ? l4 : '', bal: +$('acBal').value || 0};
+  const a = S.accounts.find(x => x.id === acEdit); if (a) Object.assign(a, v); else S.accounts.push(Object.assign({id: uid()}, v));
+  save(); renderAccounts(); renderAcManage(); acForm(null); toast(t('t_saved'));
+});
+$('acDel').addEventListener('click', () => { S.accounts = S.accounts.filter(a => a.id !== acEdit); S.exp.forEach(e => { if (e.acc === acEdit) delete e.acc; }); save(); renderAccounts(); renderAcManage(); acForm(null); });
+$('acClose').addEventListener('click', () => $('acOv').hidden = true);
+let mvF = null, mvT = null;
+function openMove(){
+  if (!S.accounts.length) { toast(t('acc_need_two')); openAccounts(); return; }
+  if (!S.accounts.some(a => a.id === mvF)) mvF = S.accounts[0].id; mvT = null; $('mvAmt').value = ''; $('mvNote').value = ''; $('mvCur').textContent = S.cur;
+  renderMove(); $('mvOv').hidden = false;
+}
+function renderMove(){
+  $('mvFrom').innerHTML = S.accounts.map(a => '<button class="'+(a.id === mvF ? 'on' : '')+'" data-mf="'+esc(a.id)+'">'+accIco(a)+'<span>'+esc(a.name)+'<small>'+esc((a.last4 ? '•••• ' + a.last4 + ' · ' : '') + t('acc_kind_' + a.kind))+'</small></span><b class="num">'+esc(money(a.bal))+'</b></button>').join('');
+  const opts = S.goals.filter(g => !g.doneAt).map(g => ({id: 'g:' + g.id, ico: g.photo ? '<img class="gimg" alt="" src="'+esc(g.photo)+'">' : keyIco('target'), n: t('mv_goal', {g: g.name || t('goal_new')}), s: Math.round(goalCalc(g).pct) + '%'}))
+    .concat(S.accounts.filter(a => a.id !== mvF).map(a => ({id: a.id, ico: accIco(a), n: a.name, s: (a.last4 ? '•••• ' + a.last4 + ' · ' : '') + t('acc_kind_' + a.kind)})));
+  if (mvT && !opts.some(o => o.id === mvT)) mvT = null;
+  $('mvTo').innerHTML = opts.map(o => '<button class="'+(o.id === mvT ? 'on' : '')+'" data-mt="'+esc(o.id)+'">'+o.ico+'<span>'+esc(o.n)+'<small>'+esc(o.s)+'</small></span><b></b></button>').join('');
+  const a = +$('mvAmt').value || 0; $('mvGo').textContent = a > 0 ? t('move_go', {a: money(a)}) : t('move_t');
+}
+$('moveBtn').addEventListener('click', openMove);
+$('mvFrom').addEventListener('click', e => { const b = e.target.closest('[data-mf]'); if (b) { mvF = b.dataset.mf; renderMove(); } });
+$('mvTo').addEventListener('click', e => { const b = e.target.closest('[data-mt]'); if (b) { mvT = b.dataset.mt; renderMove(); } });
+$('mvAmt').addEventListener('input', () => { const a = +$('mvAmt').value || 0; $('mvGo').textContent = a > 0 ? t('move_go', {a: money(a)}) : t('move_t'); });
+$('mvClose').addEventListener('click', () => $('mvOv').hidden = true);
+$('mvGo').addEventListener('click', () => {
+  const amt = Math.round((+$('mvAmt').value || 0) * 100) / 100, f = S.accounts.find(a => a.id === mvF);
+  if (!f || !mvT || !(amt > 0)) { toast(t('t_move_need')); return; }
+  if (amt > f.bal + .001) { toast(t('t_move_low', {a: f.name})); return; }
+  f.bal = Math.round((f.bal - amt) * 100) / 100;
+  if (mvT.startsWith('g:')) { const g = S.goals.find(x => x.id === mvT.slice(2)); if (g) { const k = ym(new Date()); g.log[k] = Math.round(((+g.log[k] || 0) + amt) * 100) / 100; } }
+  else { const to = S.accounts.find(a => a.id === mvT); if (to) to.bal = Math.round((to.bal + amt) * 100) / 100; }
+  S.moves.push({id: uid(), d: ds(today()), from: f.id, to: mvT, amt, note: $('mvNote').value.trim().slice(0, 60)});
+  const tn = moveTarget(mvT); $('mvOv').hidden = true; save(); renderAll(); toast(t('t_moved', {a: money(amt), t: tn}));
+});
 
 /* ---------- Hijri setting ---------- */
 $('hijSeg').addEventListener('click', e => { const h = e.target.dataset.h; if (h == null) return; S.hijri = h === '1'; save(); renderAll(); updateBar(); });
@@ -2323,8 +2483,8 @@ $('pinBtn').addEventListener('click', () => { if (hasPin()) { try { localStorage
 document.addEventListener('visibilitychange', () => { if (document.hidden) hiddenAt = Date.now(); else if (hasPin() && hiddenAt && Date.now() - hiddenAt > 60000 && $('lock').hidden) openLock('unlock'); });
 
 /* ---------- sheets: close on backdrop / Escape ---------- */
-['ov','wlOv','mxOv','exOv','rpOv','plOv','psOv','paOv','fabOv','dbOv'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) { if (id === 'ov') $('dLater').click(); else $(id).hidden = true; } }));
-document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('ov').hidden) $('dLater').click(); if (!$('exOv').hidden) { $('exOv').hidden = true; return; } ['wlOv','mxOv','rpOv','plOv','psOv','paOv','fabOv','dbOv'].forEach(id => $(id).hidden = true); if (!$('yay').hidden) closeYay(); });
+['ov','wlOv','mxOv','exOv','rpOv','plOv','psOv','paOv','fabOv','dbOv','acOv','mvOv'].forEach(id => $(id).addEventListener('click', e => { if (e.target === $(id)) { if (id === 'ov') $('dLater').click(); else $(id).hidden = true; } }));
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!$('ov').hidden) $('dLater').click(); if (!$('exOv').hidden) { $('exOv').hidden = true; return; } ['wlOv','mxOv','rpOv','plOv','psOv','paOv','fabOv','dbOv','acOv','mvOv'].forEach(id => $(id).hidden = true); if (!$('yay').hidden) closeYay(); });
 
 /* ---------- onboarding ---------- */
 let obStep = 1, obUnitV = 'years';
