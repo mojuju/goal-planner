@@ -297,6 +297,43 @@ input[type=text],input[type=number],input[type=month],input[type=date],input[typ
   .toast{bottom:24px}
 }
 @media(prefers-reduced-motion:reduce){.pearls i.on{animation:none}}
+
+/* ---- v3 "Pop": colourful default theme — every tab and every goal has its own colours ---- */
+:root[data-accent=pop]{--ac:#7C3AED;--ac2:#4C1D95;--deep:#2E1065;--gold:#FBBF24;--hi:#FBBF24;--coral:#F43F5E;
+  --bg:light-dark(#F7F5FF,#0E0A1F);--card:light-dark(#FFFFFF,#1A1433);--field:light-dark(#EFEBFF,#251D45);--line:light-dark(#E7E1FB,#2F2752);--low:light-dark(#CFC6F3,#4A3F7A);
+  --ink:light-dark(#1E1442,#EEEAFB);--mute:light-dark(#6B6290,#A69FC8);--pop:linear-gradient(135deg,#7C3AED 0%,#DB2777 55%,#F97316 100%)}
+:root[data-accent=pop] body{background:radial-gradient(520px 340px at 0% -60px,light-dark(#FFD6EC,#3B0F35),transparent 70%),radial-gradient(560px 380px at 100% -40px,light-dark(#D3E8FF,#0F2A4A),transparent 70%),radial-gradient(600px 420px at 50% 380px,light-dark(#FFF1C9,#2A1E07),transparent 70%),var(--bg);background-attachment:fixed}
+:root[data-accent=pop] #s-goal{--s1:#7C3AED;--s2:#DB2777}:root[data-accent=pop] #s-track{--s1:#2563EB;--s2:#06B6D4}:root[data-accent=pop] #s-budget{--s1:#F97316;--s2:#F59E0B}:root[data-accent=pop] #s-ahead{--s1:#DB2777;--s2:#F43F5E}:root[data-accent=pop] #s-more{--s1:#4F46E5;--s2:#8B5CF6}
+:root[data-accent=pop] .card,:root[data-accent=pop] .stat{box-shadow:0 14px 30px -22px rgba(76,29,149,.45)}
+:root[data-accent=pop] .hero{background:radial-gradient(70% 60% at 100% 0%,#FBBF2455,transparent 60%),radial-gradient(60% 50% at 0% 100%,#06B6D455,transparent 60%),var(--pop);box-shadow:0 24px 44px -20px #DB277788}
+:root[data-accent=pop] .hero .split div{background:#ffffff26}:root[data-accent=pop] .gphoto{background:#ffffff1f}
+:root[data-accent=pop] .banner{background:radial-gradient(80% 120% at 100% 100%,#ffffff33,transparent 60%),linear-gradient(135deg,var(--s1),var(--s2));color:#fff}
+:root[data-accent=pop] .banner .f-ac{fill:#ffffffe6}:root[data-accent=pop] .banner .f-w2{fill:#ffffff45}:root[data-accent=pop] .banner .f-deep{fill:var(--s1)}:root[data-accent=pop] .banner .f-pearl{fill:#fff}
+:root[data-accent=pop] .subtabs button.on{background:linear-gradient(135deg,var(--s1),var(--s2));color:#fff;box-shadow:0 6px 14px -8px var(--s1)}
+:root[data-accent=pop] .gcar .gcard:nth-child(5n+1){--gc:#EC4899}:root[data-accent=pop] .gcar .gcard:nth-child(5n+2){--gc:#0EA5E9}:root[data-accent=pop] .gcar .gcard:nth-child(5n+3){--gc:#F59E0B}:root[data-accent=pop] .gcar .gcard:nth-child(5n+4){--gc:#10B981}:root[data-accent=pop] .gcar .gcard:nth-child(5n+5){--gc:#8B5CF6}
+:root[data-accent=pop] .gcar .gcard:not(.add),:root[data-accent=pop] .shelf .gcard{background:color-mix(in srgb,var(--gc,#F59E0B) 14%,var(--card));border-color:color-mix(in srgb,var(--gc,#F59E0B) 30%,transparent)}
+:root[data-accent=pop] .gcard .gph{background:color-mix(in srgb,var(--gc,#F59E0B) 22%,var(--card));color:var(--gc,#F59E0B)}
+:root[data-accent=pop] .gcard .mini i.on{background:var(--gc,#F59E0B)}:root[data-accent=pop] .gcard small{color:color-mix(in srgb,var(--gc,#7C3AED) 75%,var(--ink))}
+:root[data-accent=pop] .gcar .gcard.on{border-color:var(--gc);box-shadow:0 0 0 3px color-mix(in srgb,var(--gc) 28%,transparent)}
+:root[data-accent=pop] .gcard.add{color:#DB2777;border-color:#F9A8D4}
+:root[data-accent=pop] .qa button .ic,:root[data-accent=pop] .fabgrid button .ic{color:#fff;border:0;box-shadow:0 10px 18px -10px var(--q1)}
+:root[data-accent=pop] .qa button:nth-child(4n+1) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+1) .ic{--q1:#F97316;background:linear-gradient(135deg,#F97316,#FBBF24)}
+:root[data-accent=pop] .qa button:nth-child(4n+2) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+2) .ic{--q1:#DB2777;background:linear-gradient(135deg,#DB2777,#F472B6)}
+:root[data-accent=pop] .qa button:nth-child(4n+3) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+3) .ic{--q1:#7C3AED;background:linear-gradient(135deg,#7C3AED,#A78BFA)}
+:root[data-accent=pop] .qa button:nth-child(4n+4) .ic,:root[data-accent=pop] .fabgrid button:nth-child(4n+4) .ic{--q1:#0EA5E9;background:linear-gradient(135deg,#0284C7,#22D3EE)}
+:root[data-accent=pop] .tabs .fab{background:linear-gradient(135deg,#DB2777,#F97316);box-shadow:0 12px 26px -8px #DB2777aa}
+:root[data-accent=pop] .tabs button[data-t=goal].on{color:#7C3AED}:root[data-accent=pop] .tabs button[data-t=track].on{color:#2563EB}:root[data-accent=pop] .tabs button[data-t=budget].on{color:#EA580C}:root[data-accent=pop] .tabs button[data-t=ahead].on{color:#DB2777}
+:root[data-accent=pop] .tabs button.on [data-ico]{background:color-mix(in srgb,currentColor 14%,transparent)}
+:root[data-accent=pop] .avatar{background:linear-gradient(135deg,#DB2777,#F97316)}
+:root[data-accent=pop] .btn:not(.soft):not(.line):not(.danger){background:linear-gradient(135deg,#7C3AED,#DB2777)}
+:root[data-accent=pop] .cdnum{background:linear-gradient(135deg,#2563EB,#7C3AED);color:#fff}:root[data-accent=pop] .cdnum span{color:#ffffffc8}
+:root[data-accent=pop] .streak .sn{background:linear-gradient(135deg,#F97316,#DB2777);color:#fff}
+:root[data-accent=pop] .bdg:not(.off){background:color-mix(in srgb,#FBBF24 10%,var(--card));border-color:color-mix(in srgb,#FBBF24 35%,transparent)}
+:root[data-accent=pop] .yay{background:radial-gradient(80% 60% at 50% 20%,#FBBF2455,transparent 70%),var(--pop)}
+:root[data-accent=pop] .full{background:radial-gradient(120% 70% at 50% 0%,#DB277766,transparent 60%),#2E1065}
+:root[data-accent=pop] .codebox{background:linear-gradient(135deg,#EDE9FE,#FCE7F3);color:#4C1D95}
+:root[data-accent=pop] .spleft.todo{background:light-dark(#FFF4D6,#2E2408)}
+
 /* ---- v2.1: celebration, achieved shelf, badges, split, shared goals, debts ---- */
 .yay{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:24px;overflow:hidden;text-align:center;color:var(--pearl);background:radial-gradient(90% 60% at 50% 30%,color-mix(in srgb,var(--ac) 45%,transparent),transparent 70%),var(--deep)}
 .yayin{position:relative;max-width:420px;display:grid;gap:14px;justify-items:center}
@@ -956,7 +993,7 @@ const ICO = {
 };
 const icon = k => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICO[k] || ICO.dots) + '</svg>';
 const CAT_KEYS = ['home','cart','car','bolt','cup','ticket','plane','bag','shield'];
-const CAT_COL = {home:'#0F8577', cart:'#3A86B4', car:'#5B6BC8', bolt:'#C08A2E', cup:'#B0703C', ticket:'#C2547A', plane:'#2A9D8F', bag:'#8A4F7D', shield:'#E0604A', dots:'#6B8287', music:'#2F9E44', tv:'#C2412C', utensils:'#B0703C', gift:'#C2547A', moon:'#3456C9', eid:'#3456C9', flag:'#8A1538', school:'#C08A2E', mosque:'#0F8577', heart:'#E0604A', calendar:'#0F8577', trophy:'#C08A2E', star:'#C08A2E', flame:'#E0604A', users:'#3456C9', up:'#E0604A', down:'#0E7A5A', target:'#0F8577', check:'#0F8577', wallet:'#3A86B4', receipt:'#5B6BC8'};
+const CAT_COL = {home:'var(--ac)', cart:'#0EA5E9', car:'#6366F1', bolt:'#F59E0B', cup:'#EA580C', ticket:'#EC4899', plane:'#14B8A6', bag:'#A855F7', shield:'#F43F5E', dots:'#64748B', music:'#22C55E', tv:'#EF4444', utensils:'#EA580C', gift:'#EC4899', moon:'#6366F1', eid:'#8B5CF6', flag:'#8A1538', school:'#C08A2E', mosque:'#0F8577', heart:'#E0604A', calendar:'var(--ac)', trophy:'#C08A2E', star:'#C08A2E', flame:'#E0604A', users:'#3456C9', up:'#E0604A', down:'#0E7A5A', target:'var(--ac)', check:'var(--ac)', wallet:'#3A86B4', receipt:'#5B6BC8'};
 function catKey(n){
   n = String(n || ''); let i = T.en.cats.indexOf(n); if (i < 0) i = T.ar.cats.indexOf(n); if (i >= 0) return CAT_KEYS[i];
   const l = n.toLowerCase(), m = [[/rent|house|home|سكن|إيجار|ايجار/, 'home'], [/grocer|lulu|carrefour|monoprix|بقال|سوبر/, 'cart'], [/uber|karwa|fuel|petrol|metro|transport|car|بنزين|مواصلات|سيار/, 'car'], [/bill|phone|electric|water|internet|فاتور|هاتف|كهرب|إنترنت/, 'bolt'], [/coffee|karak|eat|food|lunch|dinner|restaurant|قهوة|كرك|مطعم|غداء|عشاء/, 'cup'], [/fun|cinema|game|bowling|ترفيه|سينما/, 'ticket'], [/travel|vacation|trip|flight|سفر|إجاز/, 'plane'], [/shop|cloth|shoe|تسوق|ملابس/, 'bag'], [/emergenc|health|pharm|طوارئ|صيدلي|صحة/, 'shield']];
@@ -1010,13 +1047,13 @@ let tt; const toast = m => { const e = $('toast'); e.textContent = m; e.classLis
 const armed = {}; function twoTap(btn, key, confirmTxt, fn){ if (armed[key]) { armed[key] = 0; fn(); return; } armed[key] = 1; const old = btn.textContent; btn.textContent = confirmTxt; setTimeout(() => { if (armed[key]) { armed[key] = 0; btn.textContent = old; } }, 3000); }
 
 /* ---------- state ---------- */
-const ACCENTS = [['ocean','#0F8577'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
+const ACCENTS = [['pop','linear-gradient(135deg,#7C3AED,#DB2777,#F97316)'],['ocean','#0F8577'],['sunset','#e8590c'],['berry','#c2255c'],['forest','#2f9e44'],['royal','#3b5bdb'],['night','#343a40']];
 const SPLIT = [30,15,10,8,7,8,8,6,8];
 const SEASON_DEF = [['2026-12-18',500],['2027-02-08',1500],['2027-03-10',1500],['2027-05-16',1500],['2027-07-01',4000],['2027-08-25',1000]];
 const PRESETS = [[12,'weeks'],[6,'months'],[1,'years'],[2,'years'],[3,'years'],[5,'years']];
 const newGoal = (name, price=10000) => ({id:uid(), name, price, saved:0, photo:'', dur:1, unit:'years', start:ym(new Date()), log:{}});
 function fresh(){
-  return {v:3, lang:L, accent:'ocean', cur:'QAR', salary:6000, payday:28, hours:48, gi:0,
+  return {v:3, v4col:1, lang:L, accent:'pop', cur:'QAR', salary:6000, payday:28, hours:48, gi:0,
     goals:[Object.assign(newGoal(t('def_goal'), 35000), {saved:2000, dur:2})],
     cats:[], remit:{amt:0, to:''}, bills:[], seasons:[], plans:[], recur:[], sheets:{},
     months:{}, exp:[], wish:[], skipped:0, zakat:{other:0, gold:0, karat:24, gp:0, sp:0, basis:'gold', debts:0, start:''}, coach:{}};
@@ -1046,7 +1083,7 @@ function sanitizeState(){
   if (!Array.isArray(S.goals) || !S.goals.length) S.goals = fresh().goals;
   S.goals.forEach(g => { g.photo = okPhoto(g.photo); g.name = str(g.name, 80); g.price = num(g.price); g.saved = num(g.saved); g.dur = num(g.dur) || 1; if (!['weeks','months','years'].includes(g.unit)) g.unit = 'years'; if (!/^\d{4}-\d{2}$/.test(g.start)) g.start = ym(new Date()); if (!g.log || typeof g.log !== 'object') g.log = {}; });
   ['salary','payday','hours','skipped'].forEach(k => S[k] = num(S[k])); S.payday = Math.min(31, Math.max(1, S.payday || 28)); S.hours = S.hours || 48;
-  if (!ACCENTS.some(a => a[0] === S.accent)) S.accent = 'ocean'; if (!['en','ar'].includes(S.lang)) S.lang = 'en';
+  if (!S.v4col) { if (!S.accent || S.accent === 'ocean') S.accent = 'pop'; S.v4col = 1; } if (!ACCENTS.some(a => a[0] === S.accent)) S.accent = 'pop'; if (!['en','ar'].includes(S.lang)) S.lang = 'en';
   ['exp','cats','bills','plans','recur','wish','debts','badgesSeen'].forEach(k => { if (!Array.isArray(S[k])) S[k] = []; });
   const okD = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : '';
   S.goals.forEach(g => { g.mon = Math.max(0, num(g.mon)); g.doneAt = okD(g.doneAt); g.shared = typeof g.shared === 'string' && /^[A-HJ-NP-Z2-9]{8}$/.test(g.shared) ? g.shared : ''; g.owner = !!g.owner;
@@ -1136,7 +1173,7 @@ function switchLang(nl){
 }
 function applyAccent(){
   document.documentElement.dataset.accent = S.accent;
-  $('themeMeta').content = (ACCENTS.find(a => a[0] === S.accent) || ACCENTS[0])[1];
+  const ac0 = (ACCENTS.find(a => a[0] === S.accent) || ACCENTS[0])[1]; $('themeMeta').content = ac0[0] === '#' ? ac0 : '#7C3AED';
   $('swatches').innerHTML = ACCENTS.map(([k,c]) => '<button class="sw'+(k===S.accent?' on':'')+'" data-a="'+k+'" style="background:'+c+'" aria-label="'+k+'"></button>').join('');
 }
 const TITLES = {goal:'tab_goal', track:'tab_track', budget:'tab_budget', ahead:'tab_ahead', more:'tab_more'};
